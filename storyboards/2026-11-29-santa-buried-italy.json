@@ -1,0 +1,1369 @@
+{
+ "title": "Santa Claus is buried in Italy (St Nicholas's stolen bones)",
+ "style": "satellite",
+ "pitch": 28,
+ "min_pause": 0.25,
+ "outro_hold": 1.2,
+ "admin1_borders": [
+  "USA"
+ ],
+ "cuts": [
+  5.03,
+  12.94,
+  16.79,
+  25.57,
+  29.38,
+  38.08,
+  46.16,
+  50.5,
+  55.13,
+  63.21
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "SANTA IS",
+    "size": 150
+   },
+   {
+    "text": "BURIED",
+    "size": 320,
+    "color": "accent"
+   },
+   {
+    "text": "IN ITALY",
+    "size": 150
+   }
+  ],
+  "badge": "STOLEN FROM TURKEY",
+  "camera": {
+   "center": [
+    22.0,
+    44.0
+   ],
+   "zoom": 36,
+   "pitch": 26
+  },
+  "y": 640
+ },
+ "scenes": [
+  {
+   "vo": "Santa Claus is buried in Italy. Sailors stole his bones from Turkey.",
+   "camera": {
+    "center": [
+     23.0,
+     39.0
+    ],
+    "zoom": 34,
+    "pitch": 26,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "ITALY",
+     "label_at": [
+      14.8,
+      42.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "delay": 1.9,
+     "label": "TURKEY",
+     "label_at": [
+      33.5,
+      39.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "delay": 0.9
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      16.8719,
+      41.1171
+     ],
+     "label": "BARI",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.4
+    },
+    {
+     "at": [
+      29.985,
+      36.259
+     ],
+     "label": "MYRA",
+     "side": "below",
+     "color": "red",
+     "delay": 2.3
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎅",
+     "at": [
+      12.2,
+      39.0
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 0.3
+    },
+    {
+     "emoji": "🦴",
+     "at": [
+      29.4,
+      37.6
+     ],
+     "size": 160,
+     "motion": "move",
+     "to": [
+      17.6,
+      40.0
+     ],
+     "move_time": 2.2,
+     "delay": 2.6
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       29.95,
+       36.18
+      ],
+      [
+       28.4,
+       35.85
+      ],
+      [
+       26.6,
+       35.85
+      ],
+      [
+       22.5,
+       35.95
+      ],
+      [
+       20.8,
+       37.2
+      ],
+      [
+       18.9,
+       39.8
+      ],
+      [
+       16.8719,
+       41.1171
+      ]
+     ],
+     "color": "red",
+     "delay": 2.5,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "word": {
+    "text": "BURIED",
+    "sub": "SANTA CLAUS, IN ITALY",
+    "delay": 0.6,
+    "size": 160
+   }
+  },
+  {
+   "vo": "The real Saint Nicholas was a bishop in Myra, on the south coast of Turkey, about 1,700 years ago.",
+   "camera": {
+    "center": [
+     29.6,
+     36.9
+    ],
+    "zoom": 165,
+    "pitch": 32,
+    "bearing": -4
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.35,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "TURKEY",
+     "label_at": [
+      31.2,
+      37.55
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "delay": 0.3,
+     "label": "GREECE",
+     "label_at": [
+      27.9,
+      36.55
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      29.985,
+      36.259
+     ],
+     "label": "MYRA (TODAY DEMRE)",
+     "side": "above",
+     "color": "red",
+     "delay": 1.6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      30.6,
+      35.6
+     ],
+     "text": "MEDITERRANEAN SEA",
+     "size": 44,
+     "color": "white",
+     "delay": 3.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛪",
+     "at": [
+      29.0,
+      36.2
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 2.2
+    },
+    {
+     "ball": "TUR",
+     "x": 860,
+     "y": 760,
+     "size": 170,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "delay": 3.6
+    }
+   ],
+   "word": {
+    "text": "1,700 YEARS",
+    "sub": "A BISHOP, ABOUT",
+    "delay": 4.6,
+    "size": 150
+   }
+  },
+  {
+   "vo": "But wait until the end for the strangest part.",
+   "camera": {
+    "center": [
+     23.5,
+     38.6
+    ],
+    "zoom": 30,
+    "pitch": 26,
+    "bearing": 3
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "ITALY",
+     "label_at": [
+      14.8,
+      42.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "TURKEY",
+     "label_at": [
+      33.5,
+      39.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⏳",
+     "x": 540,
+     "y": 860,
+     "size": 230,
+     "motion": "shake",
+     "delay": 0.8
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "THE STRANGEST PART",
+    "delay": 1.4,
+    "size": 170
+   }
+  },
+  {
+   "vo": "In 1087, sailors from Bari, in southern Italy, crossed the Mediterranean, opened his tomb, and carried his bones home.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     23.0,
+     38.8
+    ],
+    "zoom": 34,
+    "pitch": 28,
+    "bearing": -3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ITALY",
+     "label_at": [
+      14.8,
+      42.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "TURKEY",
+     "label_at": [
+      33.5,
+      39.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8
+    },
+    {
+     "admin1": [
+      "IT-BA"
+     ],
+     "color": "accent",
+     "fill": 0.55,
+     "draw": 0.7,
+     "delay": 0.8
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      16.8719,
+      41.1171
+     ],
+     "label": "BARI",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.9
+    },
+    {
+     "at": [
+      29.985,
+      36.259
+     ],
+     "label": "MYRA",
+     "side": "below",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1087",
+    "delay": 0.2,
+    "x": 830,
+    "y": 640
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       16.8719,
+       41.1171
+      ],
+      [
+       18.9,
+       39.8
+      ],
+      [
+       20.8,
+       37.2
+      ],
+      [
+       22.5,
+       35.95
+      ],
+      [
+       26.6,
+       35.85
+      ],
+      [
+       28.4,
+       35.85
+      ],
+      [
+       29.95,
+       36.18
+      ]
+     ],
+     "color": "accent",
+     "delay": 2.0,
+     "draw": 2.2,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       29.95,
+       36.18
+      ],
+      [
+       28.4,
+       35.85
+      ],
+      [
+       26.6,
+       35.85
+      ],
+      [
+       22.5,
+       35.95
+      ],
+      [
+       20.8,
+       37.2
+      ],
+      [
+       18.9,
+       39.8
+      ],
+      [
+       16.8719,
+       41.1171
+      ]
+     ],
+     "color": "green",
+     "delay": 6.0,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛵",
+     "at": [
+      17.6,
+      40.6
+     ],
+     "size": 150,
+     "motion": "move",
+     "to": [
+      28.8,
+      36.6
+     ],
+     "move_time": 2.4,
+     "delay": 2.1
+    },
+    {
+     "emoji": "⚰️",
+     "at": [
+      33.2,
+      35.7
+     ],
+     "size": 150,
+     "motion": "shake",
+     "delay": 4.9
+    },
+    {
+     "emoji": "🦴",
+     "at": [
+      29.4,
+      37.6
+     ],
+     "size": 150,
+     "motion": "move",
+     "to": [
+      17.6,
+      40.0
+     ],
+     "move_time": 2.2,
+     "delay": 6.2
+    }
+   ],
+   "word": {
+    "text": "HIS BONES",
+    "sub": "CARRIED HOME TO BARI",
+    "delay": 6.4,
+    "size": 150
+   }
+  },
+  {
+   "vo": "Venice wanted him too. Bari just got there first.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     15.0,
+     43.3
+    ],
+    "zoom": 72,
+    "pitch": 30,
+    "bearing": 4
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.3,
+     "draw": 0.8
+    },
+    {
+     "admin1": [
+      "IT-VE"
+     ],
+     "color": "purple",
+     "fill": 0.6,
+     "draw": 0.7,
+     "label": "VENICE",
+     "label_at": [
+      12.0,
+      46.2
+     ],
+     "pill": true,
+     "delay": 0.1
+    },
+    {
+     "admin1": [
+      "IT-BA"
+     ],
+     "color": "accent",
+     "fill": 0.55,
+     "draw": 0.7,
+     "label": "BARI",
+     "label_at": [
+      17.4,
+      40.6
+     ],
+     "pill": true,
+     "delay": 1.6
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "ITA",
+     "at": [
+      14.6,
+      44.4
+     ],
+     "size": 170,
+     "mood": "angry",
+     "look": "right",
+     "motion": "shake",
+     "delay": 0.4
+    },
+    {
+     "ball": "ITA",
+     "at": [
+      18.0,
+      41.9
+     ],
+     "size": 170,
+     "mood": "smug",
+     "look": "left",
+     "motion": "bob",
+     "say": "FIRST!",
+     "say_delay": 0.6,
+     "delay": 1.7
+    }
+   ],
+   "word": {
+    "text": "BARI WON",
+    "sub": "VENICE WANTED HIM TOO",
+    "delay": 2.0,
+    "size": 160
+   }
+  },
+  {
+   "vo": "About twelve years later, Venetian sailors went back to Myra and took the small pieces Bari left behind. They're still on the Lido, in Venice.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     21.4,
+     41.4
+    ],
+    "zoom": 33,
+    "pitch": 28,
+    "bearing": -2
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ITALY",
+     "label_at": [
+      14.8,
+      42.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "TURKEY",
+     "label_at": [
+      33.5,
+      39.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8
+    },
+    {
+     "admin1": [
+      "IT-VE"
+     ],
+     "color": "purple",
+     "fill": 0.6,
+     "draw": 0.7,
+     "delay": 0.3
+    }
+   ],
+   "stamp": {
+    "text": "~1100",
+    "delay": 0.3,
+    "x": 830,
+    "y": 640
+   },
+   "pins": [
+    {
+     "at": [
+      12.3155,
+      45.4408
+     ],
+     "label": "VENICE",
+     "side": "left",
+     "color": "purple",
+     "delay": 0.4
+    },
+    {
+     "at": [
+      29.985,
+      36.259
+     ],
+     "label": "MYRA",
+     "side": "below",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       12.385,
+       45.43
+      ],
+      [
+       13.6,
+       44.2
+      ],
+      [
+       16.0,
+       42.6
+      ],
+      [
+       18.9,
+       40.1
+      ],
+      [
+       20.8,
+       37.2
+      ],
+      [
+       22.5,
+       35.95
+      ],
+      [
+       26.6,
+       35.85
+      ],
+      [
+       28.4,
+       35.85
+      ],
+      [
+       29.95,
+       36.18
+      ]
+     ],
+     "color": "purple",
+     "delay": 1.0,
+     "draw": 2.2,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       29.95,
+       36.18
+      ],
+      [
+       28.4,
+       35.85
+      ],
+      [
+       26.6,
+       35.85
+      ],
+      [
+       22.5,
+       35.95
+      ],
+      [
+       20.8,
+       37.2
+      ],
+      [
+       18.9,
+       40.1
+      ],
+      [
+       16.0,
+       42.6
+      ],
+      [
+       13.6,
+       44.2
+      ],
+      [
+       12.385,
+       45.43
+      ]
+     ],
+     "color": "purple",
+     "delay": 4.6,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛵",
+     "at": [
+      15.5,
+      43.0
+     ],
+     "size": 140,
+     "motion": "move",
+     "to": [
+      28.6,
+      36.6
+     ],
+     "move_time": 2.3,
+     "delay": 1.1
+    },
+    {
+     "emoji": "🦴",
+     "at": [
+      29.4,
+      37.6
+     ],
+     "size": 110,
+     "motion": "move",
+     "to": [
+      13.2,
+      45.1
+     ],
+     "move_time": 2.1,
+     "delay": 4.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      13.6,
+      44.4
+     ],
+     "text": "THE LIDO",
+     "size": 54,
+     "color": "purple",
+     "delay": 6.6
+    }
+   ],
+   "word": {
+    "text": "SMALL PIECES",
+    "sub": "STILL IN VENICE",
+    "delay": 3.6,
+    "size": 140
+   }
+  },
+  {
+   "vo": "Meanwhile his name kept travelling. Dutch families called him Sinterklaas and brought him to New Amsterdam, today's New York.",
+   "camera": {
+    "center": [
+     -28.0,
+     49.0
+    ],
+    "zoom": 10.5,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "iso": [
+      "NLD"
+     ],
+     "color": "orange",
+     "fill": 0.75,
+     "draw": 0.8,
+     "label": "NETHERLANDS",
+     "label_at": [
+      3.0,
+      57.0
+     ],
+     "pill": true,
+     "delay": 0.2
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.5,
+      45.2
+     ],
+     "pill": true,
+     "delay": 4.8
+    },
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       4.9041,
+       52.3676
+      ],
+      [
+       -10,
+       52
+      ],
+      [
+       -40,
+       49
+      ],
+      [
+       -62,
+       43
+      ],
+      [
+       -74.006,
+       40.7128
+      ]
+     ],
+     "color": "orange",
+     "delay": 3.6,
+     "draw": 2.0
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "NLD",
+     "at": [
+      -17.0,
+      44.0
+     ],
+     "size": 180,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "say": "SINTERKLAAS!",
+     "say_delay": 0.5,
+     "delay": 1.8
+    },
+    {
+     "emoji": "⛵",
+     "at": [
+      -8,
+      51
+     ],
+     "size": 140,
+     "motion": "move",
+     "to": [
+      -66,
+      42
+     ],
+     "move_time": 2.2,
+     "delay": 3.7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -62,
+      36.5
+     ],
+     "text": "NEW AMSTERDAM",
+     "size": 52,
+     "color": "white",
+     "delay": 5.6
+    }
+   ],
+   "word": {
+    "text": "SINTERKLAAS",
+    "sub": "THE DUTCH NAME",
+    "delay": 2.4,
+    "size": 140
+   }
+  },
+  {
+   "vo": "English speakers there turned Sinterklaas into Santa Claus.",
+   "camera": {
+    "center": [
+     -74.0,
+     40.9
+    ],
+    "zoom": 160,
+    "pitch": 32,
+    "bearing": 5
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "NEW YORK",
+     "label_at": [
+      -73.5,
+      41.75
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.7128
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -74.9,
+      40.25
+     ],
+     "text": "SINTERKLAAS",
+     "size": 56,
+     "color": "orange",
+     "delay": 0.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎅",
+     "at": [
+      -71.9,
+      39.8
+     ],
+     "size": 200,
+     "motion": "pulse",
+     "delay": 1.6
+    }
+   ],
+   "word": {
+    "text": "SANTA CLAUS",
+    "sub": "SINTERKLAAS BECAME",
+    "delay": 1.9,
+    "size": 150
+   }
+  },
+  {
+   "vo": "Turkish officials have asked for his bones back. They're still in Bari.",
+   "camera": {
+    "center": [
+     23.0,
+     39.2
+    ],
+    "zoom": 33,
+    "pitch": 27,
+    "bearing": 2
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ITALY",
+     "label_at": [
+      14.8,
+      42.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "TURKEY",
+     "label_at": [
+      33.5,
+      39.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRC"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8
+    },
+    {
+     "admin1": [
+      "IT-BA"
+     ],
+     "color": "accent",
+     "fill": 0.55,
+     "draw": 0.7
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      16.8719,
+      41.1171
+     ],
+     "label": "BARI",
+     "side": "left",
+     "color": "accent",
+     "delay": 2.6
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "TUR",
+     "at": [
+      27.5,
+      33.9
+     ],
+     "size": 190,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "say": "BONES BACK?",
+     "say_delay": 0.4,
+     "delay": 0.3
+    },
+    {
+     "ball": "ITA",
+     "at": [
+      11.0,
+      38.4
+     ],
+     "size": 190,
+     "mood": "smug",
+     "look": "right",
+     "motion": "bob",
+     "delay": 2.4
+    }
+   ],
+   "word": {
+    "text": "STILL IN BARI",
+    "sub": "TURKEY ASKED",
+    "delay": 2.8,
+    "size": 140
+   }
+  },
+  {
+   "vo": "And every May 9th, priests in Bari draw a clear liquid from his tomb. They call it manna. Scientists say it's water.",
+   "camera": {
+    "center": [
+     16.9,
+     41.0
+    ],
+    "zoom": 165,
+    "pitch": 34,
+    "bearing": -6
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "admin1": [
+      "IT-BA"
+     ],
+     "color": "accent",
+     "fill": 0.55,
+     "draw": 0.7,
+     "pulse": true,
+     "label": "BARI",
+     "label_at": [
+      16.6,
+      40.75
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      16.8719,
+      41.1171
+     ],
+     "label": "HIS TOMB",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "MAY 9",
+    "delay": 0.5,
+    "x": 830,
+    "y": 640
+   },
+   "pictures": [
+    {
+     "emoji": "⚰️",
+     "at": [
+      16.2,
+      41.75
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 1.5
+    },
+    {
+     "emoji": "💧",
+     "at": [
+      16.75,
+      41.9
+     ],
+     "size": 170,
+     "motion": "pulse",
+     "delay": 2.6
+    },
+    {
+     "emoji": "🔬",
+     "x": 250,
+     "y": 1130,
+     "size": 170,
+     "motion": "bob",
+     "delay": 6.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      16.9,
+      40.35
+     ],
+     "text": "IT'S WATER",
+     "size": 60,
+     "color": "white",
+     "delay": 6.5
+    }
+   ],
+   "word": {
+    "text": "MANNA",
+    "sub": "A CLEAR LIQUID",
+    "delay": 4.4,
+    "size": 180
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     5.0,
+     45.0
+    ],
+    "zoom": 14,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "green",
+     "fill": 0.55,
+     "draw": 0.8,
+     "pulse": true,
+     "label": "SANTA'S TOMB",
+     "label_at": [
+      11.5,
+      42.3
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "TUR"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8
+    },
+    {
+     "iso": [
+      "NLD"
+     ],
+     "color": "orange",
+     "fill": 0.75,
+     "draw": 0.8
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎅",
+     "at": [
+      25.0,
+      47.0
+     ],
+     "size": 160,
+     "motion": "bob",
+     "delay": 0.4
+    }
+   ]
+  }
+ ]
+}
