@@ -1,0 +1,1116 @@
+{
+ "title": "Kansas City is mostly in Missouri (and was named before Kansas existed)",
+ "style": "satellite",
+ "pitch": 30,
+ "admin1_borders": [
+  "USA"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  6.83,
+  14.8,
+  19.09,
+  24.63,
+  30.92,
+  35.85,
+  41.97,
+  46.83,
+  53.96,
+  61.84
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "THE BIGGEST",
+    "size": 130
+   },
+   {
+    "text": "KANSAS CITY",
+    "size": 150
+   },
+   {
+    "text": "IS IN",
+    "size": 120
+   },
+   {
+    "text": "MISSOURI",
+    "size": 300,
+    "color": "accent"
+   }
+  ],
+  "badge": "NAMED BEFORE KANSAS EXISTED",
+  "camera": {
+   "center": [
+    -94.62,
+    39.17
+   ],
+   "zoom": 1100,
+   "pitch": 30
+  },
+  "y": 720
+ },
+ "scenes": [
+  {
+   "vo": "The biggest Kansas City isn't in Kansas. It's in Missouri. And it was named before Kansas even existed.",
+   "camera": {
+    "center": [
+     -94.62,
+     39.06
+    ],
+    "zoom": 1100,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.47,
+      39.02
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -94.75,
+      39.02
+     ],
+     "pill": true,
+     "delay": 0.4
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "KANSAS CITY, MO",
+     "side": "right",
+     "color": "red",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -94.6267,
+      39.1135
+     ],
+     "label": "KANSAS CITY, KS",
+     "side": "left",
+     "color": "blue",
+     "delay": 1.0
+    }
+   ],
+   "word": {
+    "text": "MISSOURI",
+    "sub": "THE BIGGEST KANSAS CITY IS IN",
+    "delay": 0.5,
+    "size": 170
+   },
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#1d4ea1"
+      ],
+      "star": [
+       "#ffce00",
+       0.22,
+       [
+        0.5,
+        0.5
+       ]
+      ]
+     },
+     "x": 200,
+     "y": 1080,
+     "size": 170,
+     "mood": "shock",
+     "look": "right",
+     "motion": "bob",
+     "delay": 4.4,
+     "say": "WAIT, WHAT?",
+     "say_delay": 0.3
+    }
+   ]
+  },
+  {
+   "vo": "Kansas City, Missouri has about 508,000 people. Kansas City, Kansas has about 157,000.",
+   "camera": {
+    "center": [
+     -94.6,
+     39.1
+    ],
+    "zoom": 2200,
+    "pitch": 34,
+    "bearing": 4
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.53,
+      39.06
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -94.68,
+      39.06
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "KANSAS CITY, MO",
+     "side": "right",
+     "color": "red",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -94.6267,
+      39.1135
+     ],
+     "label": "KANSAS CITY, KS",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.1
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -94.7,
+      39.045
+     ],
+     "text": "157,000",
+     "size": 90,
+     "color": "blue",
+     "delay": 4.0
+    }
+   ],
+   "word": {
+    "text": "508,000",
+    "sub": "PEOPLE IN KANSAS CITY, MISSOURI",
+    "delay": 0.9,
+    "size": 170
+   },
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#d52b1e",
+       "#ffffff",
+       "#0b3fa8"
+      ]
+     },
+     "x": 860,
+     "y": 720,
+     "size": 170,
+     "mood": "smug",
+     "look": "left",
+     "motion": "bob",
+     "delay": 1.4
+    },
+    {
+     "ball": {
+      "h": [
+       "#1d4ea1"
+      ],
+      "star": [
+       "#ffce00",
+       0.22,
+       [
+        0.5,
+        0.5
+       ]
+      ]
+     },
+     "x": 220,
+     "y": 720,
+     "size": 150,
+     "mood": "sad",
+     "look": "right",
+     "motion": "bob",
+     "delay": 4.2
+    }
+   ]
+  },
+  {
+   "vo": "But wait until the end, because the Chiefs are making this even weirder.",
+   "camera": {
+    "center": [
+     -94.62,
+     39.05
+    ],
+    "zoom": 420,
+    "pitch": 28,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.3,
+      38.95
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -94.95,
+      38.95
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.4839,
+      39.0489
+     ],
+     "label": "ARROWHEAD",
+     "side": "right",
+     "color": "red",
+     "delay": 0.8
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏈",
+     "at": [
+      -94.6,
+      39.16
+     ],
+     "size": 200,
+     "motion": "shake",
+     "delay": 0.6
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "THE CHIEFS MAKE IT WEIRDER",
+    "delay": 1.0,
+    "size": 170
+   }
+  },
+  {
+   "vo": "In 1838, fourteen investors started a town where the Kansas River meets the Missouri.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -94.605,
+     39.105
+    ],
+    "zoom": 3600,
+    "pitch": 36,
+    "bearing": 6
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.545,
+      39.065
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.6103,
+      39.1166
+     ],
+     "label": "RIVERS MEET",
+     "side": "right",
+     "color": "accent",
+     "delay": 2.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -94.665,
+      39.07
+     ],
+     "text": "NO KANSAS YET",
+     "size": 48,
+     "color": "white",
+     "delay": 1.2
+    },
+    {
+     "at": [
+      -94.58,
+      39.16
+     ],
+     "text": "MISSOURI RIVER",
+     "size": 40,
+     "color": "white",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -94.68,
+      39.09
+     ],
+     "text": "KANSAS RIVER",
+     "size": 40,
+     "color": "white",
+     "delay": 3.0
+    }
+   ],
+   "stamp": {
+    "text": "1838",
+    "delay": 0.2
+   },
+   "pictures": [
+    {
+     "emoji": "🏘️",
+     "at": [
+      -94.64,
+      39.15
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 3.3
+    }
+   ],
+   "word": {
+    "text": "14 INVESTORS",
+    "sub": "A NEW TOWN",
+    "delay": 1.0,
+    "size": 150
+   }
+  },
+  {
+   "vo": "They almost called it Kawsmouth. Instead they picked Kansas, after the river, named for the Kansa people.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -94.615,
+     39.1
+    ],
+    "zoom": 2600,
+    "pitch": 32,
+    "bearing": -6
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.53,
+      39.055
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.6103,
+      39.1166
+     ],
+     "label": "KAWSMOUTH?",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -94.68,
+      39.06
+     ],
+     "text": "NO KANSAS YET",
+     "size": 48,
+     "color": "white",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -94.69,
+      39.085
+     ],
+     "text": "KANSAS RIVER",
+     "size": 44,
+     "color": "accent",
+     "delay": 3.4
+    },
+    {
+     "at": [
+      -94.72,
+      39.17
+     ],
+     "text": "KANSA PEOPLE",
+     "size": 48,
+     "color": "white",
+     "delay": 5.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "✍️",
+     "at": [
+      -94.56,
+      39.16
+     ],
+     "size": 160,
+     "motion": "bob",
+     "delay": 2.6
+    }
+   ],
+   "word": {
+    "text": "KANSAS",
+    "sub": "NOT KAWSMOUTH, BUT",
+    "delay": 2.8,
+    "size": 170
+   }
+  },
+  {
+   "vo": "In 1850, the Town of Kansas became official, in Jackson County, Missouri.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -94.48,
+     39.06
+    ],
+    "zoom": 1200,
+    "pitch": 30,
+    "bearing": 3
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.28,
+      38.93
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "TOWN OF KANSAS",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.6
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -94.38,
+      39.0
+     ],
+     "text": "JACKSON COUNTY",
+     "size": 46,
+     "color": "white",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -94.66,
+      39.18
+     ],
+     "text": "NO KANSAS YET",
+     "size": 48,
+     "color": "white",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1850",
+    "delay": 0.2
+   },
+   "pictures": [
+    {
+     "emoji": "📜",
+     "at": [
+      -94.62,
+      39.22
+     ],
+     "size": 150,
+     "motion": "bob",
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "vo": "Four years later, Congress created Kansas Territory, right next door. Now there were two Kansases.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -95.3,
+     38.95
+    ],
+    "zoom": 170,
+    "pitch": 28,
+    "bearing": -3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -93.6,
+      38.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS TERRITORY",
+     "label_at": [
+      -96.7,
+      38.7
+     ],
+     "pill": true,
+     "delay": 0.9,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "TOWN OF KANSAS",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1854",
+    "delay": 0.3
+   },
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#1d4ea1"
+      ],
+      "star": [
+       "#ffce00",
+       0.22,
+       [
+        0.5,
+        0.5
+       ]
+      ]
+     },
+     "x": 230,
+     "y": 740,
+     "size": 170,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "delay": 3.2,
+     "say": "I'M KANSAS!",
+     "say_delay": 0.2
+    },
+    {
+     "ball": {
+      "h": [
+       "#d52b1e",
+       "#ffffff",
+       "#0b3fa8"
+      ]
+     },
+     "x": 850,
+     "y": 740,
+     "size": 170,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "delay": 3.6,
+     "say": "NO, I'M KANSAS!",
+     "say_delay": 0.3
+    }
+   ],
+   "word": {
+    "text": "2 KANSASES",
+    "sub": "NOW THERE WERE",
+    "delay": 3.2,
+    "size": 160
+   }
+  },
+  {
+   "vo": "So the town became the City of Kansas, and in 1889, Kansas City.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -94.585,
+     39.095
+    ],
+    "zoom": 2200,
+    "pitch": 34,
+    "bearing": 5
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.52,
+      39.06
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -94.67,
+      39.06
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "CITY OF KANSAS",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1889",
+    "delay": 2.4
+   },
+   "pictures": [
+    {
+     "emoji": "✏️",
+     "at": [
+      -94.62,
+      39.15
+     ],
+     "size": 150,
+     "motion": "shake",
+     "delay": 2.3
+    }
+   ],
+   "word": {
+    "text": "KANSAS CITY",
+    "sub": "RENAMED IN 1889",
+    "delay": 2.6,
+    "size": 160
+   }
+  },
+  {
+   "vo": "Across the line, Wyandotte and its neighbors merged in 1886, under the same name: Kansas City, Kansas.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -94.625,
+     39.1
+    ],
+    "zoom": 2200,
+    "pitch": 34,
+    "bearing": -5
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.55,
+      39.06
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -94.7,
+      39.06
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.6267,
+      39.1135
+     ],
+     "label": "WYANDOTTE",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.6
+    },
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "KANSAS CITY, MO",
+     "side": "right",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1886",
+    "delay": 2.2,
+    "x": 250,
+    "y": 640
+   },
+   "pictures": [
+    {
+     "emoji": "🤝",
+     "at": [
+      -94.6,
+      39.17
+     ],
+     "size": 160,
+     "motion": "pulse",
+     "delay": 2.0
+    }
+   ],
+   "word": {
+    "text": "KANSAS CITY, KS",
+    "sub": "THE SAME NAME",
+    "delay": 4.4,
+    "size": 140
+   }
+  },
+  {
+   "vo": "The wild part: the Chiefs play at Arrowhead, in Missouri. But they're moving to a new dome in Kansas, opening in 2031.",
+   "camera": {
+    "center": [
+     -94.66,
+     39.08
+    ],
+    "zoom": 640,
+    "pitch": 30,
+    "bearing": 2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -94.3,
+      38.95
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -95.0,
+      38.95
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.4839,
+      39.0489
+     ],
+     "label": "ARROWHEAD",
+     "side": "right",
+     "color": "red",
+     "delay": 0.4
+    },
+    {
+     "at": [
+      -94.8309,
+      39.1157
+     ],
+     "label": "NEW DOME, 2031",
+     "side": "left",
+     "color": "blue",
+     "delay": 4.6
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -94.4839,
+       39.0489
+      ],
+      [
+       -94.66,
+       39.12
+      ],
+      [
+       -94.8309,
+       39.1157
+      ]
+     ],
+     "color": "accent",
+     "delay": 3.9,
+     "draw": 1.8,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏈",
+     "at": [
+      -94.4839,
+      39.0489
+     ],
+     "size": 170,
+     "motion": "move",
+     "to": [
+      -94.8309,
+      39.1157
+     ],
+     "move_time": 2.0,
+     "delay": 3.9
+    },
+    {
+     "ball": {
+      "h": [
+       "#d52b1e",
+       "#ffffff",
+       "#0b3fa8"
+      ]
+     },
+     "x": 860,
+     "y": 740,
+     "size": 160,
+     "mood": "sad",
+     "look": "left",
+     "motion": "bob",
+     "delay": 5.2
+    },
+    {
+     "ball": {
+      "h": [
+       "#1d4ea1"
+      ],
+      "star": [
+       "#ffce00",
+       0.22,
+       [
+        0.5,
+        0.5
+       ]
+      ]
+     },
+     "x": 220,
+     "y": 740,
+     "size": 160,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "delay": 5.4
+    }
+   ],
+   "stamp": {
+    "text": "2031",
+    "delay": 5.8
+   },
+   "word": {
+    "text": "KANSAS",
+    "sub": "THE CHIEFS ARE MOVING TO",
+    "delay": 4.2,
+    "size": 170
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -94.6,
+     38.7
+    ],
+    "zoom": 80,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MO"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MISSOURI",
+     "label_at": [
+      -92.5,
+      38.4
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-KS"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "KANSAS",
+     "label_at": [
+      -98.3,
+      38.5
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -94.5786,
+      39.1003
+     ],
+     "label": "KANSAS CITY, MO",
+     "side": "right",
+     "color": "red",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -94.6267,
+      39.1135
+     ],
+     "label": "KANSAS CITY, KS",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.4
+    }
+   ]
+  }
+ ]
+}
