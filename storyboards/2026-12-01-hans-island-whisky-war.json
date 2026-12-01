@@ -1,0 +1,1167 @@
+{
+ "title": "Canada and Denmark share a land border (the Whisky War island)",
+ "style": "satellite",
+ "pitch": 28,
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  6.23,
+  10.6,
+  14.28,
+  20.27,
+  28.42,
+  34.44,
+  41.53,
+  46.88,
+  54.02,
+  60.71
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "CANADA AND",
+    "size": 140
+   },
+   {
+    "text": "DENMARK",
+    "size": 150
+   },
+   {
+    "text": "SHARE A",
+    "size": 120
+   },
+   {
+    "text": "BORDER",
+    "size": 320,
+    "color": "accent"
+   }
+  ],
+  "badge": "AND FOUGHT WITH WHISKY",
+  "camera": {
+   "center": [
+    -64.5,
+    80.4
+   ],
+   "zoom": 34,
+   "pitch": 28
+  },
+  "y": 700
+ },
+ "scenes": [
+  {
+   "vo": "This is Canada. And this is Denmark. They share a land border. Just not where you think.",
+   "camera": {
+    "center": [
+     -50,
+     60
+    ],
+    "zoom": 6.2,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "CANADA",
+     "pill": true,
+     "label_at": [
+      -112,
+      66
+     ],
+     "pulse": true
+    },
+    {
+     "iso": [
+      "DNK"
+     ],
+     "color": "blue",
+     "fill": 0.75,
+     "draw": 0.6,
+     "label": "DENMARK",
+     "pill": true,
+     "label_at": [
+      2,
+      61.5
+     ],
+     "delay": 1.1,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 230,
+     "y": 1150,
+     "size": 180,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "delay": 0.4
+    },
+    {
+     "ball": "DNK",
+     "x": 850,
+     "y": 1150,
+     "size": 180,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "delay": 1.3
+    },
+    {
+     "emoji": "❓",
+     "x": 540,
+     "y": 980,
+     "size": 200,
+     "motion": "pulse",
+     "delay": 4.4
+    }
+   ],
+   "word": {
+    "text": "LAND BORDER",
+    "sub": "THEY SHARE A",
+    "delay": 2.6,
+    "size": 150
+   }
+  },
+  {
+   "vo": "And for almost 40 years, they fought over it with bottles of booze.",
+   "camera": {
+    "center": [
+     -49,
+     61
+    ],
+    "zoom": 6.5,
+    "pitch": 22,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "CANADA",
+     "pill": true,
+     "label_at": [
+      -112,
+      66
+     ],
+     "pulse": true
+    },
+    {
+     "iso": [
+      "DNK"
+     ],
+     "color": "blue",
+     "fill": 0.75,
+     "draw": 0.6,
+     "label": "DENMARK",
+     "pill": true,
+     "label_at": [
+      2,
+      61.5
+     ],
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 230,
+     "y": 1150,
+     "size": 180,
+     "mood": "angry",
+     "look": "right",
+     "motion": "shake",
+     "delay": 0.0
+    },
+    {
+     "ball": "DNK",
+     "x": 850,
+     "y": 1150,
+     "size": 180,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "delay": 0.0
+    },
+    {
+     "emoji": "🥃",
+     "x": 330,
+     "y": 930,
+     "size": 150,
+     "motion": "bob",
+     "delay": 2.2
+    },
+    {
+     "emoji": "🍾",
+     "x": 750,
+     "y": 930,
+     "size": 150,
+     "motion": "bob",
+     "delay": 2.6
+    }
+   ],
+   "stamp": {
+    "text": "~40 YEARS",
+    "delay": 0.6,
+    "x": 540,
+    "y": 640
+   },
+   "word": {
+    "text": "BOOZE",
+    "sub": "THEY FOUGHT WITH",
+    "delay": 2.4,
+    "size": 170
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -48,
+     62
+    ],
+    "zoom": 6.8,
+    "pitch": 24,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "CANADA",
+     "pill": true,
+     "label_at": [
+      -112,
+      66
+     ]
+    },
+    {
+     "iso": [
+      "DNK"
+     ],
+     "color": "blue",
+     "fill": 0.75,
+     "draw": 0.6,
+     "label": "DENMARK",
+     "pill": true,
+     "label_at": [
+      2,
+      61.5
+     ]
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 230,
+     "y": 1150,
+     "size": 180,
+     "mood": "shock",
+     "look": "ahead",
+     "motion": "bob",
+     "delay": 0.9
+    },
+    {
+     "ball": "DNK",
+     "x": 850,
+     "y": 1150,
+     "size": 180,
+     "mood": "shock",
+     "look": "ahead",
+     "motion": "bob",
+     "delay": 0.9
+    },
+    {
+     "emoji": "⏳",
+     "x": 540,
+     "y": 1000,
+     "size": 180,
+     "motion": "shake",
+     "delay": 1.4
+    }
+   ],
+   "word": {
+    "text": "WAIT FOR IT",
+    "sub": "AN EVEN CRAZIER FACT",
+    "delay": 1.2,
+    "size": 150
+   }
+  },
+  {
+   "vo": "Way up north, between Canada's Ellesmere Island and Danish Greenland, sits one tiny rock: Hans Island.",
+   "camera": {
+    "center": [
+     -64.5,
+     79.6
+    ],
+    "zoom": 34,
+    "pitch": 28,
+    "bearing": -4
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -72,
+      80.6
+     ]
+    },
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "GREENLAND (DENMARK)",
+     "pill": true,
+     "label_at": [
+      -58,
+      78.6
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -66.5,
+      80.25
+     ],
+     "text": "NARES STRAIT",
+     "size": 40,
+     "color": "white",
+     "delay": 2.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🪨",
+     "at": [
+      -66.0,
+      80.55
+     ],
+     "size": 120,
+     "motion": "pulse",
+     "delay": 4.4
+    }
+   ],
+   "word": {
+    "text": "HANS ISLAND",
+    "sub": "ONE TINY ROCK",
+    "delay": 4.2,
+    "size": 150
+   }
+  },
+  {
+   "vo": "In 1973, they drew a sea border. But neither would give up Hans Island, so the line just skipped it.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -66.5,
+     80.8
+    ],
+    "zoom": 95,
+    "pitch": 30,
+    "bearing": 18
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -69.4,
+      81.05
+     ]
+    },
+    {
+     "admin1": [
+      "GL-QA"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -63.9,
+      80.6
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -68.52,
+       80.3
+      ],
+      [
+       -68.35,
+       80.4
+      ],
+      [
+       -68.0,
+       80.5
+      ],
+      [
+       -67.83,
+       80.6
+      ],
+      [
+       -67.64,
+       80.7
+      ],
+      [
+       -67.3,
+       80.75
+      ]
+     ],
+     "color": "white",
+     "delay": 1.0,
+     "draw": 1.4,
+     "label": "1973 SEA BORDER",
+     "label_at": [
+      -68.4,
+      80.5
+     ]
+    },
+    {
+     "points": [
+      [
+       -66.0,
+       80.92
+      ],
+      [
+       -65.74,
+       81.0
+      ],
+      [
+       -65.41,
+       81.1
+      ],
+      [
+       -64.58,
+       81.2
+      ],
+      [
+       -63.93,
+       81.3
+      ],
+      [
+       -63.34,
+       81.4
+      ]
+     ],
+     "color": "white",
+     "delay": 1.6,
+     "draw": 1.4
+    }
+   ],
+   "stamp": {
+    "text": "1973",
+    "delay": 0.2
+   },
+   "pictures": [
+    {
+     "emoji": "📜",
+     "x": 540,
+     "y": 1080,
+     "size": 150,
+     "motion": "bob",
+     "delay": 0.8
+    },
+    {
+     "emoji": "❌",
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "size": 110,
+     "motion": "pulse",
+     "delay": 5.2
+    }
+   ],
+   "word": {
+    "text": "SKIPPED IT",
+    "sub": "THE LINE JUST",
+    "delay": 5.4,
+    "size": 150
+   }
+  },
+  {
+   "vo": "In 1984, Canadian soldiers landed, planted a flag, and left a bottle of Canadian whisky.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -66.46,
+     80.826
+    ],
+    "zoom": 150,
+    "pitch": 30,
+    "bearing": 12
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -68.6,
+      81.0
+     ]
+    },
+    {
+     "admin1": [
+      "GL-QA"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -64.4,
+      80.62
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "1984",
+    "delay": 0.2
+   },
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 330,
+     "y": 1180,
+     "size": 200,
+     "mood": "smug",
+     "look": "right",
+     "motion": "bob",
+     "delay": 0.8,
+     "say": "MINE!",
+     "say_delay": 1.0
+    },
+    {
+     "emoji": "🇨🇦",
+     "x": 540,
+     "y": 780,
+     "size": 140,
+     "motion": "bob",
+     "delay": 2.0
+    },
+    {
+     "emoji": "🥃",
+     "x": 420,
+     "y": 980,
+     "size": 120,
+     "motion": "bob",
+     "delay": 3.8
+    }
+   ],
+   "word": {
+    "text": "WHISKY",
+    "sub": "A BOTTLE OF CANADIAN",
+    "delay": 3.9,
+    "size": 170
+   }
+  },
+  {
+   "vo": "Denmark's minister for Greenland flew in, put up a Danish flag, and left schnapps, with a note: Welcome to the Danish island.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -66.4,
+     80.82
+    ],
+    "zoom": 160,
+    "pitch": 30,
+    "bearing": 20
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -68.6,
+      81.0
+     ]
+    },
+    {
+     "admin1": [
+      "GL-QA"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -64.4,
+      80.62
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🚁",
+     "x": 930,
+     "y": 700,
+     "size": 140,
+     "motion": "move",
+     "to": [
+      640,
+      800
+     ],
+     "move_time": 1.8,
+     "delay": 0.5
+    },
+    {
+     "emoji": "🇩🇰",
+     "x": 540,
+     "y": 780,
+     "size": 140,
+     "motion": "bob",
+     "delay": 2.6
+    },
+    {
+     "emoji": "🍾",
+     "x": 420,
+     "y": 980,
+     "size": 120,
+     "motion": "bob",
+     "delay": 3.6
+    },
+    {
+     "ball": "DNK",
+     "x": 760,
+     "y": 1180,
+     "size": 200,
+     "mood": "smug",
+     "look": "left",
+     "motion": "bob",
+     "delay": 4.4,
+     "say": "WELCOME TO THE DANISH ISLAND",
+     "say_delay": 0.4
+    }
+   ],
+   "word": {
+    "text": "SCHNAPPS",
+    "sub": "DENMARK LEFT",
+    "delay": 3.7,
+    "size": 160
+   }
+  },
+  {
+   "vo": "For decades it went on. Flags swapped, bottles left. The Whisky War.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -66.6,
+     80.8
+    ],
+    "zoom": 85,
+    "pitch": 28,
+    "bearing": 8
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -69.6,
+      81.05
+     ]
+    },
+    {
+     "admin1": [
+      "GL-QA"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -63.6,
+      80.6
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 250,
+     "y": 1150,
+     "size": 180,
+     "mood": "angry",
+     "look": "right",
+     "motion": "shake",
+     "delay": 0.0
+    },
+    {
+     "ball": "DNK",
+     "x": 830,
+     "y": 1150,
+     "size": 180,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "delay": 0.0
+    },
+    {
+     "emoji": "🇨🇦",
+     "x": 430,
+     "y": 960,
+     "size": 120,
+     "motion": "bob",
+     "delay": 1.2
+    },
+    {
+     "emoji": "🇩🇰",
+     "x": 650,
+     "y": 960,
+     "size": 120,
+     "motion": "bob",
+     "delay": 1.7
+    },
+    {
+     "emoji": "🥃",
+     "x": 430,
+     "y": 1080,
+     "size": 110,
+     "motion": "bob",
+     "delay": 2.6
+    },
+    {
+     "emoji": "🍾",
+     "x": 650,
+     "y": 1080,
+     "size": 110,
+     "motion": "bob",
+     "delay": 3.0
+    },
+    {
+     "emoji": "⚔️",
+     "x": 540,
+     "y": 1170,
+     "size": 130,
+     "motion": "shake",
+     "delay": 3.6
+    }
+   ],
+   "word": {
+    "text": "WHISKY WAR",
+    "sub": "PEOPLE CALLED IT THE",
+    "delay": 3.6,
+    "size": 160
+   }
+  },
+  {
+   "vo": "In June 2022, they made a deal: split the island along a ravine. And they sealed it by swapping bottles.",
+   "camera": {
+    "center": [
+     -66.46,
+     80.826
+    ],
+    "zoom": 170,
+    "pitch": 32,
+    "bearing": 4
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "ELLESMERE (CANADA)",
+     "pill": true,
+     "label_at": [
+      -68.6,
+      81.0
+     ]
+    },
+    {
+     "admin1": [
+      "GL-QA"
+     ],
+     "color": "blue",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -64.4,
+      80.62
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.0
+    }
+   ],
+   "stamp": {
+    "text": "JUNE 2022",
+    "delay": 0.2
+   },
+   "pictures": [
+    {
+     "emoji": "✂️",
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "size": 150,
+     "motion": "pulse",
+     "delay": 1.6
+    },
+    {
+     "ball": "CAN",
+     "x": 250,
+     "y": 1180,
+     "size": 180,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "ball": "DNK",
+     "x": 830,
+     "y": 1180,
+     "size": 180,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "delay": 0.6,
+     "say": "DEAL!",
+     "say_delay": 0.6
+    },
+    {
+     "emoji": "🥃",
+     "x": 300,
+     "y": 1000,
+     "size": 120,
+     "motion": "move",
+     "to": [
+      780,
+      1000
+     ],
+     "move_time": 1.2,
+     "delay": 4.4
+    },
+    {
+     "emoji": "🍾",
+     "x": 780,
+     "y": 940,
+     "size": 120,
+     "motion": "move",
+     "to": [
+      300,
+      940
+     ],
+     "move_time": 1.2,
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "SPLIT IT",
+    "sub": "ALONG A RAVINE",
+    "delay": 2.0,
+    "size": 160
+   }
+  },
+  {
+   "vo": "The crazy part? Greenland is the biggest island on Earth, and that line is its first land border ever.",
+   "camera": {
+    "center": [
+     -48,
+     74.5
+    ],
+    "zoom": 13.5,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -38,
+      78
+     ],
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "CANADA",
+     "pill": true,
+     "label_at": [
+      -80,
+      73
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "ITS FIRST LAND BORDER",
+     "side": "right",
+     "color": "accent",
+     "delay": 3.4
+    }
+   ],
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#ffffff",
+       "#d00c33"
+      ]
+     },
+     "x": 680,
+     "y": 1200,
+     "size": 190,
+     "mood": "shock",
+     "look": "left",
+     "motion": "bob",
+     "delay": 1.0,
+     "say": "MY FIRST BORDER!",
+     "say_delay": 3.0
+    }
+   ],
+   "word": {
+    "text": "1ST BORDER",
+    "sub": "THE BIGGEST ISLAND ON EARTH",
+    "delay": 0.8,
+    "size": 160
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -52,
+     64
+    ],
+    "zoom": 7.2,
+    "pitch": 22,
+    "bearing": -3
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "CANADA",
+     "pill": true,
+     "label_at": [
+      -112,
+      66
+     ]
+    },
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "GREENLAND",
+     "pill": true,
+     "label_at": [
+      -41,
+      73
+     ]
+    },
+    {
+     "iso": [
+      "DNK"
+     ],
+     "color": "blue",
+     "fill": 0.75,
+     "draw": 0.6,
+     "label": "DENMARK",
+     "pill": true,
+     "label_at": [
+      2,
+      61.5
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.458,
+      80.826
+     ],
+     "label": "HANS ISLAND",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CAN",
+     "x": 230,
+     "y": 1180,
+     "size": 170,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "delay": 0.0
+    },
+    {
+     "ball": "DNK",
+     "x": 850,
+     "y": 1180,
+     "size": 170,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "delay": 0.0
+    }
+   ]
+  }
+ ]
+}
