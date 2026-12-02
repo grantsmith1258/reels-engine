@@ -1,0 +1,1174 @@
+{
+ "title": "Two New York menorahs fought over 'world's largest'",
+ "style": "satellite",
+ "pitch": 30,
+ "admin1_borders": [],
+ "min_pause": 0.25,
+ "outro_hold": 1.8,
+ "cuts": [
+  6.87,
+  12.04,
+  16.5,
+  22.65,
+  30.06,
+  36.63,
+  42.17,
+  50.5,
+  56.37,
+  62.57
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "NEW YORK HAS",
+    "size": 140
+   },
+   {
+    "text": "TWO",
+    "size": 340,
+    "color": "accent"
+   },
+   {
+    "text": "\"WORLD'S LARGEST\"",
+    "size": 125
+   },
+   {
+    "text": "MENORAHS",
+    "size": 150
+   }
+  ],
+  "badge": "A COURT HAD TO PICK ONE",
+  "camera": {
+   "center": [
+    -73.972,
+    40.765
+   ],
+   "zoom": 3000,
+   "pitch": 30
+  },
+  "y": 700
+ },
+ "scenes": [
+  {
+   "vo": "New York has two giant menorahs that both claimed to be the world's largest. A rabbinical court had to pick one.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.72
+    ],
+    "zoom": 3400,
+    "pitch": 30,
+    "bearing": 0
+   },
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "MANHATTAN MENORAH",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "BROOKLYN MENORAH",
+     "side": "right",
+     "color": "orange",
+     "delay": 0.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.787795721925136
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.697695721925136
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "⚖️",
+     "x": 850,
+     "y": 640,
+     "size": 180,
+     "motion": "shake",
+     "label": "RABBINICAL COURT",
+     "label_size": 38,
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "WORLD'S LARGEST",
+    "sub": "BOTH CLAIMED",
+    "size": 130,
+    "delay": 2.0
+   }
+  },
+  {
+   "vo": "One's in Manhattan, by Central Park. The other's in Brooklyn, by Prospect Park.",
+   "camera": {
+    "center": [
+     -73.968,
+     40.722
+    ],
+    "zoom": 3000,
+    "pitch": 30,
+    "bearing": -8
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "BY CENTRAL PARK",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.6
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "BY PROSPECT PARK",
+     "side": "right",
+     "color": "orange",
+     "delay": 2.8
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.995,
+      40.745
+     ],
+     "text": "MANHATTAN",
+     "size": 56,
+     "color": "blue",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -73.94,
+      40.64
+     ],
+     "text": "BROOKLYN",
+     "size": 56,
+     "color": "orange",
+     "delay": 2.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.79091515151515
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.70081515151515
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "ball": {
+      "h": [
+       "#1f4fa8",
+       "#ffffff"
+      ]
+     },
+     "x": 200,
+     "y": 1390,
+     "size": 160,
+     "mood": "happy",
+     "look": "right",
+     "motion": "bob",
+     "label": "MANHATTAN",
+     "label_size": 38,
+     "delay": 0.4
+    },
+    {
+     "ball": {
+      "h": [
+       "#ffffff",
+       "#f5a623"
+      ]
+     },
+     "x": 880,
+     "y": 1390,
+     "size": 160,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "label": "BROOKLYN",
+     "label_size": 38,
+     "delay": 2.7
+    }
+   ]
+  },
+  {
+   "vo": "But stay to the end: the court's reason is even crazier.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.72
+    ],
+    "zoom": 3200,
+    "pitch": 30,
+    "bearing": 6
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.789257954545455
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.699157954545456
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "ball": {
+      "h": [
+       "#1f4fa8",
+       "#ffffff"
+      ]
+     },
+     "x": 190,
+     "y": 1020,
+     "size": 180,
+     "mood": "smug",
+     "look": "right",
+     "motion": "bob",
+     "label": "MANHATTAN",
+     "label_size": 36,
+     "delay": 0.2
+    },
+    {
+     "ball": {
+      "h": [
+       "#ffffff",
+       "#f5a623"
+      ]
+     },
+     "x": 890,
+     "y": 1020,
+     "size": 180,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "label": "BROOKLYN",
+     "label_size": 36,
+     "delay": 0.4
+    },
+    {
+     "emoji": "⚖️",
+     "x": 540,
+     "y": 620,
+     "size": 170,
+     "motion": "pulse",
+     "delay": 1.0
+    }
+   ],
+   "word": {
+    "text": "WAIT FOR IT",
+    "sub": "STAY TO THE END",
+    "size": 160,
+    "delay": 1.6
+   }
+  },
+  {
+   "vo": "Weirder still, both stand in squares with the same name. Grand Army Plaza.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.719
+    ],
+    "zoom": 3400,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "GRAND ARMY PLAZA",
+     "side": "right",
+     "color": "accent",
+     "delay": 2.4
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "GRAND ARMY PLAZA",
+     "side": "right",
+     "color": "accent",
+     "delay": 3.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.995,
+      40.745
+     ],
+     "text": "MANHATTAN",
+     "size": 56,
+     "color": "blue",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -73.94,
+      40.64
+     ],
+     "text": "BROOKLYN",
+     "size": 56,
+     "color": "orange",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.787795721925136
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.697695721925136
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    }
+   ],
+   "word": {
+    "text": "SAME NAME",
+    "sub": "BOTH SQUARES ARE CALLED",
+    "size": 170,
+    "delay": 1.0
+   }
+  },
+  {
+   "vo": "Manhattan's came first. In 1977, a senator and a rabbi rode a Con Edison cherry picker to light it.",
+   "camera": {
+    "center": [
+     -73.9745,
+     40.7665
+    ],
+    "zoom": 9000,
+    "pitch": 38,
+    "bearing": 12
+   },
+   "camera_move": 1.4,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "GRAND ARMY PLAZA",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -73.955,
+      40.786
+     ],
+     "text": "CENTRAL PARK",
+     "size": 48,
+     "color": "white",
+     "delay": 0.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.77450101010101
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 0.3
+    },
+    {
+     "emoji": "🏗️",
+     "x": 300,
+     "y": 1240,
+     "to": [
+      300,
+      1090
+     ],
+     "motion": "move",
+     "move_time": 2.0,
+     "size": 180,
+     "label": "CON EDISON CHERRY PICKER",
+     "label_size": 36,
+     "delay": 3.4
+    },
+    {
+     "emoji": "🏛️",
+     "x": 830,
+     "y": 1000,
+     "size": 150,
+     "motion": "bob",
+     "label": "A SENATOR",
+     "label_size": 38,
+     "delay": 3.0
+    },
+    {
+     "emoji": "🔥",
+     "at": [
+      -73.973,
+      40.78123501683502
+     ],
+     "size": 100,
+     "motion": "pulse",
+     "delay": 5.6
+    }
+   ],
+   "stamp": {
+    "text": "1977",
+    "delay": 1.4,
+    "x": 830,
+    "y": 600
+   },
+   "word": {
+    "text": "FIRST",
+    "sub": "MANHATTAN CAME",
+    "size": 190,
+    "delay": 0.4,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "In the mid-1980s, a Park Slope rabbi put up his own in Brooklyn, and called it the world's largest too.",
+   "camera": {
+    "center": [
+     -73.9735,
+     40.6705
+    ],
+    "zoom": 8000,
+    "pitch": 38,
+    "bearing": -10
+   },
+   "camera_move": 1.6,
+   "tint": "parchment",
+   "pins": [
+    {
+     "at": [
+      -73.98,
+      40.671
+     ],
+     "label": "PARK SLOPE",
+     "side": "left",
+     "color": "orange",
+     "delay": 0.9
+    },
+    {
+     "at": [
+      -73.969,
+      40.6602
+     ],
+     "label": "PROSPECT PARK",
+     "side": "left",
+     "color": "teal",
+     "delay": 1.6
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "GRAND ARMY PLAZA",
+     "side": "right",
+     "color": "orange",
+     "delay": 2.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.685663636363635
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 2.8
+    },
+    {
+     "ball": {
+      "h": [
+       "#ffffff",
+       "#f5a623"
+      ]
+     },
+     "x": 840,
+     "y": 1180,
+     "size": 180,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "say": "WORLD'S LARGEST!",
+     "say_delay": 1.2,
+     "delay": 3.8
+    }
+   ],
+   "stamp": {
+    "text": "MID-1980s",
+    "delay": 0.3,
+    "x": 800,
+    "y": 600
+   },
+   "word": {
+    "text": "ME TOO",
+    "sub": "BROOKLYN CLAIMED IT",
+    "size": 190,
+    "delay": 4.4,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "For about thirty years, New York had two world champions, six miles apart.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.72
+    ],
+    "zoom": 3300,
+    "pitch": 30,
+    "bearing": 4
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "MANHATTAN MENORAH",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "BROOKLYN MENORAH",
+     "side": "right",
+     "color": "orange",
+     "delay": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9701,
+       40.6743
+      ]
+     ],
+     "color": "accent",
+     "label": "6 MILES",
+     "label_at": [
+      -73.952,
+      40.72
+     ],
+     "delay": 3.0,
+     "draw": 1.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.7885046831956
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.6984046831956
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "🏆",
+     "at": [
+      -74.005,
+      40.7644
+     ],
+     "size": 120,
+     "motion": "bob",
+     "delay": 0.8
+    },
+    {
+     "emoji": "🏆",
+     "at": [
+      -74.002,
+      40.6743
+     ],
+     "size": 120,
+     "motion": "bob",
+     "delay": 1.3
+    }
+   ],
+   "word": {
+    "text": "2 CHAMPIONS",
+    "sub": "FOR ABOUT 30 YEARS",
+    "size": 160,
+    "delay": 1.6
+   }
+  },
+  {
+   "vo": "Then in 2016, the fight went to a rabbinical court. On December 1st, it ruled for Manhattan, because it used the title first.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.722
+    ],
+    "zoom": 3000,
+    "pitch": 30,
+    "bearing": 10
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 4.9,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.79091515151515
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.70081515151515
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "⚖️",
+     "x": 220,
+     "y": 590,
+     "size": 190,
+     "motion": "shake",
+     "label": "RABBINICAL COURT",
+     "label_size": 38,
+     "delay": 0.9
+    },
+    {
+     "ball": {
+      "h": [
+       "#1f4fa8",
+       "#ffffff"
+      ]
+     },
+     "x": 190,
+     "y": 1050,
+     "size": 170,
+     "mood": "smug",
+     "look": "right",
+     "motion": "bob",
+     "label": "MANHATTAN",
+     "label_size": 36,
+     "say": "WE SAID IT FIRST!",
+     "say_delay": 2.0,
+     "delay": 5.0
+    },
+    {
+     "ball": {
+      "h": [
+       "#ffffff",
+       "#f5a623"
+      ]
+     },
+     "x": 890,
+     "y": 1050,
+     "size": 170,
+     "mood": "shock",
+     "look": "left",
+     "motion": "shake",
+     "label": "BROOKLYN",
+     "label_size": 36,
+     "delay": 5.4
+    }
+   ],
+   "stamp": {
+    "text": "DEC 1, 2016",
+    "delay": 0.4,
+    "x": 800,
+    "y": 600
+   },
+   "word": {
+    "text": "MANHATTAN WINS",
+    "sub": "IT USED THE TITLE FIRST",
+    "size": 140,
+    "delay": 5.6,
+    "y": 1460
+   }
+  },
+  {
+   "vo": "Brooklyn's is now billed as Brooklyn's largest. And Hanukkah starts this Friday at sundown.",
+   "camera": {
+    "center": [
+     -73.9705,
+     40.6765
+    ],
+    "zoom": 7000,
+    "pitch": 36,
+    "bearing": 8
+   },
+   "camera_move": 1.6,
+   "pins": [
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "BROOKLYN'S LARGEST",
+     "side": "right",
+     "color": "orange",
+     "delay": 0.6
+    },
+    {
+     "at": [
+      -73.969,
+      40.6602
+     ],
+     "label": "PROSPECT PARK",
+     "side": "left",
+     "color": "teal",
+     "delay": 0.3
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.687287012987014
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🌅",
+     "x": 830,
+     "y": 660,
+     "size": 180,
+     "motion": "bob",
+     "label": "FRIDAY AT SUNDOWN",
+     "label_size": 38,
+     "delay": 3.4
+    }
+   ],
+   "word": {
+    "text": "HANUKKAH",
+    "sub": "STARTS THIS FRIDAY",
+    "size": 170,
+    "delay": 3.2,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "The crazy part? Brooklyn's menorah is about six inches taller. It lost the title anyway.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.72
+    ],
+    "zoom": 3400,
+    "pitch": 30,
+    "bearing": -6
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "x": 330,
+     "y": 980,
+     "size": 250,
+     "motion": "bob",
+     "label": "MANHATTAN",
+     "label_size": 40,
+     "delay": 1.0
+    },
+    {
+     "emoji": "🕎",
+     "x": 760,
+     "y": 965,
+     "size": 275,
+     "motion": "bob",
+     "label": "BROOKLYN",
+     "label_size": 40,
+     "delay": 1.3
+    },
+    {
+     "emoji": "❌",
+     "x": 760,
+     "y": 930,
+     "size": 220,
+     "motion": "pulse",
+     "label": "STILL LOST",
+     "label_size": 40,
+     "delay": 4.4
+    }
+   ],
+   "word": {
+    "text": "+6 INCHES",
+    "sub": "BROOKLYN'S IS TALLER",
+    "size": 180,
+    "delay": 1.8,
+    "y": 1460
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -73.972,
+     40.725
+    ],
+    "zoom": 2300,
+    "pitch": 30,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "shape": [
+      [
+       -73.973,
+       40.7644
+      ],
+      [
+       -73.9819,
+       40.7681
+      ],
+      [
+       -73.958,
+       40.8006
+      ],
+      [
+       -73.9497,
+       40.7968
+      ]
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "draw": 0.8,
+     "delay": 0.1,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.973,
+      40.7644
+     ],
+     "label": "MANHATTAN MENORAH",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -73.9701,
+      40.6743
+     ],
+     "label": "BROOKLYN MENORAH",
+     "side": "right",
+     "color": "orange",
+     "delay": 0.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.973,
+      40.79898498023716
+     ],
+     "size": 130,
+     "motion": "bob",
+     "delay": 0.2
+    },
+    {
+     "emoji": "🕎",
+     "at": [
+      -73.9701,
+      40.70888498023716
+     ],
+     "size": 130,
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
