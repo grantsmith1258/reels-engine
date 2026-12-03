@@ -1,0 +1,616 @@
+{
+ "title": "Why Hanukkah moves every year",
+ "style": "satellite",
+ "pitch": 30,
+ "admin1_borders": [],
+ "min_pause": 0.25,
+ "outro_hold": 1.8,
+ "cuts": [
+  7.24,
+  12.19,
+  16.4,
+  23.06,
+  30.17,
+  38.42,
+  46.85,
+  53.9,
+  63.26
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "HANUKKAH",
+    "size": 160
+   },
+   {
+    "text": "3 WEEKS",
+    "size": 320,
+    "color": "accent"
+   },
+   {
+    "text": "APART",
+    "size": 150
+   }
+  ],
+  "badge": "DEC 4 THIS YEAR, DEC 24 NEXT",
+  "camera": {
+   "center": [
+    35.6,
+    30.4
+   ],
+   "zoom": 70,
+   "pitch": 30
+  },
+  "y": 720
+ },
+ "scenes": [
+  {
+   "vo": "Hanukkah starts this Friday, December 4th. Next year? Christmas Eve. Same holiday, three weeks apart.",
+   "camera": {
+    "center": [
+     37.2,
+     31.2
+    ],
+    "zoom": 70,
+    "pitch": 30,
+    "bearing": -6
+   },
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "x": 540,
+     "y": 820,
+     "size": 230,
+     "motion": "bob",
+     "label": "DEC 4, 2026",
+     "label_size": 46,
+     "delay": 0.2
+    },
+    {
+     "emoji": "🎄",
+     "x": 900,
+     "y": 820,
+     "size": 230,
+     "motion": "bob",
+     "label": "DEC 24, 2027",
+     "label_size": 46,
+     "delay": 3.4
+    }
+   ],
+   "word": {
+    "text": "3 WEEKS APART",
+    "sub": "SAME HOLIDAY",
+    "size": 130,
+    "delay": 5.0
+   }
+  },
+  {
+   "vo": "In 2013 it started on Thanksgiving, and Americans called it Thanksgivukkah.",
+   "camera": {
+    "center": [
+     -96,
+     38.5
+    ],
+    "zoom": 24,
+    "pitch": 26,
+    "bearing": 4
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "green",
+     "fill": 0.4,
+     "label": "USA",
+     "label_at": [
+      -106,
+      44
+     ],
+     "pill": true
+    }
+   ],
+   "stamp": {
+    "text": "2013",
+    "delay": 0.3
+   },
+   "pictures": [
+    {
+     "emoji": "🦃",
+     "x": 420,
+     "y": 1080,
+     "size": 200,
+     "motion": "bob",
+     "delay": 0.9
+    },
+    {
+     "emoji": "🕎",
+     "x": 720,
+     "y": 1080,
+     "size": 200,
+     "motion": "bob",
+     "delay": 1.6
+    }
+   ],
+   "word": {
+    "text": "THANKSGIVUKKAH",
+    "sub": "AMERICANS CALLED IT",
+    "size": 120,
+    "delay": 2.8
+   }
+  },
+  {
+   "vo": "But wait until the end for the strangest part of this calendar.",
+   "camera": {
+    "center": [
+     38.0,
+     31.0
+    ],
+    "zoom": 30,
+    "pitch": 28,
+    "bearing": 10
+   },
+   "camera_move": 1.6,
+   "highlight": [],
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⏳",
+     "x": 760,
+     "y": 830,
+     "size": 240,
+     "motion": "shake",
+     "label": "WAIT FOR IT...",
+     "label_size": 46,
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "vo": "Hanukkah never really moves. It always starts on the 25th of Kislev, a month on the Hebrew calendar.",
+   "camera": {
+    "center": [
+     35.6,
+     31.7
+    ],
+    "zoom": 110,
+    "pitch": 32,
+    "bearing": 8
+   },
+   "camera_move": 1.3,
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      36.0,
+      32.5
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 0.4
+    },
+    {
+     "emoji": "📅",
+     "x": 800,
+     "y": 1000,
+     "size": 200,
+     "motion": "pulse",
+     "label": "HEBREW CALENDAR",
+     "label_size": 40,
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "25 KISLEV",
+    "sub": "ALWAYS STARTS ON",
+    "size": 150,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "That calendar follows the moon. Twelve moon months make about 354 days, eleven short of a sun year.",
+   "camera": {
+    "center": [
+     38.5,
+     30.5
+    ],
+    "zoom": 45,
+    "pitch": 28,
+    "bearing": -10
+   },
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌙",
+     "x": 600,
+     "y": 800,
+     "size": 220,
+     "motion": "pulse",
+     "label": "12 MOON MONTHS",
+     "label_size": 40,
+     "delay": 0.3
+    },
+    {
+     "emoji": "☀️",
+     "x": 880,
+     "y": 800,
+     "size": 220,
+     "motion": "spin",
+     "speed": 0.15,
+     "label": "SUN YEAR: 365",
+     "label_size": 40,
+     "delay": 5.2
+    }
+   ],
+   "word": {
+    "text": "354 DAYS",
+    "sub": "ABOUT",
+    "size": 150,
+    "delay": 2.8
+   }
+  },
+  {
+   "vo": "So Hanukkah slides about eleven days earlier on our calendar. Last year it began December 14th. This year, December 4th.",
+   "camera": {
+    "center": [
+     35.4,
+     31.6
+    ],
+    "zoom": 160,
+    "pitch": 34,
+    "bearing": 14
+   },
+   "camera_move": 1.1,
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "x": 880,
+     "y": 720,
+     "size": 200,
+     "motion": "move",
+     "to": [
+      380,
+      720
+     ],
+     "move_time": 4.0,
+     "label": "SLIDING EARLIER",
+     "label_size": 40,
+     "delay": 0.6
+    }
+   ],
+   "stamp": {
+    "text": "DEC 14",
+    "delay": 4.0,
+    "x": 830,
+    "y": 640
+   },
+   "word": {
+    "text": "11 DAYS",
+    "sub": "EARLIER EACH YEAR",
+    "size": 150,
+    "delay": 1.6
+   }
+  },
+  {
+   "vo": "Left alone, it would drift into summer. So seven times every 19 years, the Hebrew calendar adds a whole 13th month.",
+   "camera": {
+    "center": [
+     38.0,
+     31.0
+    ],
+    "zoom": 40,
+    "pitch": 28,
+    "bearing": -14
+   },
+   "camera_move": 1.2,
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏖️",
+     "x": 760,
+     "y": 780,
+     "size": 230,
+     "motion": "shake",
+     "label": "HANUKKAH IN SUMMER?",
+     "label_size": 42,
+     "delay": 0.4
+    },
+    {
+     "emoji": "📅",
+     "x": 760,
+     "y": 1080,
+     "size": 190,
+     "motion": "pulse",
+     "label": "+1 MONTH",
+     "label_size": 44,
+     "delay": 5.8
+    }
+   ],
+   "word": {
+    "text": "13TH MONTH",
+    "sub": "7 TIMES EVERY 19 YEARS",
+    "size": 150,
+    "delay": 3.4
+   }
+  },
+  {
+   "vo": "This year is one of them. The extra month arrives in early 2027, pushing Hanukkah all the way to Christmas Eve.",
+   "camera": {
+    "center": [
+     35.5,
+     31.9
+    ],
+    "zoom": 95,
+    "pitch": 32,
+    "bearing": 6
+   },
+   "camera_move": 1.2,
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "stamp": {
+    "text": "2027",
+    "delay": 1.6
+   },
+   "pictures": [
+    {
+     "emoji": "🎄",
+     "x": 540,
+     "y": 950,
+     "size": 250,
+     "motion": "bob",
+     "label": "DEC 24, 2027",
+     "label_size": 46,
+     "delay": 4.4
+    }
+   ],
+   "word": {
+    "text": "CHRISTMAS EVE",
+    "sub": "HANUKKAH STARTS ON",
+    "size": 130,
+    "delay": 4.8
+   }
+  },
+  {
+   "vo": "And the strangest part? The month names came from Babylon, in today's Iraq. Jewish exiles carried them home to Jerusalem about 2,500 years ago.",
+   "camera": {
+    "center": [
+     39.4,
+     32.4
+    ],
+    "zoom": 52,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "camera_move": 1.3,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "IRQ"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "IRAQ",
+     "label_at": [
+      43.6,
+      33.6
+     ],
+     "pill": true,
+     "delay": 3.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.4209,
+      32.5364
+     ],
+     "label": "BABYLON",
+     "side": "right",
+     "color": "orange",
+     "delay": 1.4
+    },
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       44.4209,
+       32.5364
+      ],
+      [
+       41.0,
+       35.2
+      ],
+      [
+       37.6,
+       35.0
+      ],
+      [
+       35.6,
+       33.2
+      ],
+      [
+       35.2137,
+       31.7683
+      ]
+     ],
+     "color": "accent",
+     "delay": 5.6,
+     "draw": 2.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "at": [
+      46.0,
+      31.0
+     ],
+     "size": 150,
+     "motion": "bob",
+     "delay": 1.8
+    }
+   ],
+   "word": {
+    "text": "2,500 YEARS",
+    "sub": "ABOUT",
+    "size": 150,
+    "delay": 7.4
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     39.5,
+     32.0
+    ],
+    "zoom": 45,
+    "pitch": 28,
+    "bearing": 2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "IRQ"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "IRAQ",
+     "label_at": [
+      43.6,
+      33.6
+     ],
+     "pill": true,
+     "delay": 0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      44.4209,
+      32.5364
+     ],
+     "label": "BABYLON",
+     "side": "right",
+     "color": "orange",
+     "delay": 0
+    },
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      36.3,
+      33.9
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
