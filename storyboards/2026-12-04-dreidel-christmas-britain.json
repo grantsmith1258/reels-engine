@@ -1,0 +1,892 @@
+{
+ "title": "The dreidel started as a Christmas gambling game in Britain",
+ "style": "satellite",
+ "pitch": 30,
+ "admin1_borders": [],
+ "min_pause": 0.25,
+ "outro_hold": 1.8,
+ "cuts": [
+  5.03,
+  10.09,
+  14.99,
+  23.29,
+  29.95,
+  38.2,
+  43.26,
+  50.91,
+  58.79
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "THE DREIDEL WAS A",
+    "size": 115
+   },
+   {
+    "text": "CHRISTMAS",
+    "size": 250,
+    "color": "accent"
+   },
+   {
+    "text": "GAMBLING TOP",
+    "size": 140
+   }
+  ],
+  "badge": "IT STARTED IN BRITAIN",
+  "camera": {
+   "center": [
+    -3.5,
+    57.5
+   ],
+   "zoom": 62,
+   "pitch": 30
+  },
+  "y": 600
+ },
+ "scenes": [
+  {
+   "vo": "The dreidel didn't start in Israel. It started as a Christmas gambling top in Britain.",
+   "camera": {
+    "center": [
+     -4.0,
+     53.6
+    ],
+    "zoom": 60,
+    "pitch": 30,
+    "bearing": -6
+   },
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "label": "BRITAIN",
+     "label_at": [
+      -1.6,
+      52.6
+     ],
+     "pill": true,
+     "delay": 0.1,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "IRL"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "label": "IRELAND",
+     "label_at": [
+      -8.0,
+      53.2
+     ],
+     "pill": true,
+     "delay": 0.6
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "GBR",
+     "x": 870,
+     "y": 860,
+     "size": 220,
+     "mood": "smug",
+     "look": "left",
+     "delay": 0.3,
+     "motion": "bob"
+    },
+    {
+     "emoji": "🎄",
+     "x": 230,
+     "y": 800,
+     "size": 200,
+     "motion": "bob",
+     "delay": 2.6
+    },
+    {
+     "emoji": "🪙",
+     "x": 560,
+     "y": 1180,
+     "size": 150,
+     "motion": "spin",
+     "speed": 1.2,
+     "delay": 3.2
+    }
+   ],
+   "word": {
+    "text": "GAMBLING TOP",
+    "sub": "A CHRISTMAS",
+    "size": 130,
+    "delay": 2.8
+   }
+  },
+  {
+   "vo": "In England and Ireland it was called a teetotum, and people bet on it at Christmas.",
+   "camera": {
+    "center": [
+     -3.4,
+     53.0
+    ],
+    "zoom": 80,
+    "pitch": 32,
+    "bearing": 6
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "label": "BRITAIN",
+     "label_at": [
+      -1.6,
+      52.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "IRL"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "label": "IRELAND",
+     "label_at": [
+      -8.0,
+      53.2
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "LONDON",
+     "side": "right",
+     "color": "red",
+     "delay": 0.4
+    },
+    {
+     "at": [
+      -6.2603,
+      53.3498
+     ],
+     "label": "DUBLIN",
+     "side": "right",
+     "color": "green",
+     "delay": 0.9
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "IRL",
+     "x": 170,
+     "y": 720,
+     "size": 190,
+     "mood": "happy",
+     "look": "right",
+     "delay": 0.6
+    },
+    {
+     "ball": "GBR",
+     "x": 880,
+     "y": 790,
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "delay": 0.6
+    },
+    {
+     "emoji": "🪙",
+     "x": 545,
+     "y": 980,
+     "size": 140,
+     "motion": "bob",
+     "label": "PLACE YOUR BETS",
+     "label_size": 40,
+     "delay": 3.0
+    }
+   ],
+   "word": {
+    "text": "TEETOTUM",
+    "sub": "IT WAS CALLED A",
+    "size": 150,
+    "delay": 1.8
+   }
+  },
+  {
+   "vo": "But wait until the end, because one letter changes depending on where you spin it.",
+   "camera": {
+    "center": [
+     -3.0,
+     53.4
+    ],
+    "zoom": 45,
+    "pitch": 28,
+    "bearing": -12
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "label": "BRITAIN",
+     "label_at": [
+      -1.6,
+      52.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "IRL"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "label": "IRELAND",
+     "label_at": [
+      -8.0,
+      53.2
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⏳",
+     "x": 760,
+     "y": 860,
+     "size": 230,
+     "motion": "shake",
+     "label": "WAIT FOR IT...",
+     "label_size": 44,
+     "delay": 1.0
+    },
+    {
+     "emoji": "🔤",
+     "x": 330,
+     "y": 1170,
+     "size": 190,
+     "motion": "pulse",
+     "label": "ONE LETTER CHANGES",
+     "label_size": 40,
+     "delay": 2.4
+    }
+   ]
+  },
+  {
+   "vo": "English tops had a letter for each rule: T for take all, H for half, N for nothing, P for put in.",
+   "camera": {
+    "center": [
+     -0.6,
+     52.6
+    ],
+    "zoom": 120,
+    "pitch": 34,
+    "bearing": 8
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "label": "BRITAIN",
+     "label_at": [
+      -1.6,
+      52.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "IRL"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "label": "IRELAND",
+     "label_at": [
+      -8.0,
+      53.2
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -0.1276,
+      51.5072
+     ],
+     "label": "LONDON",
+     "side": "right",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      0.6,
+      54.2
+     ],
+     "text": "T = TAKE ALL",
+     "size": 54,
+     "color": "accent",
+     "delay": 1.9
+    },
+    {
+     "at": [
+      0.9,
+      53.55
+     ],
+     "text": "H = HALF",
+     "size": 54,
+     "color": "accent",
+     "delay": 3.5
+    },
+    {
+     "at": [
+      1.2,
+      52.9
+     ],
+     "text": "N = NOTHING",
+     "size": 54,
+     "color": "accent",
+     "delay": 4.7
+    },
+    {
+     "at": [
+      1.5,
+      52.25
+     ],
+     "text": "P = PUT IN",
+     "size": 54,
+     "color": "accent",
+     "delay": 6.0
+    }
+   ],
+   "word": {
+    "text": "T  H  N  P",
+    "sub": "ENGLISH TOPS",
+    "size": 150,
+    "delay": 0.9
+   }
+  },
+  {
+   "vo": "The game crossed to Germany, where it became the trendel, with German letters: N, G, H, S.",
+   "camera": {
+    "center": [
+     4.0,
+     52.4
+    ],
+    "zoom": 48,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "label": "BRITAIN",
+     "label_at": [
+      -1.6,
+      52.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "DEU"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "GERMANY",
+     "label_at": [
+      10.4,
+      51.0
+     ],
+     "pill": true,
+     "delay": 1.6
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -1.0,
+       52.0
+      ],
+      [
+       2.5,
+       52.6
+      ],
+      [
+       6.0,
+       52.0
+      ],
+      [
+       10.4,
+       51.2
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.4,
+     "draw": 1.8
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "DEU",
+     "x": 820,
+     "y": 1000,
+     "size": 200,
+     "mood": "happy",
+     "look": "left",
+     "delay": 1.8,
+     "say": "N G H S",
+     "say_delay": 4.2
+    }
+   ],
+   "word": {
+    "text": "TRENDEL",
+    "sub": "IN GERMANY IT BECAME THE",
+    "size": 150,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "Yiddish-speaking Jews in Germany and Eastern Europe played it too, and wrote those letters in Hebrew: nun, gimel, hey, shin.",
+   "camera": {
+    "center": [
+     18.0,
+     51.4
+    ],
+    "zoom": 32,
+    "pitch": 30,
+    "bearing": 6
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "DEU"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "GERMANY",
+     "label_at": [
+      10.4,
+      51.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "POL",
+      "UKR",
+      "BLR",
+      "LTU"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "label": "EASTERN EUROPE",
+     "label_at": [
+      25.0,
+      51.5
+     ],
+     "pill": true,
+     "delay": 1.8
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       10.4,
+       51.2
+      ],
+      [
+       15.0,
+       51.8
+      ],
+      [
+       20.0,
+       52.0
+      ],
+      [
+       25.0,
+       51.5
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.0,
+     "draw": 2.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "✍️",
+     "x": 300,
+     "y": 780,
+     "size": 180,
+     "motion": "bob",
+     "label": "NUN · GIMEL · HEY · SHIN",
+     "label_size": 38,
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "HEBREW",
+    "sub": "LETTERS WRITTEN IN",
+    "size": 150,
+    "delay": 5.4
+   }
+  },
+  {
+   "vo": "Later, people read them as a Hanukkah message: a great miracle happened there.",
+   "camera": {
+    "center": [
+     30.0,
+     38.5
+    ],
+    "zoom": 20,
+    "pitch": 26,
+    "bearing": -6
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "DEU"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "GERMANY",
+     "label_at": [
+      10.4,
+      51.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "POL",
+      "UKR",
+      "BLR",
+      "LTU"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "label": "EASTERN EUROPE",
+     "label_at": [
+      25.0,
+      51.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "ISR"
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "label": "ISRAEL",
+     "label_at": [
+      34.9,
+      31.0
+     ],
+     "pill": true,
+     "delay": 1.2
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       25.0,
+       51.5
+      ],
+      [
+       29.5,
+       45.5
+      ],
+      [
+       33.5,
+       38.0
+      ],
+      [
+       35.2137,
+       31.7683
+      ]
+     ],
+     "color": "blue",
+     "delay": 1.6,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "at": [
+      22.0,
+      36.0
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 1.8
+    }
+   ],
+   "word": {
+    "text": "THERE",
+    "sub": "A GREAT MIRACLE HAPPENED",
+    "size": 160,
+    "delay": 2.8
+   }
+  },
+  {
+   "vo": "In 1927, songwriters in New York published I Have a Little Dreidel, and the toy became an American Hanukkah classic.",
+   "camera": {
+    "center": [
+     -74.0,
+     40.9
+    ],
+    "zoom": 150,
+    "pitch": 34,
+    "bearing": 4
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "teal",
+     "fill": 0.35,
+     "label": "NEW YORK",
+     "label_at": [
+      -73.6,
+      41.6
+     ],
+     "pill": true,
+     "delay": 0.6
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.7128
+     ],
+     "label": "NEW YORK CITY",
+     "side": "left",
+     "color": "teal",
+     "delay": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "1927",
+    "delay": 0.5,
+    "x": 830,
+    "y": 640
+   },
+   "pictures": [
+    {
+     "emoji": "🎵",
+     "x": 780,
+     "y": 1110,
+     "size": 200,
+     "motion": "bob",
+     "label": "I HAVE A LITTLE DREIDEL",
+     "label_size": 40,
+     "delay": 1.8
+    },
+    {
+     "ball": "USA",
+     "x": 230,
+     "y": 720,
+     "size": 190,
+     "mood": "happy",
+     "look": "right",
+     "delay": 4.0
+    }
+   ],
+   "word": {
+    "text": "CLASSIC",
+    "sub": "AN AMERICAN HANUKKAH",
+    "size": 150,
+    "delay": 4.8
+   }
+  },
+  {
+   "vo": "And the wild part? In Israel, the shin is swapped for a pe. Their dreidels say: a great miracle happened here.",
+   "camera": {
+    "center": [
+     35.0,
+     31.6
+    ],
+    "zoom": 120,
+    "pitch": 32,
+    "bearing": -8
+   },
+   "camera_move": 1.8,
+   "highlight": [
+    {
+     "iso": [
+      "ISR"
+     ],
+     "color": "blue",
+     "fill": 0.6,
+     "label": "ISRAEL",
+     "label_at": [
+      34.9,
+      31.0
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "JERUSALEM",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🇮🇱",
+     "x": 830,
+     "y": 760,
+     "size": 180,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "🔄",
+     "x": 300,
+     "y": 1050,
+     "size": 170,
+     "motion": "spin",
+     "speed": 0.6,
+     "label": "SHIN BECOMES PE",
+     "label_size": 40,
+     "delay": 1.8
+    }
+   ],
+   "word": {
+    "text": "HERE",
+    "sub": "A GREAT MIRACLE HAPPENED",
+    "size": 170,
+    "delay": 4.4
+   }
+  },
+  {
+   "vo": "Same toy, same miracle, different address. Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -20.0,
+     35.0
+    ],
+    "zoom": 6.6,
+    "pitch": 24,
+    "bearing": 2
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "red",
+     "fill": 0.45
+    },
+    {
+     "iso": [
+      "DEU"
+     ],
+     "color": "orange",
+     "fill": 0.45
+    },
+    {
+     "iso": [
+      "POL",
+      "UKR",
+      "BLR",
+      "LTU"
+     ],
+     "color": "purple",
+     "fill": 0.35
+    },
+    {
+     "iso": [
+      "ISR"
+     ],
+     "color": "blue",
+     "fill": 0.6
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "teal",
+     "fill": 0.5
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.7128
+     ],
+     "label": "THERE",
+     "side": "left",
+     "color": "teal",
+     "delay": 0.6
+    },
+    {
+     "at": [
+      35.2137,
+      31.7683
+     ],
+     "label": "HERE",
+     "side": "right",
+     "color": "blue",
+     "delay": 1.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕎",
+     "x": 540,
+     "y": 1250,
+     "size": 190,
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
