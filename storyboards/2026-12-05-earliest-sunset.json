@@ -1,0 +1,1013 @@
+{
+ "title": "The earliest sunset of the year isn't on the shortest day",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [
+  "USA"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  5.6,
+  11.77,
+  15.82,
+  22.32,
+  29.67,
+  35.4,
+  43.12,
+  49.57,
+  53.88,
+  61.96
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "EARLIEST SUNSET",
+    "size": 120
+   },
+   {
+    "text": "TUESDAY",
+    "size": 300,
+    "color": "accent"
+   },
+   {
+    "text": "NOT THE SHORTEST DAY",
+    "size": 110
+   }
+  ],
+  "badge": "NEW YORK: DEC 8",
+  "camera": {
+   "center": [
+    -74.6,
+    41.9
+   ],
+   "zoom": 110,
+   "pitch": 30
+  },
+  "y": 700
+ },
+ "scenes": [
+  {
+   "vo": "The earliest sunset of the year isn't on the shortest day. In New York, it's this Tuesday.",
+   "camera": {
+    "center": [
+     -75.2,
+     41.6
+    ],
+    "zoom": 80,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌇",
+     "at": [
+      -74.0,
+      39.7
+     ],
+     "size": 220,
+     "motion": "bob",
+     "delay": 0.4
+    }
+   ],
+   "stamp": {
+    "text": "DEC 8",
+    "delay": 3.7
+   },
+   "word": {
+    "text": "TUESDAY",
+    "sub": "EARLIEST SUNSET IN NEW YORK",
+    "delay": 3.6,
+    "size": 170
+   }
+  },
+  {
+   "vo": "The sun goes down around 4:28 PM, and the shortest day isn't until December 21st.",
+   "camera": {
+    "center": [
+     -74.0,
+     40.9
+    ],
+    "zoom": 260,
+    "pitch": 34,
+    "bearing": 4
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕓",
+     "at": [
+      -74.55,
+      41.35
+     ],
+     "size": 180,
+     "motion": "pulse",
+     "delay": 0.5
+    }
+   ],
+   "word": {
+    "text": "4:28 PM",
+    "sub": "SUNSET IN NEW YORK",
+    "delay": 0.8,
+    "size": 170
+   },
+   "stamp": {
+    "text": "DEC 21",
+    "delay": 3.9
+   },
+   "labels": [
+    {
+     "at": [
+      -74.35,
+      40.35
+     ],
+     "text": "SHORTEST DAY: DEC 21",
+     "size": 60,
+     "color": "accent",
+     "delay": 3.6
+    }
+   ]
+  },
+  {
+   "vo": "But stick around, because the mornings get even weirder.",
+   "camera": {
+    "center": [
+     -74.3,
+     41.0
+    ],
+    "zoom": 150,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌅",
+     "at": [
+      -74.0,
+      40.0
+     ],
+     "size": 230,
+     "motion": "shake",
+     "delay": 1.2
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "THE MORNINGS GET WEIRDER",
+    "delay": 1.0,
+    "size": 170
+   }
+  },
+  {
+   "vo": "The early sunsets roll north like a wave. Miami already had its earliest, back on November 29th.",
+   "camera": {
+    "center": [
+     -96.5,
+     37.5
+    ],
+    "zoom": 15.5,
+    "pitch": 24,
+    "bearing": -2
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "orange",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -83.2,
+      30.4
+     ],
+     "pill": true,
+     "delay": 2.6,
+     "pulse": true
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -80.5,
+       25.5
+      ],
+      [
+       -84,
+       31
+      ],
+      [
+       -88,
+       37
+      ],
+      [
+       -93,
+       42
+      ],
+      [
+       -100,
+       46.5
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.3,
+     "draw": 2.2,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -80.19,
+      25.76
+     ],
+     "label": "MIAMI: NOV 29",
+     "side": "left",
+     "color": "orange",
+     "delay": 2.9
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌇",
+     "at": [
+      -75.0,
+      29.5
+     ],
+     "size": 160,
+     "motion": "bob",
+     "delay": 3.1
+    }
+   ],
+   "stamp": {
+    "text": "NOV 29",
+    "delay": 4.6
+   }
+  },
+  {
+   "vo": "Los Angeles hit its earliest on December 4th. New York and Chicago get theirs on Tuesday, and Seattle on Thursday.",
+   "camera": {
+    "center": [
+     -96.5,
+     37.5
+    ],
+    "zoom": 16.5,
+    "pitch": 24,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "orange",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -83.2,
+      30.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-CA"
+     ],
+     "color": "purple",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "CALIFORNIA",
+     "label_at": [
+      -117.6,
+      35.4
+     ],
+     "pill": true,
+     "delay": 0.2
+    },
+    {
+     "admin1": [
+      "US-IL"
+     ],
+     "color": "teal",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": null,
+     "label_at": [
+      -89.3,
+      38.4
+     ],
+     "pill": true,
+     "delay": 2.9
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": null,
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true,
+     "delay": 2.9
+    },
+    {
+     "admin1": [
+      "US-WA"
+     ],
+     "color": "green",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "WASHINGTON",
+     "label_at": [
+      -119.6,
+      47.0
+     ],
+     "pill": true,
+     "delay": 5.4,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -80.19,
+      25.76
+     ],
+     "label": "MIAMI: NOV 29",
+     "side": "left",
+     "color": "orange"
+    },
+    {
+     "at": [
+      -118.24,
+      34.05
+     ],
+     "label": "LOS ANGELES: DEC 4",
+     "side": "right",
+     "color": "purple",
+     "delay": 0.4
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "label": "CHICAGO: DEC 8",
+     "side": "above",
+     "color": "teal",
+     "delay": 3.0
+    },
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK: DEC 8",
+     "side": "below",
+     "color": "blue",
+     "delay": 3.4
+    },
+    {
+     "at": [
+      -122.33,
+      47.61
+     ],
+     "label": "SEATTLE: DEC 10",
+     "side": "right",
+     "color": "green",
+     "delay": 5.6
+    }
+   ],
+   "stamp": {
+    "text": "DEC 10",
+    "delay": 6.0,
+    "x": 830,
+    "y": 1250
+   }
+  },
+  {
+   "vo": "So why not on the solstice? Because a day by the sun isn't exactly 24 hours.",
+   "camera": {
+    "center": [
+     -96.5,
+     37.5
+    ],
+    "zoom": 15,
+    "pitch": 24,
+    "bearing": -3
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "orange",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -83.2,
+      30.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-CA"
+     ],
+     "color": "purple",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "CALIFORNIA",
+     "label_at": [
+      -117.6,
+      35.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-IL"
+     ],
+     "color": "teal",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "ILLINOIS",
+     "label_at": [
+      -89.3,
+      38.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-WA"
+     ],
+     "color": "green",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "WASHINGTON",
+     "label_at": [
+      -119.6,
+      47.0
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "☀️",
+     "x": 540,
+     "y": 820,
+     "size": 240,
+     "motion": "pulse",
+     "delay": 0.4
+    },
+    {
+     "emoji": "🕛",
+     "x": 540,
+     "y": 1130,
+     "size": 170,
+     "motion": "spin",
+     "speed": 1.2,
+     "stop_after": 2.0,
+     "delay": 2.9
+    }
+   ],
+   "word": {
+    "text": "24 HOURS?",
+    "sub": "A DAY BY THE SUN ISN'T EXACTLY",
+    "delay": 3.2,
+    "size": 160
+   }
+  },
+  {
+   "vo": "In December, Earth speeds toward its closest point to the sun, so each solar day runs about 30 seconds past 24 hours.",
+   "camera": {
+    "center": [
+     -40.0,
+     22.0
+    ],
+    "zoom": 3.3,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.4,
+   "pictures": [
+    {
+     "emoji": "☀️",
+     "x": 860,
+     "y": 780,
+     "size": 260,
+     "motion": "pulse",
+     "delay": 0.3
+    },
+    {
+     "emoji": "🌍",
+     "x": 200,
+     "y": 800,
+     "size": 180,
+     "motion": "move",
+     "to": [
+      620,
+      790
+     ],
+     "move_time": 3.5,
+     "delay": 0.8
+    }
+   ],
+   "word": {
+    "text": "+30 SEC",
+    "sub": "EVERY SOLAR DAY IN DECEMBER",
+    "delay": 4.4,
+    "size": 170
+   }
+  },
+  {
+   "vo": "Noon by the sun slides later on the clock, so sunsets start getting later while the days are still shrinking.",
+   "camera": {
+    "center": [
+     -96.5,
+     37.5
+    ],
+    "zoom": 16.5,
+    "pitch": 24,
+    "bearing": 3
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "orange",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -83.2,
+      30.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-CA"
+     ],
+     "color": "purple",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "CALIFORNIA",
+     "label_at": [
+      -117.6,
+      35.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-IL"
+     ],
+     "color": "teal",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "ILLINOIS",
+     "label_at": [
+      -89.3,
+      38.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-WA"
+     ],
+     "color": "green",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "WASHINGTON",
+     "label_at": [
+      -119.6,
+      47.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -80.19,
+      25.76
+     ],
+     "label": "MIAMI",
+     "side": "left",
+     "color": "orange",
+     "delay": 3.4
+    },
+    {
+     "at": [
+      -118.24,
+      34.05
+     ],
+     "label": "LOS ANGELES",
+     "side": "right",
+     "color": "purple",
+     "delay": 3.7
+    },
+    {
+     "at": [
+      -87.63,
+      41.88
+     ],
+     "label": "CHICAGO",
+     "side": "left",
+     "color": "teal",
+     "delay": 4.0
+    },
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK",
+     "side": "left",
+     "color": "blue",
+     "delay": 4.3
+    },
+    {
+     "at": [
+      -122.33,
+      47.61
+     ],
+     "label": "SEATTLE",
+     "side": "right",
+     "color": "green",
+     "delay": 4.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕛",
+     "x": 540,
+     "y": 900,
+     "size": 190,
+     "motion": "spin",
+     "speed": 0.8,
+     "delay": 0.4
+    }
+   ],
+   "word": {
+    "text": "LATER",
+    "sub": "SUNSETS ALREADY GETTING",
+    "delay": 3.0,
+    "size": 170
+   }
+  },
+  {
+   "vo": "By the solstice, New York's sunset is already back to 4:31.",
+   "camera": {
+    "center": [
+     -74.1,
+     40.85
+    ],
+    "zoom": 300,
+    "pitch": 34,
+    "bearing": -4
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -74.75,
+      41.45
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌇",
+     "at": [
+      -74.0,
+      40.45
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 1.6
+    }
+   ],
+   "stamp": {
+    "text": "DEC 21",
+    "delay": 0.5
+   },
+   "word": {
+    "text": "4:31 PM",
+    "sub": "NEW YORK SUNSET ON THE SOLSTICE",
+    "delay": 1.8,
+    "size": 170
+   }
+  },
+  {
+   "vo": "And the mornings keep getting darker. New York's latest sunrise isn't until January 4th, two weeks after the shortest day.",
+   "camera": {
+    "center": [
+     -74.6,
+     41.3
+    ],
+    "zoom": 120,
+    "pitch": 30,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "label": "NEW YORK CITY",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌅",
+     "at": [
+      -72.4,
+      41.5
+     ],
+     "size": 190,
+     "motion": "bob",
+     "delay": 0.6
+    }
+   ],
+   "stamp": {
+    "text": "JAN 4",
+    "delay": 3.6
+   },
+   "word": {
+    "text": "2 WEEKS",
+    "sub": "LATEST SUNRISE: AFTER THE SHORTEST DAY",
+    "delay": 5.3,
+    "size": 170
+   },
+   "labels": [
+    {
+     "at": [
+      -74.6,
+      39.6
+     ],
+     "text": "LATEST SUNRISE: JAN 4",
+     "size": 60,
+     "color": "accent",
+     "delay": 3.4
+    }
+   ]
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -96.5,
+     37.5
+    ],
+    "zoom": 15.5,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "orange",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -83.2,
+      30.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-CA"
+     ],
+     "color": "purple",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "CALIFORNIA",
+     "label_at": [
+      -117.6,
+      35.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-IL"
+     ],
+     "color": "teal",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "ILLINOIS",
+     "label_at": [
+      -89.3,
+      38.4
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "blue",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -75.3,
+      43.0
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-WA"
+     ],
+     "color": "green",
+     "fill": 0.42,
+     "draw": 0.8,
+     "label": "WASHINGTON",
+     "label_at": [
+      -119.6,
+      47.0
+     ],
+     "pill": true
+    }
+   ]
+  }
+ ]
+}
