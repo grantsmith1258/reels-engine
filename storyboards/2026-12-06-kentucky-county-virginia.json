@@ -1,0 +1,1487 @@
+{
+ "title": "Kentucky started as one county of Virginia (250 years ago)",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [
+  "USA"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  4.29,
+  12.02,
+  15.95,
+  26.1,
+  34.37,
+  41.81,
+  48.75,
+  57.29,
+  60.25,
+  66.47
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "ALL OF KENTUCKY",
+    "size": 115
+   },
+   {
+    "text": "1 COUNTY",
+    "size": 300,
+    "color": "accent"
+   },
+   {
+    "text": "OF VIRGINIA",
+    "size": 140
+   }
+  ],
+  "badge": "250 YEARS AGO THIS WEEK",
+  "camera": {
+   "center": [
+    -82.6,
+    38.9
+   ],
+   "zoom": 58,
+   "pitch": 28
+  },
+  "y": 720
+ },
+ "scenes": [
+  {
+   "vo": "All of Kentucky used to be one single county. Of Virginia.",
+   "camera": {
+    "center": [
+     -82.6,
+     37.6
+    ],
+    "zoom": 66,
+    "pitch": 28,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA",
+      "US-WV"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -79.3,
+      38.2
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY COUNTY",
+     "label_at": [
+      -85.6,
+      37.4
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 0.3
+    }
+   ],
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#1f8a4c",
+       "#1f8a4c",
+       "#f2f2f2",
+       "#1f8a4c",
+       "#1f8a4c"
+      ]
+     },
+     "x": 230,
+     "y": 720,
+     "size": 190,
+     "mood": "shock",
+     "look": "right",
+     "delay": 0.6
+    },
+    {
+     "ball": {
+      "h": [
+       "#1d3f94",
+       "#1d3f94",
+       "#f2f2f2",
+       "#1d3f94",
+       "#1d3f94"
+      ]
+     },
+     "x": 850,
+     "y": 720,
+     "size": 190,
+     "mood": "smug",
+     "look": "left",
+     "say": "MINE!",
+     "say_delay": 2.9,
+     "delay": 2.6
+    }
+   ],
+   "word": {
+    "text": "1 COUNTY",
+    "sub": "ALL OF KENTUCKY WAS",
+    "size": 160,
+    "delay": 1.2
+   }
+  },
+  {
+   "vo": "250 years ago this week, there was no Kentucky. Virginia's map ran all the way west to the Mississippi River.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -83.4,
+     37.9
+    ],
+    "zoom": 50,
+    "pitch": 30,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA",
+      "US-WV",
+      "US-KY"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -80.5,
+      38.0
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "stamp": {
+    "text": "1776",
+    "delay": 0.4
+   },
+   "routes": [
+    {
+     "points": [
+      [
+       -76.3,
+       37.0
+      ],
+      [
+       -80.5,
+       37.6
+      ],
+      [
+       -85.0,
+       37.6
+      ],
+      [
+       -89.1,
+       37.0
+      ]
+     ],
+     "color": "accent",
+     "delay": 3.6,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -89.18,
+      37.0
+     ],
+     "label": "MISSISSIPPI RIVER",
+     "side": "left",
+     "color": "accent",
+     "delay": 5.6
+    }
+   ],
+   "word": {
+    "text": "NO KENTUCKY",
+    "sub": "250 YEARS AGO",
+    "size": 150,
+    "delay": 1.6
+   }
+  },
+  {
+   "vo": "But stick around, because the ending is even crazier.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -85.3,
+     37.7
+    ],
+    "zoom": 95,
+    "pitch": 32,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA",
+      "US-WV",
+      "US-KY"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -80.5,
+      38.0
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 540,
+     "y": 1080,
+     "size": 230,
+     "motion": "shake",
+     "delay": 0.9
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "THE ENDING IS EVEN CRAZIER",
+    "size": 170,
+    "delay": 1.1
+   }
+  },
+  {
+   "vo": "Settlers at Harrodstown were fed up with being ruled from far-off Fincastle County. So in June 1776, they sent George Rogers Clark to Williamsburg.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -80.8,
+     37.5
+    ],
+    "zoom": 88,
+    "pitch": 30,
+    "bearing": 3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA",
+      "US-WV",
+      "US-KY"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -79.0,
+      38.3
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -84.843,
+      37.762
+     ],
+     "label": "HARRODSTOWN",
+     "side": "above",
+     "color": "green",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -80.906,
+      36.856
+     ],
+     "label": "FINCASTLE COUNTY",
+     "side": "below",
+     "color": "orange",
+     "delay": 3.0
+    },
+    {
+     "at": [
+      -76.708,
+      37.271
+     ],
+     "label": "WILLIAMSBURG",
+     "side": "left",
+     "color": "blue",
+     "delay": 7.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "😤",
+     "at": [
+      -84.8,
+      36.6
+     ],
+     "size": 170,
+     "motion": "shake",
+     "delay": 1.2
+    },
+    {
+     "emoji": "🐎",
+     "at": [
+      -83.6,
+      38.0
+     ],
+     "size": 170,
+     "motion": "move",
+     "to": [
+      -77.3,
+      37.3
+     ],
+     "move_time": 3.0,
+     "delay": 6.0
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -84.843,
+       37.762
+      ],
+      [
+       -82.5,
+       37.9
+      ],
+      [
+       -79.8,
+       37.7
+      ],
+      [
+       -76.708,
+       37.271
+      ]
+     ],
+     "color": "accent",
+     "delay": 6.0,
+     "draw": 3.0,
+     "scene_only": true
+    }
+   ],
+   "stamp": {
+    "text": "JUNE 1776",
+    "delay": 5.6,
+    "x": 800,
+    "y": 700
+   }
+  },
+  {
+   "vo": "On December 7, 1776, Virginia cut Fincastle into three: Washington, Montgomery, and Kentucky County.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -82.4,
+     37.4
+    ],
+    "zoom": 84,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA",
+      "US-WV"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.6,
+      38.3
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY COUNTY",
+     "label_at": [
+      -85.6,
+      37.4
+     ],
+     "pill": true,
+     "delay": 7.0,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -80.906,
+      36.856
+     ],
+     "label": "FINCASTLE COUNTY",
+     "side": "below",
+     "color": "orange",
+     "delay": 0.1
+    }
+   ],
+   "stamp": {
+    "text": "DEC 7, 1776",
+    "delay": 0.5,
+    "x": 780,
+    "y": 700
+   },
+   "pictures": [
+    {
+     "emoji": "✂️",
+     "at": [
+      -81.4,
+      38.0
+     ],
+     "size": 200,
+     "motion": "shake",
+     "delay": 3.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -82.2,
+      36.55
+     ],
+     "text": "WASHINGTON",
+     "size": 54,
+     "color": "orange",
+     "delay": 5.2
+    },
+    {
+     "at": [
+      -80.4,
+      37.35
+     ],
+     "text": "MONTGOMERY",
+     "size": 54,
+     "color": "orange",
+     "delay": 6.1
+    }
+   ],
+   "word": {
+    "text": "3 COUNTIES",
+    "sub": "FINCASTLE CUT INTO",
+    "size": 150,
+    "delay": 3.4
+   }
+  },
+  {
+   "vo": "Kentucky County was all of today's Kentucky. Bigger than Portugal, run from one frontier fort town, Harrodsburg.",
+   "camera": {
+    "center": [
+     -85.7,
+     37.6
+    ],
+    "zoom": 105,
+    "pitch": 32,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY COUNTY",
+     "label_at": [
+      -87.6,
+      37.0
+     ],
+     "pill": true
+    },
+    {
+     "shape": [
+      [
+       -86.365,
+       36.861
+      ],
+      [
+       -86.442,
+       36.954
+      ],
+      [
+       -86.593,
+       37.005
+      ],
+      [
+       -86.705,
+       37.025
+      ],
+      [
+       -86.852,
+       37.046
+      ],
+      [
+       -87.058,
+       36.913
+      ],
+      [
+       -87.172,
+       36.81
+      ],
+      [
+       -87.159,
+       36.74
+      ],
+      [
+       -87.379,
+       36.799
+      ],
+      [
+       -87.411,
+       36.903
+      ],
+      [
+       -87.429,
+       36.984
+      ],
+      [
+       -87.596,
+       37.016
+      ],
+      [
+       -87.876,
+       37.149
+      ],
+      [
+       -87.949,
+       37.185
+      ],
+      [
+       -88.0,
+       37.177
+      ],
+      [
+       -88.1,
+       37.137
+      ],
+      [
+       -88.37,
+       37.11
+      ],
+      [
+       -88.461,
+       37.094
+      ],
+      [
+       -88.486,
+       37.218
+      ],
+      [
+       -88.659,
+       37.45
+      ],
+      [
+       -88.666,
+       37.536
+      ],
+      [
+       -88.558,
+       37.688
+      ],
+      [
+       -88.548,
+       37.921
+      ],
+      [
+       -88.564,
+       38.078
+      ],
+      [
+       -88.617,
+       38.211
+      ],
+      [
+       -88.652,
+       38.29
+      ],
+      [
+       -88.519,
+       38.275
+      ],
+      [
+       -88.298,
+       38.223
+      ],
+      [
+       -88.051,
+       38.164
+      ],
+      [
+       -87.821,
+       38.172
+      ],
+      [
+       -87.757,
+       38.153
+      ],
+      [
+       -87.498,
+       38.181
+      ],
+      [
+       -87.33,
+       38.178
+      ],
+      [
+       -86.878,
+       38.202
+      ],
+      [
+       -86.842,
+       38.182
+      ],
+      [
+       -86.872,
+       38.06
+      ],
+      [
+       -86.758,
+       38.117
+      ],
+      [
+       -86.734,
+       38.16
+      ],
+      [
+       -86.799,
+       38.175
+      ],
+      [
+       -86.852,
+       38.357
+      ],
+      [
+       -86.872,
+       38.499
+      ],
+      [
+       -86.712,
+       38.461
+      ],
+      [
+       -86.562,
+       38.415
+      ],
+      [
+       -86.525,
+       38.36
+      ],
+      [
+       -86.429,
+       38.275
+      ],
+      [
+       -86.316,
+       38.317
+      ],
+      [
+       -86.093,
+       38.2
+      ],
+      [
+       -86.084,
+       38.26
+      ],
+      [
+       -86.381,
+       38.402
+      ],
+      [
+       -86.526,
+       38.539
+      ],
+      [
+       -86.515,
+       38.698
+      ],
+      [
+       -86.335,
+       38.67
+      ],
+      [
+       -85.944,
+       38.605
+      ],
+      [
+       -85.674,
+       38.635
+      ],
+      [
+       -85.635,
+       38.487
+      ],
+      [
+       -85.514,
+       38.446
+      ],
+      [
+       -85.336,
+       38.379
+      ],
+      [
+       -84.736,
+       38.154
+      ],
+      [
+       -84.659,
+       38.248
+      ],
+      [
+       -84.077,
+       38.13
+      ],
+      [
+       -84.07,
+       38.086
+      ],
+      [
+       -84.031,
+       38.078
+      ],
+      [
+       -84.001,
+       38.056
+      ],
+      [
+       -83.932,
+       37.991
+      ],
+      [
+       -83.932,
+       38.07
+      ],
+      [
+       -83.845,
+       38.07
+      ],
+      [
+       -84.047,
+       38.118
+      ],
+      [
+       -83.432,
+       38.049
+      ],
+      [
+       -83.265,
+       38.119
+      ],
+      [
+       -83.146,
+       38.149
+      ],
+      [
+       -82.961,
+       38.16
+      ],
+      [
+       -82.777,
+       38.189
+      ],
+      [
+       -82.746,
+       38.171
+      ],
+      [
+       -82.567,
+       38.226
+      ],
+      [
+       -82.384,
+       38.102
+      ],
+      [
+       -82.296,
+       38.019
+      ],
+      [
+       -82.205,
+       37.784
+      ],
+      [
+       -82.201,
+       37.707
+      ],
+      [
+       -82.279,
+       37.641
+      ],
+      [
+       -82.407,
+       37.69
+      ],
+      [
+       -82.569,
+       37.685
+      ],
+      [
+       -82.548,
+       37.555
+      ],
+      [
+       -82.48,
+       37.493
+      ],
+      [
+       -82.52,
+       37.434
+      ],
+      [
+       -82.521,
+       37.289
+      ],
+      [
+       -82.576,
+       37.201
+      ],
+      [
+       -82.544,
+       37.16
+      ],
+      [
+       -82.572,
+       37.092
+      ],
+      [
+       -82.504,
+       36.942
+      ],
+      [
+       -82.381,
+       36.903
+      ],
+      [
+       -82.41,
+       36.767
+      ],
+      [
+       -82.389,
+       36.622
+      ],
+      [
+       -82.436,
+       36.451
+      ],
+      [
+       -82.658,
+       36.442
+      ],
+      [
+       -82.748,
+       36.442
+      ],
+      [
+       -82.777,
+       36.371
+      ],
+      [
+       -82.893,
+       36.177
+      ],
+      [
+       -83.037,
+       36.229
+      ],
+      [
+       -83.132,
+       36.299
+      ],
+      [
+       -83.229,
+       36.367
+      ],
+      [
+       -83.35,
+       36.544
+      ],
+      [
+       -83.487,
+       36.599
+      ],
+      [
+       -83.588,
+       36.727
+      ],
+      [
+       -83.766,
+       36.669
+      ],
+      [
+       -83.858,
+       36.655
+      ],
+      [
+       -83.948,
+       36.654
+      ],
+      [
+       -84.151,
+       36.665
+      ],
+      [
+       -84.283,
+       36.656
+      ],
+      [
+       -84.506,
+       36.675
+      ],
+      [
+       -84.564,
+       36.716
+      ],
+      [
+       -84.642,
+       36.807
+      ],
+      [
+       -84.746,
+       36.754
+      ],
+      [
+       -84.929,
+       36.703
+      ],
+      [
+       -85.009,
+       36.72
+      ],
+      [
+       -85.111,
+       36.769
+      ],
+      [
+       -85.202,
+       36.787
+      ],
+      [
+       -85.296,
+       36.921
+      ],
+      [
+       -85.299,
+       37.043
+      ],
+      [
+       -85.468,
+       37.127
+      ],
+      [
+       -85.569,
+       37.022
+      ],
+      [
+       -85.731,
+       37.026
+      ],
+      [
+       -85.913,
+       36.949
+      ],
+      [
+       -86.013,
+       36.901
+      ],
+      [
+       -86.024,
+       36.792
+      ],
+      [
+       -86.142,
+       36.764
+      ],
+      [
+       -86.33,
+       36.823
+      ],
+      [
+       -86.365,
+       36.861
+      ]
+     ],
+     "color": "red",
+     "fill": 0.35,
+     "draw": 1.0,
+     "label": "PORTUGAL (TO SCALE)",
+     "label_at": [
+      -85.3,
+      38.95
+     ],
+     "pill": true,
+     "delay": 2.9
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "PRT",
+     "x": 850,
+     "y": 720,
+     "size": 170,
+     "mood": "shock",
+     "look": "left",
+     "delay": 3.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -84.843,
+      37.762
+     ],
+     "label": "HARRODSBURG",
+     "side": "below",
+     "color": "accent",
+     "delay": 5.9
+    }
+   ],
+   "word": {
+    "text": "> PORTUGAL",
+    "sub": "ONE COUNTY, BIGGER THAN",
+    "size": 150,
+    "delay": 3.2
+   }
+  },
+  {
+   "vo": "By 1780 it was too big to run, so Virginia split it into three: Jefferson, Fayette, and Lincoln.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -85.3,
+     37.8
+    ],
+    "zoom": 130,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY COUNTY",
+     "label_at": [
+      -87.6,
+      37.0
+     ],
+     "pill": true
+    }
+   ],
+   "stamp": {
+    "text": "1780",
+    "delay": 0.4
+   },
+   "pictures": [
+    {
+     "emoji": "✂️",
+     "at": [
+      -85.0,
+      37.4
+     ],
+     "size": 190,
+     "motion": "shake",
+     "delay": 3.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -85.76,
+      38.25
+     ],
+     "text": "JEFFERSON",
+     "size": 58,
+     "color": "accent",
+     "delay": 4.7
+    },
+    {
+     "at": [
+      -84.5,
+      38.1
+     ],
+     "text": "FAYETTE",
+     "size": 58,
+     "color": "orange",
+     "delay": 5.5
+    },
+    {
+     "at": [
+      -84.84,
+      37.7
+     ],
+     "text": "LINCOLN",
+     "size": 58,
+     "color": "red",
+     "delay": 6.2
+    }
+   ],
+   "word": {
+    "text": "SPLIT IN 3",
+    "sub": "TOO BIG TO RUN",
+    "size": 150,
+    "delay": 3.2
+   }
+  },
+  {
+   "vo": "Then settlers met again and again in Danville to break away. On June 1, 1792, Kentucky became the 15th state.",
+   "camera": {
+    "center": [
+     -83.6,
+     37.8
+    ],
+    "zoom": 70,
+    "pitch": 30,
+    "bearing": 2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.6,
+      37.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY",
+     "label_at": [
+      -85.6,
+      37.4
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 4.0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -84.772,
+      37.646
+     ],
+     "label": "DANVILLE",
+     "side": "above",
+     "color": "green",
+     "delay": 2.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "at": [
+      -87.6,
+      35.9
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 1.0
+    },
+    {
+     "ball": {
+      "h": [
+       "#1d3f94",
+       "#1d3f94",
+       "#f2f2f2",
+       "#1d3f94",
+       "#1d3f94"
+      ]
+     },
+     "x": 850,
+     "y": 720,
+     "size": 190,
+     "mood": "sad",
+     "look": "left",
+     "delay": 3.6
+    },
+    {
+     "ball": {
+      "h": [
+       "#1f8a4c",
+       "#1f8a4c",
+       "#f2f2f2",
+       "#1f8a4c",
+       "#1f8a4c"
+      ]
+     },
+     "x": 230,
+     "y": 720,
+     "size": 190,
+     "mood": "happy",
+     "look": "right",
+     "say": "BYE!",
+     "say_delay": 4.0,
+     "motion": "bob",
+     "delay": 3.4
+    }
+   ],
+   "stamp": {
+    "text": "JUNE 1, 1792",
+    "delay": 4.2,
+    "x": 540,
+    "y": 880
+   },
+   "word": {
+    "text": "15TH STATE",
+    "sub": "KENTUCKY BECOMES THE",
+    "size": 150,
+    "delay": 7.2
+   }
+  },
+  {
+   "vo": "It still calls itself a Commonwealth, just like Virginia.",
+   "camera": {
+    "center": [
+     -82.2,
+     37.9
+    ],
+    "zoom": 64,
+    "pitch": 28,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.6,
+      37.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY",
+     "label_at": [
+      -85.6,
+      37.4
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#1f8a4c",
+       "#1f8a4c",
+       "#f2f2f2",
+       "#1f8a4c",
+       "#1f8a4c"
+      ]
+     },
+     "x": 230,
+     "y": 720,
+     "size": 190,
+     "mood": "smug",
+     "look": "right",
+     "delay": 0.2
+    },
+    {
+     "ball": {
+      "h": [
+       "#1d3f94",
+       "#1d3f94",
+       "#f2f2f2",
+       "#1d3f94",
+       "#1d3f94"
+      ]
+     },
+     "x": 850,
+     "y": 720,
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "delay": 0.2
+    }
+   ],
+   "word": {
+    "text": "COMMONWEALTH",
+    "sub": "STILL OFFICIALLY A",
+    "size": 140,
+    "delay": 0.9
+   }
+  },
+  {
+   "vo": "And that one county? Today it's 120 counties. Only Texas and Georgia have more.",
+   "camera": {
+    "center": [
+     -90.5,
+     34.8
+    ],
+    "zoom": 30,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY 120",
+     "label_at": [
+      -85.6,
+      37.7
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-TX"
+     ],
+     "color": "purple",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "TEXAS 254",
+     "label_at": [
+      -99.3,
+      31.3
+     ],
+     "pill": true,
+     "delay": 4.6
+    },
+    {
+     "admin1": [
+      "US-GA"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "GEORGIA 159",
+     "label_at": [
+      -83.4,
+      32.7
+     ],
+     "pill": true,
+     "delay": 5.0
+    }
+   ],
+   "word": {
+    "text": "120",
+    "sub": "COUNTIES TODAY",
+    "size": 200,
+    "delay": 1.9
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -84.8,
+     37.6
+    ],
+    "zoom": 40,
+    "pitch": 26,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-VA"
+     ],
+     "color": "blue",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.6,
+      37.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-KY"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "KENTUCKY",
+     "label_at": [
+      -85.6,
+      37.4
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#1f8a4c",
+       "#1f8a4c",
+       "#f2f2f2",
+       "#1f8a4c",
+       "#1f8a4c"
+      ]
+     },
+     "x": 540,
+     "y": 720,
+     "size": 190,
+     "mood": "happy",
+     "look": "ahead",
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
