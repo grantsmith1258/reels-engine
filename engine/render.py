@@ -68,6 +68,19 @@ def ring(a):
     return (a, a[:, 0].min(), a[:, 0].max(), a[:, 1].min(), a[:, 1].max())
 
 
+WRAP_WEST = False   # storyboard "wrap_west": true -> also draw far-east Pacific land (lon > 150) at lon - 360
+
+
+def wrapped(a):
+    """Rings for one polygon: itself, plus a copy 360 degrees west when WRAP_WEST and it lies past 150 E
+    (lets a camera centred near -180 show the Aleutians, Chukotka etc. on both sides of the date line)."""
+    out = [ring(a)]
+    if WRAP_WEST and a[:, 0].min() > 150:
+        b = a.copy(); b[:, 0] -= 360
+        out.append(ring(b))
+    return out
+
+
 def load_layer(fname, key, tol=0.0, only=None):
     gj = json.load(open(os.path.join(DATA, fname)))
     out = {}
@@ -82,7 +95,7 @@ def load_layer(fname, key, tol=0.0, only=None):
         for poly in polys:
             a = merc_arr(np.array(poly[0], dtype=float))
             a = decimate(a, tol)
-            out.setdefault(k, []).append(ring(a))
+            out.setdefault(k, []).extend(wrapped(a))
     return out
 
 
@@ -309,6 +322,8 @@ class Renderer:
     def __init__(self, tl):
         self.tl = tl
         sb = tl.sb
+        global WRAP_WEST
+        WRAP_WEST = bool(sb.get("wrap_west"))
         self.lo = load_layer("ne_50m_admin_0_countries.geojson", "ADM0_A3")
         self.hi = load_layer("ne_10m_admin_0_countries.geojson", "ADM0_A3", tol=0.003)
         need = set()
@@ -335,7 +350,7 @@ class Renderer:
                     continue
                 polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
                 for poly in polys:
-                    r = ring(decimate(merc_arr(np.array(poly[0], dtype=float)), 0.01))
+                  for r in wrapped(decimate(merc_arr(np.array(poly[0], dtype=float)), 0.01)):
                     if code in need:
                         self.adm.setdefault(code, []).append(r)
                     if p.get("adm0_a3") in border_of:

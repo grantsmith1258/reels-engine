@@ -1,0 +1,974 @@
+{
+ "title": "Why Alaska is the easternmost US state (and the westernmost)",
+ "style": "satellite",
+ "pitch": 28,
+ "wrap_west": true,
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  4.5,
+  9.65,
+  13.25,
+  20.76,
+  28.15,
+  35.74,
+  43.08,
+  52.02,
+  59.02,
+  64.33
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "EASTERNMOST",
+    "size": 140
+   },
+   {
+    "text": "ALASKA",
+    "size": 330,
+    "color": "accent"
+   },
+   {
+    "text": "NOT MAINE",
+    "size": 150
+   }
+  ],
+  "badge": "ALSO THE WESTERNMOST",
+  "camera": {
+   "center": [
+    -170,
+    70
+   ],
+   "zoom": 24,
+   "pitch": 26
+  },
+  "y": 760
+ },
+ "scenes": [
+  {
+   "vo": "The easternmost point in the United States isn't in Maine. It's in Alaska.",
+   "camera": {
+    "center": [
+     -124,
+     57
+    ],
+    "zoom": 7.2,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -152,
+      65
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-ME"
+     ],
+     "color": "red",
+     "fill": 0.6,
+     "draw": 0.6,
+     "label": "MAINE",
+     "label_at": [
+      -69.2,
+      47.6
+     ],
+     "pill": true
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       48
+      ],
+      [
+       -180,
+       70
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      66.7
+     ],
+     "draw": 1.0,
+     "delay": 1.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "❌",
+     "at": [
+      -71.8,
+      42.6
+     ],
+     "size": 120,
+     "motion": "pulse",
+     "delay": 1.6
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -180.227,
+      51.962
+     ],
+     "label": "EASTERNMOST POINT",
+     "side": "right",
+     "color": "green",
+     "delay": 2.6
+    }
+   ],
+   "word": {
+    "text": "NOT MAINE",
+    "sub": "AMERICA'S EASTERNMOST POINT",
+    "size": 150,
+    "delay": 0.5
+   }
+  },
+  {
+   "vo": "And the westernmost point? Also Alaska. About 65 miles away.",
+   "camera": {
+    "center": [
+     -179.7,
+     51.45
+    ],
+    "zoom": 230,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -178.6,
+      52.15
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -180.227,
+      51.962
+     ],
+     "label": "EASTERNMOST",
+     "side": "above",
+     "color": "green",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -179.11,
+      51.265
+     ],
+     "label": "WESTERNMOST",
+     "side": "below",
+     "color": "orange",
+     "delay": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180.227,
+       51.962
+      ],
+      [
+       -179.11,
+       51.265
+      ]
+     ],
+     "color": "white",
+     "label": "~65 MILES",
+     "label_at": [
+      -179.55,
+      51.75
+     ],
+     "delay": 3.0,
+     "draw": 0.9
+    }
+   ],
+   "word": {
+    "text": "65 MILES",
+    "sub": "APART",
+    "size": 160,
+    "delay": 3.2
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -179.5,
+     51.6
+    ],
+    "zoom": 150,
+    "pitch": 32,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -178.4,
+      52.3
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -180.227,
+      51.962
+     ],
+     "label": "EASTERNMOST",
+     "side": "above",
+     "color": "green"
+    },
+    {
+     "at": [
+      -179.11,
+      51.265
+     ],
+     "label": "WESTERNMOST",
+     "side": "below",
+     "color": "orange"
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 540,
+     "y": 1080,
+     "size": 230,
+     "motion": "shake",
+     "delay": 0.6
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "AN EVEN CRAZIER FACT",
+    "size": 170,
+    "delay": 0.9
+   }
+  },
+  {
+   "vo": "In school, the answer is Maine. West Quoddy Head, sticking out into the Atlantic. But that only counts the lower 48.",
+   "camera": {
+    "center": [
+     -68.9,
+     45.3
+    ],
+    "zoom": 120,
+    "pitch": 32,
+    "bearing": -3
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "admin1": [
+      "US-ME"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.6,
+     "label": "MAINE",
+     "label_at": [
+      -69.4,
+      45.6
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏫",
+     "at": [
+      -70.6,
+      46.6
+     ],
+     "size": 170,
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -66.95,
+      44.815
+     ],
+     "label": "WEST QUODDY HEAD",
+     "side": "left",
+     "color": "red",
+     "delay": 2.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -67.6,
+      43.6
+     ],
+     "text": "ATLANTIC OCEAN",
+     "size": 52,
+     "color": "white",
+     "delay": 3.8
+    }
+   ],
+   "word": {
+    "text": "LOWER 48",
+    "sub": "BUT IT ONLY COUNTS THE",
+    "size": 160,
+    "delay": 5.6
+   }
+  },
+  {
+   "vo": "Now fly to Alaska and follow the Aleutian Islands. The chain curves over 1,000 miles west, toward Russia.",
+   "camera": {
+    "center": [
+     -172,
+     56.5
+    ],
+    "zoom": 28,
+    "pitch": 28,
+    "bearing": 2
+   },
+   "camera_move": 1.6,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -153,
+      64
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "RUSSIA",
+     "label_at": [
+      -178,
+      66.3
+     ],
+     "pill": true,
+     "delay": 4.6
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -158.5,
+       56.6
+      ],
+      [
+       -164.5,
+       54.6
+      ],
+      [
+       -166.7,
+       53.9
+      ],
+      [
+       -168.3,
+       53.3
+      ],
+      [
+       -171.5,
+       52.5
+      ],
+      [
+       -174.5,
+       52.2
+      ],
+      [
+       -176.6,
+       51.8
+      ],
+      [
+       -178.0,
+       51.75
+      ],
+      [
+       -179.1,
+       51.4
+      ],
+      [
+       -180.4,
+       51.9
+      ],
+      [
+       -182.5,
+       52.0
+      ],
+      [
+       -185.0,
+       52.6
+      ],
+      [
+       -186.8,
+       52.9
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.6,
+     "draw": 4.0,
+     "scene_only": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -177,
+      54.8
+     ],
+     "text": "ALEUTIAN ISLANDS",
+     "size": 50,
+     "color": "accent",
+     "delay": 2.0
+    }
+   ],
+   "word": {
+    "text": "1,000+ MILES",
+    "sub": "THE CHAIN CURVES WEST",
+    "size": 150,
+    "delay": 3.8
+   }
+  },
+  {
+   "vo": "Out here it crosses the 180 degree line. Longitude counts up to 180 west, then flips to east.",
+   "camera": {
+    "center": [
+     -180,
+     52.3
+    ],
+    "zoom": 72,
+    "pitch": 30,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -174.6,
+      52.6
+     ],
+     "pill": true
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       49.6
+      ],
+      [
+       -180,
+       55.2
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      54.36
+     ],
+     "draw": 1.0,
+     "delay": 0.3
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -176.5,
+      54.6
+     ],
+     "text": "WEST",
+     "size": 64,
+     "color": "orange",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -183.5,
+      54.6
+     ],
+     "text": "EAST",
+     "size": 64,
+     "color": "green",
+     "delay": 5.3
+    },
+    {
+     "at": [
+      -178.5,
+      53.4
+     ],
+     "text": "179°W",
+     "size": 54,
+     "color": "orange",
+     "delay": 3.4
+    },
+    {
+     "at": [
+      -181.5,
+      53.4
+     ],
+     "text": "179°E",
+     "size": 54,
+     "color": "green",
+     "delay": 5.0
+    }
+   ],
+   "word": {
+    "text": "180°",
+    "sub": "WEST FLIPS TO EAST",
+    "size": 170,
+    "delay": 1.0
+   }
+  },
+  {
+   "vo": "Amatignak Island sits just before the line, at 179 west. That's the westernmost spot in the country.",
+   "camera": {
+    "center": [
+     -179.3,
+     51.5
+    ],
+    "zoom": 260,
+    "pitch": 32,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -178.6,
+      52.05
+     ],
+     "pill": true
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       50.9
+      ],
+      [
+       -180,
+       52.3
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      52.089999999999996
+     ],
+     "draw": 1.0,
+     "delay": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -179.11,
+      51.265
+     ],
+     "label": "AMATIGNAK ISLAND",
+     "side": "right",
+     "color": "orange",
+     "delay": 0.3
+    }
+   ],
+   "word": {
+    "text": "179° W",
+    "sub": "WESTERNMOST SPOT IN THE US",
+    "size": 170,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "Just past the line, Semisopochnoi Island reaches 179 degrees 46 east. Farther east than anywhere else in America.",
+   "camera": {
+    "center": [
+     -180.05,
+     51.75
+    ],
+    "zoom": 300,
+    "pitch": 32,
+    "bearing": 4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -178.85,
+      52.1
+     ],
+     "pill": true
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       51.0
+      ],
+      [
+       -180,
+       52.5
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      52.275
+     ],
+     "draw": 1.0,
+     "delay": 0.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -179.11,
+      51.265
+     ],
+     "label": "AMATIGNAK ISLAND",
+     "side": "left",
+     "color": "orange"
+    },
+    {
+     "at": [
+      -180.227,
+      51.962
+     ],
+     "label": "SEMISOPOCHNOI",
+     "side": "left",
+     "color": "green",
+     "delay": 1.0
+    }
+   ],
+   "word": {
+    "text": "179° 46' E",
+    "sub": "FARTHEST EAST IN AMERICA",
+    "size": 160,
+    "delay": 3.4
+   }
+  },
+  {
+   "vo": "So Alaska is the northernmost, westernmost and easternmost state. Only south got away, to Hawaii.",
+   "camera": {
+    "center": [
+     -172,
+     48
+    ],
+    "zoom": 12,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.5,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -152,
+      64.5
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-HI"
+     ],
+     "color": "blue",
+     "fill": 0.7,
+     "draw": 0.6,
+     "label": "HAWAII",
+     "label_at": [
+      -156,
+      23.6
+     ],
+     "pill": true,
+     "delay": 5.0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.47,
+      71.39
+     ],
+     "label": "NORTH",
+     "side": "right",
+     "color": "green",
+     "delay": 1.0
+    },
+    {
+     "at": [
+      -179.7,
+      51.6
+     ],
+     "label": "WEST + EAST",
+     "side": "below",
+     "color": "green",
+     "delay": 2.2
+    }
+   ],
+   "word": {
+    "text": "N + W + E",
+    "sub": "ALL ALASKA",
+    "size": 160,
+    "delay": 3.0
+   }
+  },
+  {
+   "vo": "And the crazy part: Alaska is the only state that reaches into the Eastern Hemisphere.",
+   "camera": {
+    "center": [
+     -180,
+     56
+    ],
+    "zoom": 20,
+    "pitch": 26,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -153,
+      64
+     ],
+     "pill": true
+    },
+    {
+     "shape": [
+      [
+       -180,
+       44
+      ],
+      [
+       -214,
+       44
+      ],
+      [
+       -214,
+       74
+      ],
+      [
+       -180,
+       74
+      ]
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 1.0,
+     "label": "EASTERN HEMISPHERE",
+     "label_at": [
+      -192,
+      60
+     ],
+     "pill": true,
+     "delay": 1.6
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       44
+      ],
+      [
+       -180,
+       74
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      69.5
+     ],
+     "draw": 1.0,
+     "delay": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -180.227,
+      51.962
+     ],
+     "label": "ALASKA",
+     "side": "left",
+     "color": "green",
+     "delay": 3.0
+    }
+   ],
+   "word": {
+    "text": "ONLY STATE",
+    "sub": "IN THE EASTERN HEMISPHERE",
+    "size": 150,
+    "delay": 2.4
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -140,
+     52
+    ],
+    "zoom": 9,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "ALASKA",
+     "label_at": [
+      -152,
+      65
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-ME"
+     ],
+     "color": "red",
+     "fill": 0.55,
+     "draw": 0.6,
+     "label": "MAINE",
+     "label_at": [
+      -69.2,
+      47.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-HI"
+     ],
+     "color": "blue",
+     "fill": 0.7,
+     "draw": 0.6,
+     "label": "HAWAII",
+     "label_at": [
+      -156,
+      23.6
+     ],
+     "pill": true
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       44
+      ],
+      [
+       -180,
+       72
+      ]
+     ],
+     "color": "accent",
+     "label": "180°",
+     "label_at": [
+      -180,
+      67.8
+     ],
+     "draw": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -111,7 +111,21 @@ def _reproject_into(dst, url, bands, overview, x0, y1, res):
 
 
 def imagery(x0, x1, y0, y1, res):
-    """Reflectance x10000 (3, h, w) float32, 0 where no data."""
+    """Reflectance x10000 (3, h, w) float32, 0 where no data. Wraps across the date line (x0 < -180)."""
+    if x0 < -180 < x1:
+        w = int(round((x1 - x0) * res))
+        left = _imagery(x0 + 360, 180.0, y0, y1, res)
+        right = _imagery(-180.0, x1, y0, y1, res)
+        out = np.concatenate([left, right], axis=2)
+        if out.shape[2] < w:
+            out = np.pad(out, ((0, 0), (0, 0), (0, w - out.shape[2])))
+        return out[:, :, :w]
+    if x1 <= -180:
+        return _imagery(x0 + 360, x1 + 360, y0, y1, res)
+    return _imagery(x0, x1, y0, y1, res)
+
+
+def _imagery(x0, x1, y0, y1, res):
     w, h = int(round((x1 - x0) * res)), int(round((y1 - y0) * res))
     dst = np.zeros((3, h, w), np.float32)
     lat0, lat1 = inv_merc_y(y0), inv_merc_y(y1)
