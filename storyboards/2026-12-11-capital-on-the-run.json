@@ -1,0 +1,1674 @@
+{
+ "title": "America's capital went on the run (Baltimore, 250 years ago)",
+ "style": "satellite",
+ "pitch": 30,
+ "admin1_borders": [
+  "USA"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  5.34,
+  16.4,
+  19.6,
+  27.04,
+  31.71,
+  38.32,
+  44.44,
+  50.65,
+  57.12,
+  61.92
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "CONGRESS",
+    "size": 150
+   },
+   {
+    "text": "RAN AWAY",
+    "size": 250,
+    "color": "accent"
+   },
+   {
+    "text": "TO BALTIMORE",
+    "size": 130
+   }
+  ],
+  "badge": "250 YEARS AGO THIS WEEK",
+  "camera": {
+   "center": [
+    -75.9,
+    40.6
+   ],
+   "zoom": 200,
+   "pitch": 30
+  },
+  "y": 640
+ },
+ "scenes": [
+  {
+   "vo": "Five months after declaring independence, America's government ran away from Philadelphia.",
+   "camera": {
+    "center": [
+     -75.85,
+     39.5
+    ],
+    "zoom": 185,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true,
+     "delay": 0.15
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true,
+     "delay": 0.3
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true,
+     "delay": 0.45
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "label": "PHILADELPHIA",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 2.8
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -75.1652,
+       39.9526
+      ],
+      [
+       -75.55,
+       39.78
+      ],
+      [
+       -76.05,
+       39.55
+      ],
+      [
+       -76.6122,
+       39.2904
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.4,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 850,
+     "y": 820,
+     "to": [
+      250,
+      820
+     ],
+     "motion": "move",
+     "move_time": 3.0,
+     "mood": "shock",
+     "look": "left",
+     "delay": 0.4
+    }
+   ],
+   "word": {
+    "text": "RAN AWAY",
+    "sub": "AMERICA'S GOVERNMENT",
+    "size": 160,
+    "delay": 1.0
+   }
+  },
+  {
+   "vo": "The British army had chased George Washington across New Jersey. So on December 12, 1776, Congress fled 100 miles southwest to Baltimore.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -75.3,
+     39.9
+    ],
+    "zoom": 140,
+    "pitch": 30,
+    "bearing": 3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -73.97,
+       40.85
+      ],
+      [
+       -74.17,
+       40.73
+      ],
+      [
+       -74.45,
+       40.49
+      ],
+      [
+       -74.67,
+       40.36
+      ],
+      [
+       -74.76,
+       40.24
+      ]
+     ],
+     "color": "red",
+     "delay": 0.4,
+     "draw": 2.6,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -75.1652,
+       39.9526
+      ],
+      [
+       -75.55,
+       39.78
+      ],
+      [
+       -76.05,
+       39.55
+      ],
+      [
+       -76.6122,
+       39.2904
+      ]
+     ],
+     "color": "accent",
+     "delay": 6.0,
+     "draw": 2.4,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "label": "PHILADELPHIA",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 7.8
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "GBR",
+     "size": 180,
+     "x": 850,
+     "y": 820,
+     "mood": "angry",
+     "look": "left",
+     "motion": "shake",
+     "delay": 0.6
+    },
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 520,
+     "y": 820,
+     "to": [
+      230,
+      820
+     ],
+     "motion": "move",
+     "move_time": 2.4,
+     "mood": "shock",
+     "look": "right",
+     "delay": 6.0
+    }
+   ],
+   "stamp": {
+    "text": "DEC 12, 1776",
+    "delay": 4.1,
+    "x": 780,
+    "y": 640
+   },
+   "word": {
+    "text": "100 MILES",
+    "sub": "CONGRESS FLED",
+    "size": 160,
+    "delay": 8.4
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -76.55,
+     39.35
+    ],
+    "zoom": 240,
+    "pitch": 32,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 540,
+     "y": 820,
+     "size": 230,
+     "motion": "shake",
+     "delay": 0.8
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "AN EVEN CRAZIER FACT",
+    "size": 170,
+    "delay": 1.0
+   }
+  },
+  {
+   "vo": "On December 20, they met in a downtown Baltimore tavern, rented for 60 pounds. People called it Congress Hall.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -76.62,
+     39.29
+    ],
+    "zoom": 420,
+    "pitch": 34,
+    "bearing": 4
+   },
+   "camera_move": 1.2,
+   "pins": [
+    {
+     "at": [
+      -76.6175,
+      39.2893
+     ],
+     "label": "CONGRESS HALL",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.6
+    },
+    {
+     "at": [
+      -76.585,
+      39.265
+     ],
+     "label": "BALTIMORE",
+     "side": "below",
+     "color": "red",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🍺",
+     "x": 240,
+     "y": 820,
+     "size": 200,
+     "motion": "bob",
+     "delay": 1.6
+    },
+    {
+     "emoji": "🏛️",
+     "x": 840,
+     "y": 820,
+     "size": 200,
+     "motion": "pulse",
+     "delay": 5.0
+    }
+   ],
+   "stamp": {
+    "text": "DEC 20, 1776",
+    "delay": 0.3,
+    "x": 780,
+    "y": 640
+   },
+   "word": {
+    "text": "£60",
+    "sub": "RENT FOR THE TAVERN",
+    "size": 200,
+    "delay": 3.0
+   }
+  },
+  {
+   "vo": "Six days later, Washington crossed the icy Delaware and won at Trenton.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -74.82,
+     40.24
+    ],
+    "zoom": 300,
+    "pitch": 32,
+    "bearing": -3
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -75.25,
+      40.05
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.45,
+      40.45
+     ],
+     "pill": true
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -74.873,
+       40.296
+      ],
+      [
+       -74.84,
+       40.28
+      ],
+      [
+       -74.8,
+       40.25
+      ],
+      [
+       -74.7597,
+       40.2206
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.6,
+     "draw": 2.2,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -74.873,
+      40.296
+     ],
+     "label": "DELAWARE RIVER",
+     "side": "left",
+     "color": "teal",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -74.7597,
+      40.2206
+     ],
+     "label": "TRENTON",
+     "side": "right",
+     "color": "green",
+     "delay": 2.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🧊",
+     "x": 230,
+     "y": 820,
+     "size": 150,
+     "motion": "bob",
+     "delay": 1.0
+    },
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 850,
+     "y": 820,
+     "mood": "happy",
+     "look": "left",
+     "motion": "bob",
+     "delay": 3.0
+    }
+   ],
+   "stamp": {
+    "text": "DEC 26, 1776",
+    "delay": 0.2,
+    "x": 780,
+    "y": 640
+   },
+   "word": {
+    "text": "VICTORY",
+    "sub": "TRENTON",
+    "size": 170,
+    "delay": 3.2
+   }
+  },
+  {
+   "vo": "The next day, from that Baltimore tavern, Congress handed Washington sweeping war powers for six months.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -75.65,
+     39.75
+    ],
+    "zoom": 160,
+    "pitch": 30,
+    "bearing": 2
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -74.7597,
+      40.2206
+     ],
+     "label": "TRENTON",
+     "side": "right",
+     "color": "green",
+     "delay": 0.3
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -76.6122,
+       39.2904
+      ],
+      [
+       -76.0,
+       39.75
+      ],
+      [
+       -75.3,
+       40.1
+      ],
+      [
+       -74.7597,
+       40.2206
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.8,
+     "draw": 2.4,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "to": [
+      -75.05,
+      40.02
+     ],
+     "motion": "move",
+     "move_time": 2.4,
+     "size": 160,
+     "delay": 1.8
+    },
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 850,
+     "y": 820,
+     "mood": "smug",
+     "look": "left",
+     "delay": 4.0
+    }
+   ],
+   "stamp": {
+    "text": "DEC 27, 1776",
+    "delay": 0.2,
+    "x": 780,
+    "y": 640
+   },
+   "word": {
+    "text": "6 MONTHS",
+    "sub": "SWEEPING WAR POWERS",
+    "size": 160,
+    "delay": 4.3
+   }
+  },
+  {
+   "vo": "Not everyone loved the new capital. John Adams called Baltimore \"the dirtiest place in the world.\"",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -76.6,
+     39.33
+    ],
+    "zoom": 260,
+    "pitch": 33,
+    "bearing": -4
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.05,
+      39.18
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -76.6,
+      39.86
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "below",
+     "color": "red",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🤢",
+     "x": 840,
+     "y": 820,
+     "size": 210,
+     "motion": "shake",
+     "delay": 2.2
+    }
+   ],
+   "word": {
+    "text": "DIRTIEST",
+    "sub": "\"PLACE IN THE WORLD\"",
+    "size": 170,
+    "delay": 3.0
+   }
+  },
+  {
+   "vo": "By March 1777, Congress was back in Philadelphia. That September, it had to run again.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -75.9,
+     39.65
+    ],
+    "zoom": 175,
+    "pitch": 30,
+    "bearing": 3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "label": "PHILADELPHIA",
+     "side": "right",
+     "color": "blue",
+     "delay": 1.5
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -76.6122,
+       39.2904
+      ],
+      [
+       -76.05,
+       39.55
+      ],
+      [
+       -75.55,
+       39.78
+      ],
+      [
+       -75.1652,
+       39.9526
+      ]
+     ],
+     "color": "green",
+     "delay": 0.5,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 240,
+     "y": 820,
+     "to": [
+      840,
+      820
+     ],
+     "motion": "move",
+     "move_time": 2.0,
+     "mood": "happy",
+     "look": "right",
+     "delay": 0.5
+    },
+    {
+     "emoji": "🏃",
+     "x": 540,
+     "y": 1150,
+     "size": 150,
+     "motion": "shake",
+     "delay": 4.0
+    }
+   ],
+   "stamp": {
+    "text": "MARCH 1777",
+    "delay": 0.4,
+    "x": 780,
+    "y": 640
+   },
+   "word": {
+    "text": "RUN AGAIN",
+    "sub": "SEPTEMBER 1777",
+    "size": 160,
+    "delay": 4.0
+   }
+  },
+  {
+   "vo": "Lancaster, for just one day. Then York, Princeton, Annapolis, Trenton and New York.",
+   "camera": {
+    "center": [
+     -75.4,
+     39.85
+    ],
+    "zoom": 195,
+    "pitch": 28,
+    "bearing": -2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -74.9,
+      41.75
+     ],
+     "pill": true,
+     "delay": 4.8
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -76.3055,
+      40.0379
+     ],
+     "label": "LANCASTER",
+     "side": "above",
+     "color": "accent",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -76.7277,
+      39.9626
+     ],
+     "label": "YORK",
+     "side": "left",
+     "color": "accent",
+     "delay": 2.5
+    },
+    {
+     "at": [
+      -74.6672,
+      40.3573
+     ],
+     "label": "PRINCETON",
+     "side": "right",
+     "color": "accent",
+     "delay": 3.1
+    },
+    {
+     "at": [
+      -76.4922,
+      38.9784
+     ],
+     "label": "ANNAPOLIS",
+     "side": "left",
+     "color": "accent",
+     "delay": 3.8
+    },
+    {
+     "at": [
+      -74.7597,
+      40.2206
+     ],
+     "label": "TRENTON",
+     "side": "left",
+     "color": "accent",
+     "delay": 4.5
+    },
+    {
+     "at": [
+      -74.006,
+      40.7128
+     ],
+     "label": "NEW YORK",
+     "side": "right",
+     "color": "accent",
+     "delay": 5.1
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -75.1652,
+       39.9526
+      ],
+      [
+       -76.3055,
+       40.0379
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.0,
+     "draw": 0.6,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -76.3055,
+       40.0379
+      ],
+      [
+       -76.7277,
+       39.9626
+      ]
+     ],
+     "color": "accent",
+     "delay": 2.3,
+     "draw": 0.4,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -76.7277,
+       39.9626
+      ],
+      [
+       -74.6672,
+       40.3573
+      ]
+     ],
+     "color": "accent",
+     "delay": 2.8,
+     "draw": 0.5,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -74.6672,
+       40.3573
+      ],
+      [
+       -76.4922,
+       38.9784
+      ]
+     ],
+     "color": "accent",
+     "delay": 3.4,
+     "draw": 0.5,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -76.4922,
+       38.9784
+      ],
+      [
+       -74.7597,
+       40.2206
+      ]
+     ],
+     "color": "accent",
+     "delay": 4.1,
+     "draw": 0.5,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -74.7597,
+       40.2206
+      ],
+      [
+       -74.006,
+       40.7128
+      ]
+     ],
+     "color": "accent",
+     "delay": 4.8,
+     "draw": 0.4,
+     "scene_only": true
+    }
+   ],
+   "word": {
+    "text": "1 DAY",
+    "sub": "LANCASTER WAS CAPITAL FOR",
+    "size": 180,
+    "delay": 0.6
+   }
+  },
+  {
+   "vo": "America's capital moved through eight cities before it ever reached Washington, DC.",
+   "camera": {
+    "center": [
+     -75.7,
+     39.7
+    ],
+    "zoom": 185,
+    "pitch": 28,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -74.9,
+      41.75
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-VA"
+     ],
+     "color": "green",
+     "fill": 0.25,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.2,
+      38.05
+     ],
+     "pill": true,
+     "delay": 3.0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "label": "PHILADELPHIA",
+     "side": "below",
+     "color": "accent",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.15
+    },
+    {
+     "at": [
+      -76.3055,
+      40.0379
+     ],
+     "label": "LANCASTER",
+     "side": "above",
+     "color": "accent",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -76.7277,
+      39.9626
+     ],
+     "label": "YORK",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.44999999999999996
+    },
+    {
+     "at": [
+      -74.6672,
+      40.3573
+     ],
+     "label": "PRINCETON",
+     "side": "right",
+     "color": "accent",
+     "delay": 0.6
+    },
+    {
+     "at": [
+      -76.4922,
+      38.9784
+     ],
+     "label": "ANNAPOLIS",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.75
+    },
+    {
+     "at": [
+      -74.7597,
+      40.2206
+     ],
+     "label": "TRENTON",
+     "side": "below",
+     "color": "accent",
+     "delay": 0.8999999999999999
+    },
+    {
+     "at": [
+      -74.006,
+      40.7128
+     ],
+     "label": "NEW YORK",
+     "side": "right",
+     "color": "accent",
+     "delay": 1.05
+    },
+    {
+     "at": [
+      -77.0369,
+      38.9072
+     ],
+     "label": "WASHINGTON, DC",
+     "side": "below",
+     "color": "green",
+     "delay": 3.2
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -75.1652,
+       39.9526
+      ],
+      [
+       -76.2,
+       39.4
+      ],
+      [
+       -77.0369,
+       38.9072
+      ]
+     ],
+     "color": "green",
+     "delay": 2.6,
+     "draw": 1.4,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 840,
+     "y": 820,
+     "mood": "happy",
+     "look": "ahead",
+     "motion": "bob",
+     "delay": 3.6
+    }
+   ],
+   "word": {
+    "text": "8 CITIES",
+    "sub": "BEFORE WASHINGTON, DC",
+    "size": 170,
+    "delay": 0.8
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -75.9,
+     39.5
+    ],
+    "zoom": 135,
+    "pitch": 26,
+    "bearing": 2
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-PA"
+     ],
+     "color": "blue",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "PENNSYLVANIA",
+     "label_at": [
+      -77.3,
+      40.7
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-MD"
+     ],
+     "color": "red",
+     "fill": 0.38,
+     "draw": 0.8,
+     "label": "MARYLAND",
+     "label_at": [
+      -77.45,
+      39.6
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "US-NJ"
+     ],
+     "color": "purple",
+     "fill": 0.35,
+     "draw": 0.8,
+     "label": "NEW JERSEY",
+     "label_at": [
+      -74.4,
+      39.5
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-DE"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "DELAWARE",
+     "label_at": [
+      -75.5,
+      38.9
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-NY"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "draw": 0.8,
+     "label": "NEW YORK",
+     "label_at": [
+      -74.9,
+      41.75
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-VA"
+     ],
+     "color": "green",
+     "fill": 0.25,
+     "draw": 0.8,
+     "label": "VIRGINIA",
+     "label_at": [
+      -78.2,
+      38.05
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -75.1652,
+      39.9526
+     ],
+     "label": "PHILADELPHIA",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -76.6122,
+      39.2904
+     ],
+     "label": "BALTIMORE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -77.0369,
+      38.9072
+     ],
+     "label": "WASHINGTON, DC",
+     "side": "below",
+     "color": "green",
+     "delay": 0.3
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "USA",
+     "size": 180,
+     "x": 540,
+     "y": 1350,
+     "mood": "happy",
+     "look": "ahead",
+     "motion": "bob",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
