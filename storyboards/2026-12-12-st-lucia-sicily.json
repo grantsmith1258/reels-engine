@@ -1,0 +1,1122 @@
+{
+ "title": "Sweden's festival of light honors a girl from Sicily (St Lucia Day)",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [],
+ "min_pause": 0.25,
+ "outro_hold": 1.8,
+ "cuts": [
+  5.7,
+  12.31,
+  17.53,
+  24.8,
+  29.95,
+  37.76,
+  45.59,
+  51.74,
+  58.25,
+  68.13
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "SWEDEN'S",
+    "size": 140
+   },
+   {
+    "text": "SICILIAN",
+    "size": 260,
+    "color": "accent"
+   },
+   {
+    "text": "SAINT",
+    "size": 150
+   }
+  ],
+  "badge": "CROWNED WITH BURNING CANDLES",
+  "camera": {
+   "center": [
+    15.5,
+    51.0
+   ],
+   "zoom": 31,
+   "pitch": 24
+  },
+  "y": 620
+ },
+ "scenes": [
+  {
+   "vo": "Every December 13th, Sweden crowns a girl with burning candles, for a saint from Sicily.",
+   "camera": {
+    "center": [
+     15.5,
+     50.5
+    ],
+    "zoom": 30,
+    "pitch": 24,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "ITALY",
+     "label_at": [
+      13.0,
+      42.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 0.1
+    },
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 0.5
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       15.2866,
+       37.0755
+      ],
+      [
+       16.5,
+       44.0
+      ],
+      [
+       15.5,
+       52.0
+      ],
+      [
+       18.0686,
+       59.3293
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.1,
+     "draw": 2.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      18.0686,
+      59.3293
+     ],
+     "label": "STOCKHOLM",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      15.2866,
+      37.0755
+     ],
+     "label": "SYRACUSE",
+     "side": "right",
+     "color": "green",
+     "delay": 0.8
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🕯️",
+     "x": 250,
+     "y": 760,
+     "size": 210,
+     "motion": "bob",
+     "delay": 0.4,
+     "label": "CANDLE CROWN",
+     "label_size": 40
+    },
+    {
+     "ball": "SWE",
+     "x": 860,
+     "y": 860,
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "vo": "Her name was Lucia, from Syracuse, nearly 2,500 kilometers south of Stockholm.",
+   "camera": {
+    "center": [
+     14.4,
+     37.1
+    ],
+    "zoom": 170,
+    "pitch": 32,
+    "bearing": 6
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "ITALY",
+     "label_at": [
+      13.0,
+      42.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "IT-SR"
+     ],
+     "color": "accent",
+     "fill": 0.5,
+     "delay": 0.6
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      15.2866,
+      37.0755
+     ],
+     "label": "SYRACUSE",
+     "side": "left",
+     "color": "green",
+     "delay": 0.4
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      16.2,
+      38.6
+     ],
+     "text": "CALABRIA",
+     "size": 34,
+     "delay": 0.8
+    },
+    {
+     "at": [
+      17.0,
+      36.6
+     ],
+     "text": "IONIAN SEA",
+     "size": 34,
+     "delay": 1.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👧",
+     "at": [
+      15.9,
+      36.75
+     ],
+     "size": 160,
+     "motion": "bob",
+     "label": "LUCIA",
+     "label_size": 42,
+     "delay": 1.0
+    }
+   ],
+   "word": {
+    "text": "2,500 KM",
+    "sub": "SOUTH OF STOCKHOLM",
+    "size": 150,
+    "delay": 2.8
+   }
+  },
+  {
+   "vo": "But wait until the end: Sicily marks the same day by giving up bread.",
+   "camera": {
+    "center": [
+     14.0,
+     37.2
+    ],
+    "zoom": 120,
+    "pitch": 30,
+    "bearing": -8
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "ITALY",
+     "label_at": [
+      13.0,
+      42.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⏳",
+     "x": 800,
+     "y": 760,
+     "size": 200,
+     "motion": "shake",
+     "label": "WAIT FOR IT...",
+     "label_size": 42,
+     "delay": 0.5
+    },
+    {
+     "emoji": "🍞",
+     "x": 290,
+     "y": 1120,
+     "size": 210,
+     "motion": "shake",
+     "label": "NO BREAD?",
+     "label_size": 44,
+     "delay": 2.2
+    }
+   ]
+  },
+  {
+   "vo": "Lucia was a young Christian killed in Syracuse around 304 AD. Her name comes from lux: light.",
+   "camera": {
+    "center": [
+     15.1,
+     37.15
+    ],
+    "zoom": 300,
+    "pitch": 34,
+    "bearing": 10
+   },
+   "camera_move": 1.1,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "IT-SR"
+     ],
+     "color": "accent",
+     "fill": 0.45,
+     "pulse": true,
+     "delay": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      15.2866,
+      37.0755
+     ],
+     "label": "SYRACUSE",
+     "side": "right",
+     "color": "green",
+     "delay": 0.6
+    }
+   ],
+   "stamp": {
+    "text": "304 AD",
+    "delay": 2.4
+   },
+   "pictures": [
+    {
+     "emoji": "✨",
+     "x": 800,
+     "y": 1120,
+     "size": 180,
+     "motion": "pulse",
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "LUX",
+    "sub": "LATIN FOR LIGHT",
+    "size": 170,
+    "delay": 4.6
+   }
+  },
+  {
+   "vo": "And Sweden needs light. Stockholm gets about six hours of daylight right now.",
+   "camera": {
+    "center": [
+     17.0,
+     59.8
+    ],
+    "zoom": 75,
+    "pitch": 30,
+    "bearing": -6
+   },
+   "camera_move": 1.7,
+   "highlight": [
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.0,
+      61.2
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      18.0686,
+      59.3293
+     ],
+     "label": "STOCKHOLM",
+     "side": "right",
+     "color": "blue",
+     "delay": 1.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌙",
+     "x": 830,
+     "y": 680,
+     "size": 180,
+     "motion": "bob",
+     "delay": 0.4
+    },
+    {
+     "emoji": "☀️",
+     "x": 230,
+     "y": 1150,
+     "size": 170,
+     "motion": "pulse",
+     "delay": 2.4
+    }
+   ],
+   "word": {
+    "text": "6 HOURS",
+    "sub": "OF DAYLIGHT IN STOCKHOLM",
+    "size": 150,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "Under Sweden's old Julian calendar, the 13th counted as the longest night, and folk tales said evil spirits roamed.",
+   "camera": {
+    "center": [
+     16.0,
+     62.0
+    ],
+    "zoom": 44,
+    "pitch": 28,
+    "bearing": 4
+   },
+   "camera_move": 1.2,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "x": 250,
+     "y": 720,
+     "size": 180,
+     "motion": "bob",
+     "delay": 0.5,
+     "label": "OLD CALENDAR",
+     "label_size": 38
+    },
+    {
+     "emoji": "👻",
+     "x": 820,
+     "y": 1130,
+     "size": 200,
+     "motion": "bob",
+     "delay": 5.2,
+     "label": "EVIL SPIRITS",
+     "label_size": 40
+    }
+   ],
+   "word": {
+    "text": "LONGEST NIGHT",
+    "sub": "DECEMBER 13",
+    "size": 130,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "Sweden switched calendars in 1753, and the solstice became December 21st. Lucia kept the 13th.",
+   "camera": {
+    "center": [
+     15.5,
+     60.2
+    ],
+    "zoom": 58,
+    "pitch": 30,
+    "bearing": -10
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "1753",
+    "delay": 0.5
+   },
+   "pictures": [
+    {
+     "ball": "SWE",
+     "x": 800,
+     "y": 1130,
+     "size": 200,
+     "mood": "smug",
+     "look": "left",
+     "delay": 5.0,
+     "say": "STILL THE 13TH",
+     "say_delay": 5.4
+    }
+   ],
+   "word": {
+    "text": "DEC 21",
+    "sub": "THE SOLSTICE TODAY",
+    "size": 160,
+    "delay": 2.6
+   }
+  },
+  {
+   "vo": "The first record of a Lucia in white with candles is from 1764, in western Sweden.",
+   "camera": {
+    "center": [
+     13.0,
+     58.0
+    ],
+    "zoom": 110,
+    "pitch": 32,
+    "bearing": 6
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "DNK"
+     ],
+     "color": "red",
+     "fill": 0.35,
+     "label": "DENMARK",
+     "label_at": [
+      9.3,
+      56.0
+     ]
+    },
+    {
+     "admin1": [
+      "SE-O"
+     ],
+     "color": "accent",
+     "fill": 0.45,
+     "label": "WESTERN SWEDEN",
+     "label_at": [
+      12.9,
+      58.25
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 3.6
+    }
+   ],
+   "stamp": {
+    "text": "1764",
+    "delay": 3.6
+   },
+   "pictures": [
+    {
+     "emoji": "🕯️",
+     "x": 250,
+     "y": 760,
+     "size": 190,
+     "motion": "bob",
+     "delay": 1.0,
+     "label": "WHITE DRESS + CANDLES",
+     "label_size": 36
+    }
+   ]
+  },
+  {
+   "vo": "In 1927 a Stockholm newspaper picked a Lucia for the city, and the parades spread nationwide.",
+   "camera": {
+    "center": [
+     16.5,
+     61.0
+    ],
+    "zoom": 46,
+    "pitch": 28,
+    "bearing": -4
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "1927",
+    "delay": 0.4
+   },
+   "pins": [
+    {
+     "at": [
+      18.0686,
+      59.3293
+     ],
+     "label": "STOCKHOLM",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.8
+    },
+    {
+     "at": [
+      11.97,
+      57.71
+     ],
+     "label": "GOTHENBURG",
+     "side": "right",
+     "color": "accent",
+     "delay": 3.6
+    },
+    {
+     "at": [
+      13.0,
+      55.6
+     ],
+     "label": "MALMÖ",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.05
+    },
+    {
+     "at": [
+      17.64,
+      59.86
+     ],
+     "label": "UPPSALA",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.5
+    },
+    {
+     "at": [
+      20.26,
+      63.83
+     ],
+     "label": "UMEÅ",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.95
+    },
+    {
+     "at": [
+      22.15,
+      65.58
+     ],
+     "label": "LULEÅ",
+     "side": "right",
+     "color": "accent",
+     "delay": 5.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📰",
+     "x": 250,
+     "y": 740,
+     "size": 180,
+     "motion": "bob",
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "vo": "Back in Sicily, many skip bread that day and eat boiled wheat, for a grain ship that legend says ended a famine on December 13th, 1646.",
+   "camera": {
+    "center": [
+     14.0,
+     36.9
+    ],
+    "zoom": 125,
+    "pitch": 30,
+    "bearing": 8
+   },
+   "camera_move": 1.8,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "ITALY",
+     "label_at": [
+      13.0,
+      42.6
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🍞",
+     "x": 260,
+     "y": 760,
+     "size": 180,
+     "motion": "shake",
+     "label": "NO BREAD",
+     "label_size": 40,
+     "delay": 0.6
+    },
+    {
+     "emoji": "🥣",
+     "x": 820,
+     "y": 760,
+     "size": 180,
+     "motion": "bob",
+     "label": "BOILED WHEAT",
+     "label_size": 40,
+     "delay": 2.4
+    },
+    {
+     "emoji": "🚢",
+     "at": [
+      12.2,
+      36.3
+     ],
+     "to": [
+      13.6,
+      36.9
+     ],
+     "motion": "move",
+     "move_time": 3.0,
+     "size": 170,
+     "delay": 4.4
+    }
+   ],
+   "stamp": {
+    "text": "1646",
+    "delay": 7.0
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     15.5,
+     50.5
+    ],
+    "zoom": 29,
+    "pitch": 24,
+    "bearing": 2
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "ITALY",
+     "label_at": [
+      13.0,
+      42.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "SWE"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "label": "SWEDEN",
+     "label_at": [
+      15.2,
+      62.3
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "admin1": [
+      "IT-TP",
+      "IT-ME",
+      "IT-PA",
+      "IT-AG",
+      "IT-CL",
+      "IT-RG",
+      "IT-SR",
+      "IT-CT",
+      "IT-EN"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "SICILY",
+     "label_at": [
+      14.0,
+      37.6
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "NOR"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "NORWAY",
+     "label_at": [
+      9.0,
+      61.3
+     ]
+    },
+    {
+     "iso": [
+      "FIN"
+     ],
+     "color": "teal",
+     "fill": 0.3,
+     "label": "FINLAND",
+     "label_at": [
+      26.0,
+      63.0
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      18.0686,
+      59.3293
+     ],
+     "label": "STOCKHOLM",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      15.2866,
+      37.0755
+     ],
+     "label": "SYRACUSE",
+     "side": "right",
+     "color": "green",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
