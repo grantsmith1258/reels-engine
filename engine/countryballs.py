@@ -34,7 +34,7 @@ FLAGS = {
     "NOR": {"h": ["#ba0c2f"], "nordic": WH, "nordic_in": "#00205b"}, "FIN": {"h": [WH], "nordic": "#002f6c"},
     "ISL": {"h": ["#02529c"], "nordic": WH, "nordic_in": "#dc1e35"},
     "CHE": {"h": ["#da291c"], "swiss": True},
-    "GBR": {"h": ["#012169"], "union": True}, "USA": {"usa": True},
+    "GBR": {"h": ["#012169"], "union": True}, "USA": {"usa": True}, "TEX": {"texas": True},
     "GRC": {"greece": True}, "BRA": {"brazil": True},
 }
 
@@ -65,6 +65,12 @@ def _flag(ctx, spec, x0, y0, s):
         for i in range(4):
             for j in range(3):
                 _star(ctx, x0 + s * (0.08 + 0.12 * i), y0 + s * (0.1 + 0.15 * j), s * 0.035); ctx.fill()
+        return
+    if spec.get("texas"):
+        ctx.rectangle(x0, y0, s, s / 2 + 1); ctx.set_source_rgb(1, 1, 1); ctx.fill()
+        ctx.rectangle(x0, y0 + s / 2, s, s / 2); ctx.set_source_rgb(*_rgb("#bf0a30")); ctx.fill()
+        ctx.rectangle(x0, y0, s * 0.36, s); ctx.set_source_rgb(*_rgb("#002868")); ctx.fill()
+        _star(ctx, x0 + s * 0.2, y0 + s * 0.5, s * 0.11); ctx.set_source_rgb(1, 1, 1); ctx.fill()
         return
     if spec.get("greece"):
         for k in range(9):
