@@ -99,6 +99,32 @@ def load_layer(fname, key, tol=0.0, only=None):
     return out
 
 
+def true_size_source(iso, main_only=False):
+    """Outline of one country (Natural Earth 10m ADM0_A3, or an ISO 3166-2 state code like US-AK) as km
+    offsets from its centre, for "true_size" highlights. main_only keeps just the largest polygon
+    (e.g. the lower 48 for USA)."""
+    admin1 = "-" in iso
+    gj = json.load(open(os.path.join(DATA, "ne_10m_admin_1_states_provinces.geojson" if admin1 else "ne_10m_admin_0_countries.geojson")))
+    polys = []
+    for f in gj["features"]:
+        if f["properties"].get("iso_3166_2" if admin1 else "ADM0_A3") != iso or not f["geometry"]:
+            continue
+        g = f["geometry"]
+        for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]):
+            a = np.array(poly[0], dtype=float)
+            if len(a) >= 20:
+                polys.append(decimate(a, 0.04))
+    if main_only:
+        def area(a):
+            x = a[:, 0] * np.cos(np.radians(a[:, 1])); y = a[:, 1]
+            return abs(np.dot(x, np.roll(y, 1)) - np.dot(y, np.roll(x, 1)))
+        polys = [max(polys, key=area)]
+    allp = np.vstack(polys)
+    lon0 = (allp[:, 0].min() + allp[:, 0].max()) / 2; lat0 = (allp[:, 1].min() + allp[:, 1].max()) / 2
+    out = [((a[:, 0] - lon0) * 111.32 * np.cos(np.radians(a[:, 1])), (a[:, 1] - lat0) * 111.32) for a in polys]
+    return out, [lon0, lat0]
+
+
 def shape_rings(points):
     return [ring(merc_arr(np.array(points, dtype=float)))]
 
@@ -360,6 +386,14 @@ class Renderer:
             for h in s.get("highlight", []) or []:
                 if h.get("shape"):
                     self.shapes[json.dumps(h["shape"])] = shape_rings(h["shape"])
+        # "true_size": "GRL" highlights: the country's real outline, slid to another latitude at its true size
+        self.true_src = {}
+        for s in sb["scenes"]:
+            for h in s.get("highlight", []) or []:
+                iso = h.get("true_size")
+                key = (iso, bool(h.get("main_only")))
+                if iso and key not in self.true_src:
+                    self.true_src[key] = true_size_source(iso, h.get("main_only", False))
         rng = np.random.default_rng(7)
         self.grain = []
         for _ in range(4):
@@ -986,6 +1020,21 @@ class SatRenderer(Renderer):
         ctx.set_source_rgba(0, 0, 0, 0.35); ctx.set_line_width(3.2); ctx.stroke_preserve()
         ctx.set_source_rgba(1, 1, 1, 0.55); ctx.set_line_width(1.3); ctx.stroke()
 
+    def true_rings(self, it, dt):
+        """Rings of a "true_size" highlight dt seconds after it appears: the country's outline, every point
+        kept at its real distance (km) from the centre, with the centre gliding from "from" to "to"."""
+        polys, c0 = self.true_src[(it["true_size"], bool(it.get("main_only")))]
+        a = it.get("from", c0); b = it.get("to", a)
+        p = ease_io((dt - it.get("move_delay", 0.6)) / max(0.01, it.get("move_time", 2.5)))
+        clon, clat = a[0] + (b[0] - a[0]) * p, a[1] + (b[1] - a[1]) * p
+        it["_center"] = (clon, clat)
+        out = []
+        for dx, dy in polys:        # km east / north of the source centre
+            lat = clat + dy / 111.32
+            lon = clon + dx / (111.32 * np.cos(np.radians(np.clip(lat, -85, 85))))
+            out.append(ring(merc_arr(np.c_[lon, lat])))
+        return out
+
     def rings_all(self, it):
         L = self.hi if self.v["z"] >= 18 else self.lo
         out = []
@@ -1007,7 +1056,7 @@ class SatRenderer(Renderer):
             if a <= 0.001:
                 continue
             col = hexc(it.get("color", "accent"))
-            rings = self.rings_all(it)
+            rings = self.true_rings(it, t - h["t_in"]) if it.get("true_size") else self.rings_all(it)
             ctx.new_path(); per = self.path_rings(ctx, rings)
             path = ctx.copy_path()
             prog = ease_io((t - h["t_in"]) / it.get("draw", 1.0))
@@ -1133,7 +1182,10 @@ class SatRenderer(Renderer):
             if not it.get("label") or t > h["t_out"] + 0.5:
                 continue
             la = window(t, h["t_in"] + 0.5, h["t_out"], 0.35, 0.35)
-            X, Y, f = self.S(*merc(*it["label_at"]))
+            lat_ = it.get("_center") if it.get("true_size") and not it.get("label_at") else it.get("label_at")
+            if lat_ is None:
+                continue
+            X, Y, f = self.S(*merc(*lat_))
             if it.get("pill"):
                 self.pill(ctx, it["label"], X, Y, hexc(it.get("color", "accent")), la,
                           size=40 * it.get("label_scale", 1) * (0.8 + 0.2 * f),

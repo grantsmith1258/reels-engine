@@ -1,0 +1,1394 @@
+{
+ "title": "Greenland looks as big as Africa. Africa is 14 times bigger",
+ "style": "satellite",
+ "pitch": 20,
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  7.6,
+  15.19,
+  18.34,
+  25.41,
+  31.11,
+  38.09,
+  42.8,
+  45.84,
+  52.29,
+  63.29
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "AFRICA IS",
+    "size": 140
+   },
+   {
+    "text": "14x",
+    "size": 360,
+    "color": "accent"
+   },
+   {
+    "text": "GREENLAND",
+    "size": 140
+   }
+  ],
+  "badge": "BLAME A MAP FROM 1569",
+  "camera": {
+   "center": [
+    -12,
+    42
+   ],
+   "zoom": 5.0,
+   "pitch": 16
+  },
+  "y": 620
+ },
+ "scenes": [
+  {
+   "vo": "On the map you grew up with, Greenland looks as big as Africa. In real life, Africa is 14 times bigger.",
+   "camera": {
+    "center": [
+     -12,
+     40
+    ],
+    "zoom": 5.2,
+    "pitch": 18,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true,
+     "pulse": true,
+     "delay": 0.05
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "AFRICA",
+     "label_at": [
+      20,
+      8
+     ],
+     "pill": true,
+     "delay": 0.5
+    }
+   ],
+   "word": {
+    "text": "14x",
+    "sub": "AFRICA IS BIGGER",
+    "size": 200,
+    "delay": 4.2,
+    "y": 1520
+   }
+  },
+  {
+   "vo": "Africa is so huge that the United States, China and India all fit inside it, with room to spare.",
+   "camera": {
+    "center": [
+     18,
+     4
+    ],
+    "zoom": 13,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.35
+    },
+    {
+     "true_size": "USA",
+     "main_only": true,
+     "to": [
+      11,
+      18.5
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "label": "USA",
+     "pill": true,
+     "delay": 1.6,
+     "move_delay": 0,
+     "move_time": 0.01
+    },
+    {
+     "true_size": "IND",
+     "main_only": true,
+     "to": [
+      25.5,
+      -12
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "INDIA",
+     "pill": true,
+     "delay": 3.6,
+     "move_delay": 0,
+     "move_time": 0.01
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "CHN",
+     "at": [
+      30,
+      2
+     ],
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "say": "ME TOO!",
+     "say_delay": 0.8,
+     "delay": 2.6
+    }
+   ],
+   "word": {
+    "text": "ROOM TO SPARE",
+    "sub": "USA + CHINA + INDIA",
+    "size": 120,
+    "delay": 4.6,
+    "y": 1560
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     19,
+     2
+    ],
+    "zoom": 11.5,
+    "pitch": 26,
+    "bearing": -3
+   },
+   "camera_move": 0.9,
+   "highlight": [
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.35
+    },
+    {
+     "true_size": "USA",
+     "main_only": true,
+     "to": [
+      11,
+      18.5
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "label": "USA",
+     "pill": true,
+     "delay": 1.6,
+     "move_delay": 0,
+     "move_time": 0.01
+    },
+    {
+     "true_size": "IND",
+     "main_only": true,
+     "to": [
+      25.5,
+      -12
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "label": "INDIA",
+     "pill": true,
+     "delay": 3.6,
+     "move_delay": 0,
+     "move_time": 0.01
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 540,
+     "y": 1050,
+     "size": 220,
+     "motion": "shake",
+     "delay": 0.6
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "AN EVEN CRAZIER FACT",
+    "size": 170,
+    "delay": 1.0,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "The culprit is this map, drawn in 1569 by Gerardus Mercator, a Flemish mapmaker, for sailors.",
+   "camera": {
+    "center": [
+     -20,
+     40
+    ],
+    "zoom": 6.5,
+    "pitch": 20,
+    "bearing": 0
+   },
+   "camera_move": 1.4,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.4,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.35
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      4.29,
+      51.13
+     ],
+     "label": "MERCATOR · FLANDERS",
+     "side": "left",
+     "color": "accent",
+     "delay": 3.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛵",
+     "at": [
+      -35,
+      30
+     ],
+     "size": 200,
+     "motion": "bob",
+     "delay": 5.0
+    }
+   ],
+   "stamp": {
+    "text": "1569",
+    "delay": 1.6,
+    "x": 830,
+    "y": 560
+   }
+  },
+  {
+   "vo": "On it, a straight line is a steady compass heading, so a ship could cross an ocean on one bearing.",
+   "camera": {
+    "center": [
+     -40,
+     30
+    ],
+    "zoom": 8,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.0,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.4,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.35
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -9.14,
+       38.7
+      ],
+      [
+       -66.1,
+       18.47
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.4,
+     "draw": 2.0,
+     "label": "ONE HEADING",
+     "label_at": [
+      -38,
+      31
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -9.14,
+      38.7
+     ],
+     "label": "LISBON",
+     "side": "right",
+     "color": "white",
+     "delay": 1.2
+    },
+    {
+     "at": [
+      -66.1,
+      18.47
+     ],
+     "label": "PUERTO RICO",
+     "side": "below",
+     "color": "white",
+     "delay": 3.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🧭",
+     "x": 830,
+     "y": 1250,
+     "size": 190,
+     "motion": "spin",
+     "speed": 0.4,
+     "stop_after": 2.0,
+     "delay": 0.4
+    },
+    {
+     "emoji": "⛵",
+     "at": [
+      -9.14,
+      38.7
+     ],
+     "size": 160,
+     "motion": "move",
+     "to": [
+      -66.1,
+      18.47
+     ],
+     "move_time": 3.0,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "vo": "The price: land gets stretched more and more the farther it sits from the equator, and Greenland is way up north.",
+   "camera": {
+    "center": [
+     -20,
+     45
+    ],
+    "zoom": 4.6,
+    "pitch": 18,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.35
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -120,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     "color": "white",
+     "delay": 2.0,
+     "draw": 1.2,
+     "label": "EQUATOR",
+     "label_at": [
+      -60,
+      2
+     ]
+    },
+    {
+     "points": [
+      [
+       -120,
+       60
+      ],
+      [
+       100,
+       60
+      ]
+     ],
+     "color": "red",
+     "delay": 3.4,
+     "draw": 1.0,
+     "label": "STRETCHED",
+     "label_at": [
+      -90,
+      62
+     ]
+    }
+   ],
+   "word": {
+    "text": "STRETCHED",
+    "sub": "FARTHER FROM THE EQUATOR",
+    "size": 140,
+    "delay": 2.6,
+    "y": 1560
+   }
+  },
+  {
+   "vo": "So slide Greenland down to Africa at its true size, and watch it shrink.",
+   "camera": {
+    "center": [
+     -12,
+     40
+    ],
+    "zoom": 5.2,
+    "pitch": 18,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "AFRICA",
+     "label_at": [
+      22,
+      -14
+     ],
+     "pill": true
+    },
+    {
+     "true_size": "GRL",
+     "to": [
+      20,
+      2
+     ],
+     "color": "accent",
+     "fill": 0.65,
+     "label": "REAL GREENLAND",
+     "pill": true,
+     "delay": 0.5,
+     "move_delay": 0.6,
+     "move_time": 2.8
+    }
+   ],
+   "word": {
+    "text": "TRUE SIZE",
+    "sub": "SAME GREENLAND",
+    "size": 150,
+    "delay": 3.4,
+    "y": 1560
+   }
+  },
+  {
+   "vo": "Alaska shrinks too. So do Canada and Russia.",
+   "camera": {
+    "center": [
+     -22,
+     40
+    ],
+    "zoom": 3.4,
+    "pitch": 16,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5
+    },
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "blue",
+     "fill": 0.25
+    },
+    {
+     "true_size": "US-AK",
+     "main_only": true,
+     "to": [
+      -132,
+      24
+     ],
+     "color": "blue",
+     "fill": 0.85,
+     "label": "ALASKA",
+     "pill": true,
+     "delay": 0.1,
+     "move_delay": 0.1,
+     "move_time": 1.2
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "red",
+     "fill": 0.2
+    },
+    {
+     "true_size": "CAN",
+     "main_only": true,
+     "to": [
+      -45,
+      14
+     ],
+     "color": "red",
+     "fill": 0.85,
+     "label": "CANADA",
+     "pill": true,
+     "delay": 0.9,
+     "move_delay": 0.1,
+     "move_time": 1.2
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.2
+    },
+    {
+     "true_size": "RUS",
+     "main_only": true,
+     "to": [
+      80,
+      5
+     ],
+     "color": "purple",
+     "fill": 0.85,
+     "label": "RUSSIA",
+     "pill": true,
+     "delay": 1.6,
+     "move_delay": 0.1,
+     "move_time": 1.2
+    }
+   ]
+  },
+  {
+   "vo": "Mercator's map became the classic classroom wall map, and Google Maps showed the whole world on it until 2018.",
+   "camera": {
+    "center": [
+     -15,
+     38
+    ],
+    "zoom": 5.6,
+    "pitch": 20,
+    "bearing": 2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "AFRICA",
+     "label_at": [
+      20,
+      8
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏫",
+     "x": 190,
+     "y": 1260,
+     "size": 200,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "📱",
+     "x": 890,
+     "y": 1260,
+     "size": 200,
+     "motion": "bob",
+     "delay": 3.4
+    }
+   ],
+   "stamp": {
+    "text": "2018",
+    "delay": 5.0,
+    "x": 830,
+    "y": 560
+   },
+   "word": {
+    "text": "GOOGLE MAPS",
+    "sub": "THE WHOLE WORLD, UNTIL 2018",
+    "size": 130,
+    "delay": 3.6,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Now the crazy part: in September, the UN voted 164 to 1 to push a map that shows Africa's real size. The one no vote? The United States.",
+   "camera": {
+    "center": [
+     -42,
+     24
+    ],
+    "zoom": 7.2,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "AFRICA",
+     "label_at": [
+      12,
+      12
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "label": "THE ONE NO",
+     "label_at": [
+      -90,
+      35
+     ],
+     "pill": true,
+     "delay": 9.0
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.968,
+      40.749
+     ],
+     "label": "UN · NEW YORK",
+     "side": "right",
+     "color": "accent",
+     "delay": 1.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🗳️",
+     "x": 800,
+     "y": 1150,
+     "size": 200,
+     "motion": "bob",
+     "delay": 2.0
+    }
+   ],
+   "stamp": {
+    "text": "SEPT 2026",
+    "delay": 1.6,
+    "x": 800,
+    "y": 560
+   },
+   "word": {
+    "text": "164 TO 1",
+    "sub": "UN GENERAL ASSEMBLY",
+    "size": 160,
+    "delay": 3.6,
+    "y": 1520
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -12,
+     38
+    ],
+    "zoom": 4.8,
+    "pitch": 18,
+    "bearing": 0
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.5,
+     "label": "GREENLAND",
+     "label_at": [
+      -41,
+      74
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "AGO",
+      "BDI",
+      "BEN",
+      "BFA",
+      "BRT",
+      "BWA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "COM",
+      "CPV",
+      "DJI",
+      "DZA",
+      "EGY",
+      "ERI",
+      "ETH",
+      "GAB",
+      "GHA",
+      "GIN",
+      "GMB",
+      "GNB",
+      "GNQ",
+      "KEN",
+      "LBR",
+      "LBY",
+      "LSO",
+      "MAR",
+      "MDG",
+      "MLI",
+      "MOZ",
+      "MRT",
+      "MWI",
+      "NAM",
+      "NER",
+      "NGA",
+      "RWA",
+      "SAH",
+      "SDN",
+      "SDS",
+      "SEN",
+      "SLE",
+      "SOL",
+      "SOM",
+      "STP",
+      "SWZ",
+      "TCD",
+      "TGO",
+      "TUN",
+      "TZA",
+      "UGA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "label": "AFRICA",
+     "label_at": [
+      20,
+      8
+     ],
+     "pill": true
+    },
+    {
+     "true_size": "GRL",
+     "from": [
+      20,
+      2
+     ],
+     "to": [
+      20,
+      2
+     ],
+     "color": "accent",
+     "fill": 0.65,
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
