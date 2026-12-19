@@ -1,0 +1,880 @@
+{
+ "title": "The US town where the sun set in November and won't rise until January (Utqiagvik, solstice)",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [
+  "USA",
+  "CAN"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  7.47,
+  13.92,
+  17.44,
+  23.1,
+  30.0,
+  36.62,
+  46.95,
+  50.98,
+  56.39,
+  62.3
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "THE SUN SET",
+    "size": 130
+   },
+   {
+    "text": "NOV 18",
+    "size": 320,
+    "color": "accent"
+   },
+   {
+    "text": "BACK JAN 23",
+    "size": 130
+   }
+  ],
+  "badge": "65 DAYS WITHOUT A SUNRISE",
+  "camera": {
+   "center": [
+    -155.5,
+    68.6
+   ],
+   "zoom": 60,
+   "pitch": 28
+  },
+  "y": 640
+ },
+ "scenes": [
+  {
+   "vo": "In America's northernmost town, the sun set on November 18th. It won't rise again until January 23rd.",
+   "camera": {
+    "center": [
+     -156.3,
+     70.9
+    ],
+    "zoom": 72,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.5,
+      67.6
+     ],
+     "pill": true,
+     "draw": 0.7
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -155.0,
+      72.6
+     ],
+     "text": "ARCTIC OCEAN",
+     "size": 40,
+     "color": "white",
+     "delay": 0.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "☀️",
+     "x": 760,
+     "y": 640,
+     "size": 200,
+     "motion": "move",
+     "to": [
+      760,
+      1000
+     ],
+     "move_time": 3.0,
+     "delay": 0.3
+    }
+   ],
+   "stamp": {
+    "text": "NOV 18",
+    "delay": 0.6,
+    "x": 300,
+    "y": 640
+   },
+   "word": {
+    "text": "JAN 23",
+    "sub": "NEXT SUNRISE",
+    "delay": 4.2
+   }
+  },
+  {
+   "vo": "That's 65 days without a sunrise in Utqiagvik, Alaska, the town once called Barrow.",
+   "camera": {
+    "center": [
+     -156.6,
+     71.0
+    ],
+    "zoom": 170,
+    "pitch": 34,
+    "bearing": 4
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.5,
+      67.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -157.6,
+      70.7
+     ],
+     "text": "ONCE CALLED BARROW",
+     "size": 36,
+     "color": "accent",
+     "delay": 3.4
+    }
+   ],
+   "word": {
+    "text": "65 DAYS",
+    "sub": "WITHOUT A SUNRISE",
+    "delay": 0.8
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -163.0,
+     67.0
+    ],
+    "zoom": 22,
+    "pitch": 26,
+    "bearing": -5
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      64.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -130.0,
+      64.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "RUSSIA",
+     "label_at": [
+      -172.0,
+      66.5
+     ],
+     "pill": true,
+     "delay": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "❓",
+     "x": 540,
+     "y": 1050,
+     "size": 220,
+     "motion": "pulse",
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "vo": "Utqiagvik sits more than 300 miles north of the Arctic Circle, on the Arctic Ocean.",
+   "camera": {
+    "center": [
+     -150.0,
+     68.6
+    ],
+    "zoom": 38,
+    "pitch": 28,
+    "bearing": 2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.5,
+      67.6
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -139.0,
+      68.0
+     ],
+     "pill": true,
+     "delay": 0.4
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -200,
+       66.56
+      ],
+      [
+       -120,
+       66.56
+      ]
+     ],
+     "color": "accent",
+     "label": "ARCTIC CIRCLE",
+     "label_at": [
+      -147.0,
+      65.9
+     ],
+     "delay": 0.8,
+     "draw": 1.2
+    },
+    {
+     "points": [
+      [
+       -156.79,
+       71.29
+      ],
+      [
+       -156.79,
+       66.56
+      ]
+     ],
+     "color": "white",
+     "label": "300+ MILES",
+     "label_at": [
+      -160.5,
+      69.0
+     ],
+     "delay": 2.4,
+     "draw": 1.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -150.0,
+      72.8
+     ],
+     "text": "ARCTIC OCEAN",
+     "size": 44,
+     "color": "white",
+     "delay": 3.6
+    }
+   ]
+  },
+  {
+   "vo": "Earth is tilted about 23 degrees, so in December the whole top of the planet leans away from the sun.",
+   "camera": {
+    "center": [
+     -130.0,
+     48.0
+    ],
+    "zoom": 6.5,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      63.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -105.0,
+      58.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": null,
+     "label_at": [
+      -176.0,
+      66.0
+     ],
+     "pill": false,
+     "delay": 0.5
+    },
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.35,
+     "label": "GREENLAND",
+     "label_at": [
+      -41.0,
+      73.0
+     ],
+     "pill": true,
+     "delay": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -250,
+       66.56
+      ],
+      [
+       -10,
+       66.56
+      ]
+     ],
+     "color": "accent",
+     "label": "ARCTIC CIRCLE",
+     "label_at": [
+      -175.0,
+      67.6
+     ],
+     "delay": 0.3
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "☀️",
+     "x": 860,
+     "y": 1520,
+     "size": 170,
+     "motion": "bob",
+     "delay": 2.6,
+     "label": "SUN"
+    }
+   ],
+   "word": {
+    "text": "23°",
+    "sub": "EARTH'S TILT",
+    "delay": 1.6,
+    "y": 1300
+   }
+  },
+  {
+   "vo": "It's not pitch black. At midday the sky glows blue for a few hours, but the sun stays below the horizon.",
+   "camera": {
+    "center": [
+     -156.75,
+     71.2
+    ],
+    "zoom": 220,
+    "pitch": 36,
+    "bearing": 5
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.5,
+      67.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -156.2,
+      71.75
+     ],
+     "text": "ARCTIC OCEAN",
+     "size": 40,
+     "color": "white",
+     "delay": 3.4
+    }
+   ],
+   "word": {
+    "text": "BLUE SKY",
+    "sub": "A FEW HOURS AT MIDDAY",
+    "delay": 1.4
+   }
+  },
+  {
+   "vo": "Monday, December 21st, is the winter solstice. Miami still gets about ten and a half hours of daylight. Seattle, under eight and a half.",
+   "camera": {
+    "center": [
+     -112.0,
+     43.0
+    ],
+    "zoom": 13,
+    "pitch": 24,
+    "bearing": -2
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      64.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -100.0,
+      64.5
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -80.19,
+      25.76
+     ],
+     "label": "MIAMI ~10.5 HRS",
+     "side": "left",
+     "color": "accent",
+     "delay": 3.0
+    },
+    {
+     "at": [
+      -122.33,
+      47.61
+     ],
+     "label": "SEATTLE <8.5 HRS",
+     "side": "right",
+     "color": "blue",
+     "delay": 6.6
+    }
+   ],
+   "stamp": {
+    "text": "DEC 21",
+    "delay": 0.3,
+    "x": 300,
+    "y": 1480
+   },
+   "word": {
+    "text": "SOLSTICE",
+    "sub": "MONDAY",
+    "delay": 1.0,
+    "y": 740
+   }
+  },
+  {
+   "vo": "Anchorage, under five and a half. Utqiagvik gets zero.",
+   "camera": {
+    "center": [
+     -152.5,
+     66.0
+    ],
+    "zoom": 44,
+    "pitch": 28,
+    "bearing": 3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -147.0,
+      64.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -136.5,
+      65.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -149.9,
+      61.22
+     ],
+     "label": "ANCHORAGE <5.5 HRS",
+     "side": "left",
+     "color": "purple",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK 0 HRS",
+     "side": "right",
+     "color": "red",
+     "delay": 2.0
+    }
+   ],
+   "word": {
+    "text": "ZERO",
+    "sub": "HOURS OF SUN",
+    "delay": 2.2,
+    "y": 860
+   }
+  },
+  {
+   "vo": "Then summer flips it. From around May 10th, the sun doesn't set for about 12 weeks.",
+   "camera": {
+    "center": [
+     -156.4,
+     70.9
+    ],
+    "zoom": 100,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.5,
+      67.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "☀️",
+     "x": 760,
+     "y": 1020,
+     "size": 230,
+     "motion": "spin",
+     "speed": 0.4,
+     "delay": 1.6
+    }
+   ],
+   "stamp": {
+    "text": "MAY 10",
+    "delay": 1.4,
+    "x": 300,
+    "y": 640
+   },
+   "word": {
+    "text": "12 WEEKS",
+    "sub": "NO SUNSET",
+    "delay": 3.0
+   }
+  },
+  {
+   "vo": "And the craziest part? On the old Roman calendar, the shortest day of the year fell on December 25th. Christmas Day.",
+   "camera": {
+    "center": [
+     12.5,
+     42.3
+    ],
+    "zoom": 55,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "camera_move": 1.6,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "ITA"
+     ],
+     "color": "red",
+     "fill": 0.35,
+     "label": "ITALY",
+     "label_at": [
+      15.4,
+      40.6
+     ],
+     "pill": true,
+     "delay": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      12.5,
+      41.9
+     ],
+     "label": "ROME",
+     "side": "left",
+     "color": "accent",
+     "delay": 0.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "x": 780,
+     "y": 1000,
+     "size": 180,
+     "motion": "bob",
+     "delay": 1.4
+    },
+    {
+     "emoji": "🎄",
+     "x": 300,
+     "y": 1050,
+     "size": 200,
+     "motion": "bob",
+     "delay": 4.4
+    }
+   ],
+   "stamp": {
+    "text": "DEC 25",
+    "delay": 2.6,
+    "x": 830,
+    "y": 640
+   },
+   "word": {
+    "text": "CHRISTMAS",
+    "sub": "OLD SHORTEST DAY",
+    "delay": 4.6
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -151.0,
+     64.5
+    ],
+    "zoom": 18,
+    "pitch": 26,
+    "bearing": 2
+   },
+   "camera_move": 1.5,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -151.0,
+      64.0
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -128.0,
+      63.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "RUSSIA",
+     "label_at": [
+      -172.0,
+      66.5
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -156.79,
+      71.29
+     ],
+     "label": "UTQIAGVIK",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ]
+  }
+ ]
+}
