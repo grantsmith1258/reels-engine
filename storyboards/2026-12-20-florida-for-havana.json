@@ -1,0 +1,1139 @@
+{
+ "title": "Spain traded Florida for Havana (1763), and the US later got it without paying Spain",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [
+  "USA"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  5.42,
+  9.29,
+  13.0,
+  20.28,
+  27.98,
+  34.48,
+  41.6,
+  49.14,
+  54.4,
+  63.92
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "SPAIN TRADED",
+    "size": 130
+   },
+   {
+    "text": "FLORIDA",
+    "size": 300,
+    "color": "accent"
+   },
+   {
+    "text": "FOR HAVANA",
+    "size": 130
+   }
+  ],
+  "badge": "THE US LATER PAID SPAIN $0",
+  "camera": {
+   "center": [
+    -82.5,
+    31.5
+   ],
+   "zoom": 72,
+   "pitch": 28
+  },
+  "y": 560
+ },
+ "scenes": [
+  {
+   "vo": "Spain once gave away all of Florida, just to get one city back: Havana.",
+   "camera": {
+    "center": [
+     -82.2,
+     25.2
+    ],
+    "zoom": 88,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.38,
+      23.13
+     ],
+     "label": "HAVANA",
+     "side": "right",
+     "color": "accent",
+     "delay": 2.6
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -81.0,
+       27.5
+      ],
+      [
+       -80.6,
+       25.2
+      ],
+      [
+       -81.6,
+       23.6
+      ]
+     ],
+     "color": "accent",
+     "delay": 2.8,
+     "draw": 1.4,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "ESP",
+     "x": 250,
+     "y": 1250,
+     "size": 180,
+     "mood": "shock",
+     "look": "right",
+     "delay": 0.4
+    },
+    {
+     "emoji": "🤝",
+     "x": 540,
+     "y": 1120,
+     "size": 150,
+     "motion": "pulse",
+     "delay": 2.8
+    }
+   ],
+   "word": {
+    "text": "ALL OF FLORIDA",
+    "sub": "SPAIN GAVE AWAY",
+    "size": 140,
+    "delay": 0.6,
+    "y": 1520
+   }
+  },
+  {
+   "vo": "And twenty years later, Britain handed Florida right back.",
+   "camera": {
+    "center": [
+     -82.0,
+     27.4
+    ],
+    "zoom": 80,
+    "pitch": 30,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "BRITAIN'S",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "SPAIN'S AGAIN",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "delay": 1.8,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "GBR",
+     "x": 820,
+     "y": 1230,
+     "size": 180,
+     "mood": "smug",
+     "look": "left",
+     "say": "HERE, TAKE IT",
+     "say_delay": 1.2,
+     "delay": 0.2
+    },
+    {
+     "ball": "ESP",
+     "x": 250,
+     "y": 1250,
+     "size": 170,
+     "mood": "happy",
+     "look": "right",
+     "delay": 1.8
+    }
+   ],
+   "word": {
+    "text": "20 YEARS",
+    "sub": "AND BACK AGAIN AFTER",
+    "size": 150,
+    "delay": 0.5,
+    "y": 1480
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -82.3,
+     24.6
+    ],
+    "zoom": 130,
+    "pitch": 34,
+    "bearing": -4
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -81.3,
+      26.3
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.38,
+      23.13
+     ],
+     "label": "HAVANA",
+     "side": "right",
+     "color": "accent"
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 260,
+     "y": 820,
+     "size": 200,
+     "motion": "shake",
+     "delay": 0.5
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "AN EVEN CRAZIER FACT",
+    "size": 170,
+    "delay": 0.7
+   }
+  },
+  {
+   "vo": "In 1762, Britain sailed into Cuba and captured Havana, the port where Spain's treasure fleets gathered.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -81.0,
+     23.0
+    ],
+    "zoom": 150,
+    "pitch": 32,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.2,
+      22.1
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -77.6,
+       23.4
+      ],
+      [
+       -79.6,
+       23.55
+      ],
+      [
+       -81.3,
+       23.4
+      ],
+      [
+       -82.3,
+       23.2
+      ]
+     ],
+     "color": "blue",
+     "delay": 0.6,
+     "draw": 2.6,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.38,
+      23.13
+     ],
+     "label": "HAVANA",
+     "side": "below",
+     "color": "red",
+     "delay": 2.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛵",
+     "at": [
+      -77.8,
+      23.5
+     ],
+     "size": 130,
+     "motion": "move",
+     "to": [
+      -82.0,
+      23.3
+     ],
+     "move_time": 2.6,
+     "delay": 0.6
+    },
+    {
+     "ball": "GBR",
+     "x": 820,
+     "y": 760,
+     "size": 170,
+     "mood": "angry",
+     "look": "left",
+     "delay": 0.3
+    },
+    {
+     "emoji": "⚔️",
+     "at": [
+      -82.38,
+      23.4
+     ],
+     "size": 140,
+     "motion": "shake",
+     "delay": 2.9
+    },
+    {
+     "emoji": "💰",
+     "x": 260,
+     "y": 1250,
+     "size": 160,
+     "motion": "bob",
+     "delay": 4.6
+    }
+   ],
+   "stamp": {
+    "text": "1762",
+    "delay": 0.3,
+    "y": 600
+   },
+   "word": {
+    "text": "TREASURE PORT",
+    "sub": "SPAIN'S",
+    "size": 140,
+    "delay": 4.8,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "At the peace talks in 1763, Spain had to choose. It took Havana back, and gave Britain all of Florida.",
+   "camera": {
+    "center": [
+     -82.6,
+     26.5
+    ],
+    "zoom": 78,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.45,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "blue",
+     "fill": 0.55,
+     "draw": 0.8,
+     "label": "TO BRITAIN",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "delay": 5.3,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.38,
+      23.13
+     ],
+     "label": "BACK TO SPAIN",
+     "side": "below",
+     "color": "red",
+     "delay": 3.2
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -82.0,
+       28.0
+      ],
+      [
+       -80.9,
+       25.5
+      ],
+      [
+       -82.1,
+       23.5
+      ]
+     ],
+     "color": "red",
+     "delay": 3.4,
+     "draw": 1.2,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -83.2,
+       23.5
+      ],
+      [
+       -84.2,
+       25.6
+      ],
+      [
+       -83.0,
+       28.2
+      ]
+     ],
+     "color": "blue",
+     "delay": 5.3,
+     "draw": 1.2,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "x": 540,
+     "y": 1130,
+     "size": 160,
+     "motion": "pulse",
+     "delay": 0.5
+    },
+    {
+     "ball": "ESP",
+     "x": 230,
+     "y": 1150,
+     "size": 170,
+     "mood": "sad",
+     "look": "right",
+     "delay": 1.4
+    },
+    {
+     "ball": "GBR",
+     "x": 860,
+     "y": 1000,
+     "size": 170,
+     "mood": "happy",
+     "look": "left",
+     "say": "DEAL!",
+     "say_delay": 4.2,
+     "delay": 1.4
+    }
+   ],
+   "stamp": {
+    "text": "1763",
+    "delay": 0.3,
+    "y": 600
+   },
+   "word": {
+    "text": "THE SWAP",
+    "sub": "HAVANA FOR FLORIDA",
+    "size": 160,
+    "delay": 6.0,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Britain cut it in two: East Florida, run from St. Augustine, and West Florida, run from Pensacola.",
+   "tint": "parchment",
+   "camera": {
+    "center": [
+     -84.2,
+     29.4
+    ],
+    "zoom": 98,
+    "pitch": 32,
+    "bearing": 2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.8,
+     "pill": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -86.3,
+      30.95
+     ],
+     "text": "WEST FLORIDA",
+     "size": 56,
+     "color": "white",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -81.9,
+      28.3
+     ],
+     "text": "EAST FLORIDA",
+     "size": 56,
+     "color": "white",
+     "delay": 1.4
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -81.31,
+      29.89
+     ],
+     "label": "ST. AUGUSTINE",
+     "side": "left",
+     "color": "accent",
+     "delay": 1.8
+    },
+    {
+     "at": [
+      -87.22,
+      30.42
+     ],
+     "label": "PENSACOLA",
+     "side": "below",
+     "color": "accent",
+     "delay": 4.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "✂️",
+     "at": [
+      -85.7,
+      29.55
+     ],
+     "size": 150,
+     "motion": "shake",
+     "delay": 0.4
+    },
+    {
+     "ball": "GBR",
+     "x": 820,
+     "y": 1300,
+     "size": 170,
+     "mood": "smug",
+     "look": "left",
+     "delay": 0.2
+    }
+   ],
+   "word": {
+    "text": "CUT IN TWO",
+    "sub": "BRITAIN",
+    "size": 160,
+    "delay": 0.6,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "During the American Revolution, Spain fought Britain, and in 1783, both Floridas went back to Spain.",
+   "camera": {
+    "center": [
+     -82.8,
+     27.4
+    ],
+    "zoom": 72,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "BRITAIN'S",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "SPAIN'S AGAIN",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "delay": 4.6,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "ESP",
+     "x": 250,
+     "y": 1250,
+     "size": 180,
+     "mood": "angry",
+     "look": "right",
+     "delay": 0.6
+    },
+    {
+     "ball": "GBR",
+     "x": 830,
+     "y": 1250,
+     "size": 180,
+     "mood": "angry",
+     "look": "left",
+     "delay": 0.6
+    },
+    {
+     "emoji": "⚔️",
+     "x": 540,
+     "y": 1150,
+     "size": 160,
+     "motion": "shake",
+     "delay": 1.6
+    }
+   ],
+   "stamp": {
+    "text": "1783",
+    "delay": 3.8,
+    "y": 600
+   },
+   "word": {
+    "text": "BACK TO SPAIN",
+    "sub": "BOTH FLORIDAS",
+    "size": 150,
+    "delay": 4.8,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "But Americans kept pushing south. In 1818, Andrew Jackson marched in and took Pensacola, without orders.",
+   "camera": {
+    "center": [
+     -86.4,
+     31.0
+    ],
+    "zoom": 100,
+    "pitch": 32,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "SPANISH FLORIDA",
+     "label_at": [
+      -84.6,
+      29.9
+     ],
+     "pill": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -86.5,
+      33.0
+     ],
+     "text": "USA",
+     "size": 80,
+     "color": "green",
+     "delay": 0.3
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -86.0,
+       33.2
+      ],
+      [
+       -86.8,
+       32.0
+      ],
+      [
+       -87.22,
+       30.5
+      ]
+     ],
+     "color": "green",
+     "delay": 3.4,
+     "draw": 2.0,
+     "scene_only": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -87.22,
+      30.42
+     ],
+     "label": "PENSACOLA",
+     "side": "right",
+     "color": "accent",
+     "delay": 4.6
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🥾",
+     "at": [
+      -86.0,
+      33.0
+     ],
+     "size": 130,
+     "motion": "move",
+     "to": [
+      -87.1,
+      30.7
+     ],
+     "move_time": 2.0,
+     "delay": 3.4
+    },
+    {
+     "ball": "USA",
+     "x": 820,
+     "y": 760,
+     "size": 170,
+     "mood": "smug",
+     "look": "left",
+     "delay": 0.5
+    }
+   ],
+   "stamp": {
+    "text": "1818",
+    "delay": 2.8,
+    "y": 600
+   },
+   "word": {
+    "text": "NO ORDERS",
+    "sub": "JACKSON TOOK PENSACOLA",
+    "size": 150,
+    "delay": 5.6,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "So in 1819, Spain gave up and signed Florida over to the United States.",
+   "camera": {
+    "center": [
+     -83.0,
+     28.0
+    ],
+    "zoom": 80,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "red",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true
+    },
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "TO THE USA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "delay": 2.8,
+     "pulse": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "✍️",
+     "x": 540,
+     "y": 1130,
+     "size": 160,
+     "motion": "bob",
+     "delay": 2.4
+    },
+    {
+     "ball": "ESP",
+     "x": 250,
+     "y": 1260,
+     "size": 170,
+     "mood": "sad",
+     "look": "right",
+     "delay": 0.4
+    },
+    {
+     "ball": "USA",
+     "x": 830,
+     "y": 1260,
+     "size": 170,
+     "mood": "happy",
+     "look": "left",
+     "delay": 2.8
+    }
+   ],
+   "stamp": {
+    "text": "1819",
+    "delay": 0.3,
+    "y": 600
+   },
+   "word": {
+    "text": "SIGNED OVER",
+    "sub": "SPAIN GAVE UP",
+    "size": 150,
+    "delay": 3.4,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "And the craziest part? America never paid Spain a single dollar. It just agreed to cover up to 5 million dollars of Americans' own claims against Spain.",
+   "camera": {
+    "center": [
+     -82.4,
+     27.6
+    ],
+    "zoom": 82,
+    "pitch": 32,
+    "bearing": 3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "FLORIDA, USA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -85.6,
+      25.6
+     ],
+     "text": "$5M OF CLAIMS",
+     "size": 60,
+     "color": "accent",
+     "delay": 6.0
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "ESP",
+     "x": 230,
+     "y": 820,
+     "size": 170,
+     "mood": "shock",
+     "look": "right",
+     "delay": 1.0
+    },
+    {
+     "ball": "USA",
+     "x": 850,
+     "y": 820,
+     "size": 170,
+     "mood": "smug",
+     "look": "left",
+     "delay": 1.0
+    },
+    {
+     "emoji": "💵",
+     "x": 540,
+     "y": 1120,
+     "size": 150,
+     "motion": "shake",
+     "delay": 2.0
+    },
+    {
+     "emoji": "🧾",
+     "at": [
+      -85.4,
+      26.4
+     ],
+     "size": 130,
+     "motion": "bob",
+     "delay": 5.6
+    }
+   ],
+   "word": {
+    "text": "$0",
+    "sub": "WHAT AMERICA PAID SPAIN",
+    "size": 200,
+    "delay": 2.4,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -82.2,
+     26.2
+    ],
+    "zoom": 70,
+    "pitch": 28,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-FL"
+     ],
+     "color": "green",
+     "fill": 0.5,
+     "draw": 0.8,
+     "label": "FLORIDA",
+     "label_at": [
+      -81.6,
+      28.2
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CUB"
+     ],
+     "color": "orange",
+     "fill": 0.4,
+     "draw": 0.8,
+     "label": "CUBA",
+     "label_at": [
+      -79.6,
+      22.0
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -82.38,
+      23.13
+     ],
+     "label": "HAVANA",
+     "side": "right",
+     "color": "accent"
+    }
+   ]
+  }
+ ]
+}
