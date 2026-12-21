@@ -1,0 +1,1031 @@
+{
+ "title": "North Pole, Alaska was named to lure a toy factory (Santa's real US town)",
+ "style": "satellite",
+ "pitch": 28,
+ "admin1_borders": [
+  "USA",
+  "CAN"
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  5.2,
+  11.84,
+  15.27,
+  22.46,
+  28.36,
+  34.15,
+  40.11,
+  47.53,
+  52.63,
+  62.37
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "A TOWN CALLED",
+    "size": 130
+   },
+   {
+    "text": "NORTH POLE",
+    "size": 300,
+    "color": "accent"
+   },
+   {
+    "text": "IN ALASKA",
+    "size": 130
+   }
+  ],
+  "badge": "NAMED TO LURE A TOY FACTORY",
+  "camera": {
+   "center": [
+    -149.0,
+    66.8
+   ],
+   "zoom": 45,
+   "pitch": 28
+  },
+  "y": 600
+ },
+ "scenes": [
+  {
+   "vo": "There's a town in Alaska called North Pole. It was named to lure a toy factory.",
+   "camera": {
+    "center": [
+     -147.6,
+     65.2
+    ],
+    "zoom": 70,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true,
+     "draw": 0.7
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -141.5,
+      66.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.2
+    }
+   ],
+   "word": {
+    "text": "NORTH POLE",
+    "sub": "A REAL TOWN IN ALASKA",
+    "delay": 0.5,
+    "y": 1450
+   },
+   "pictures": [
+    {
+     "emoji": "🏭",
+     "size": 200,
+     "motion": "bob",
+     "label": "TOY FACTORY?",
+     "delay": 2.9,
+     "x": 680,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "vo": "Its streetlights look like candy canes, and its streets are Santa Claus Lane and Kris Kringle Drive.",
+   "camera": {
+    "center": [
+     -147.35,
+     64.76
+    ],
+    "zoom": 650,
+    "pitch": 36,
+    "bearing": 6
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎅",
+     "x": 830,
+     "y": 1200,
+     "size": 190,
+     "motion": "bob",
+     "delay": 3.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -147.3,
+      64.795
+     ],
+     "text": "SANTA CLAUS LANE",
+     "size": 38,
+     "color": "accent",
+     "delay": 3.0
+    },
+    {
+     "at": [
+      -147.4,
+      64.725
+     ],
+     "text": "KRIS KRINGLE DRIVE",
+     "size": 38,
+     "color": "white",
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "CANDY CANES",
+    "sub": "THE STREETLIGHTS",
+    "delay": 0.6,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -150.0,
+     64.5
+    ],
+    "zoom": 30,
+    "pitch": 26,
+    "bearing": 4
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      64.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -132.0,
+      63.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "RUSSIA",
+     "label_at": [
+      -172.0,
+      66.5
+     ],
+     "pill": true,
+     "delay": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎁",
+     "x": 540,
+     "y": 1330,
+     "size": 230,
+     "motion": "shake",
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "vo": "North Pole sits about 13 miles from Fairbanks, on the Richardson Highway. It's not even inside the Arctic Circle.",
+   "camera": {
+    "center": [
+     -147.45,
+     65.45
+    ],
+    "zoom": 170,
+    "pitch": 30,
+    "bearing": -2
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -149.6,
+      65.1
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.72,
+      64.84
+     ],
+     "label": "FAIRBANKS",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -147.72,
+       64.84
+      ],
+      [
+       -147.55,
+       64.8
+      ],
+      [
+       -147.35,
+       64.75
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.6,
+     "draw": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -152,
+       66.56
+      ],
+      [
+       -143,
+       66.56
+      ]
+     ],
+     "color": "accent",
+     "label": "ARCTIC CIRCLE",
+     "label_at": [
+      -147.4,
+      66.75
+     ],
+     "delay": 4.4,
+     "draw": 1.2
+    }
+   ],
+   "word": {
+    "text": "13 MILES",
+    "sub": "FROM FAIRBANKS",
+    "delay": 1.0,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "In 1952, a development company bought an old homestead here and renamed it North Pole.",
+   "camera": {
+    "center": [
+     -147.35,
+     64.76
+    ],
+    "zoom": 500,
+    "pitch": 34,
+    "bearing": -6
+   },
+   "camera_move": 1.2,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "OLD HOMESTEAD",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "📜",
+     "x": 780,
+     "y": 1000,
+     "size": 180,
+     "motion": "bob",
+     "delay": 1.2
+    }
+   ],
+   "stamp": {
+    "text": "1952",
+    "delay": 0.2,
+    "x": 300,
+    "y": 640
+   },
+   "word": {
+    "text": "NORTH POLE",
+    "sub": "RENAMED",
+    "delay": 3.6,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "The plan: lure a toy maker, so every toy could be stamped \"Made in North Pole.\"",
+   "camera": {
+    "center": [
+     -147.3,
+     64.78
+    ],
+    "zoom": 350,
+    "pitch": 32,
+    "bearing": 5
+   },
+   "camera_move": 1.0,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏭",
+     "size": 200,
+     "motion": "bob",
+     "label": "TOY MAKER?",
+     "delay": 0.6,
+     "x": 780,
+     "y": 860
+    },
+    {
+     "emoji": "🧸",
+     "x": 280,
+     "y": 1180,
+     "size": 170,
+     "motion": "bob",
+     "delay": 2.4
+    }
+   ],
+   "word": {
+    "text": "MADE IN",
+    "sub": "EVERY TOY STAMPED",
+    "delay": 3.0,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "The factory never came. But that year, Con and Nellie Miller opened a trading post on the highway.",
+   "camera": {
+    "center": [
+     -147.45,
+     64.79
+    ],
+    "zoom": 420,
+    "pitch": 32,
+    "bearing": -4
+   },
+   "camera_move": 1.0,
+   "tint": "parchment",
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.72,
+      64.84
+     ],
+     "label": "FAIRBANKS",
+     "side": "left",
+     "color": "blue",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🏭",
+     "size": 200,
+     "motion": "shake",
+     "delay": 0.0,
+     "x": 780,
+     "y": 860
+    },
+    {
+     "emoji": "🚫",
+     "size": 240,
+     "motion": "pulse",
+     "delay": 0.4,
+     "x": 780,
+     "y": 860
+    },
+    {
+     "emoji": "🏪",
+     "x": 260,
+     "y": 780,
+     "size": 170,
+     "motion": "bob",
+     "label": "TRADING POST",
+     "delay": 2.6
+    }
+   ],
+   "word": {
+    "text": "NEVER CAME",
+    "sub": "THE TOY FACTORY",
+    "delay": 0.5,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "Legend says a kid saw Con dressed as Santa and asked if he was building Santa a house. It became Santa Claus House.",
+   "camera": {
+    "center": [
+     -147.35,
+     64.75
+    ],
+    "zoom": 750,
+    "pitch": 36,
+    "bearing": 8
+   },
+   "camera_move": 1.0,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -150.6,
+      63.6
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "left",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🧒",
+     "x": 250,
+     "y": 1240,
+     "size": 180,
+     "motion": "bob",
+     "delay": 0.6
+    },
+    {
+     "emoji": "🎅",
+     "x": 830,
+     "y": 1240,
+     "size": 200,
+     "motion": "bob",
+     "delay": 1.6
+    },
+    {
+     "emoji": "🏠",
+     "x": 540,
+     "y": 820,
+     "size": 190,
+     "motion": "pulse",
+     "delay": 4.3
+    }
+   ],
+   "word": {
+    "text": "SANTA CLAUS HOUSE",
+    "sub": "NEW NAME",
+    "delay": 5.2,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "Now hundreds of thousands of letters to Santa reach the town every Christmas.",
+   "camera": {
+    "center": [
+     -118.0,
+     50.0
+    ],
+    "zoom": 10,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      63.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -105.0,
+      58.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.22,
+     "label": "USA",
+     "label_at": [
+      -100,
+      39.5
+     ],
+     "pill": true,
+     "delay": 0.2
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -74.0,
+       40.7
+      ],
+      [
+       -110,
+       58
+      ],
+      [
+       -147.35,
+       64.75
+      ]
+     ],
+     "color": "white",
+     "delay": 0.6,
+     "draw": 1.6,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -118.2,
+       34.05
+      ],
+      [
+       -135,
+       52
+      ],
+      [
+       -147.35,
+       64.75
+      ]
+     ],
+     "color": "white",
+     "delay": 1.2,
+     "draw": 1.6,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -87.6,
+       41.9
+      ],
+      [
+       -115,
+       56
+      ],
+      [
+       -147.35,
+       64.75
+      ]
+     ],
+     "color": "white",
+     "delay": 1.8,
+     "draw": 1.6,
+     "scene_only": true
+    },
+    {
+     "points": [
+      [
+       -80.2,
+       25.8
+      ],
+      [
+       -108,
+       52
+      ],
+      [
+       -147.35,
+       64.75
+      ]
+     ],
+     "color": "white",
+     "delay": 2.4,
+     "draw": 1.6,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "✉️",
+     "x": 880,
+     "y": 700,
+     "size": 170,
+     "motion": "bob",
+     "delay": 0.8
+    }
+   ],
+   "word": {
+    "text": "100,000s",
+    "sub": "LETTERS TO SANTA",
+    "delay": 1.0,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "And the real North Pole? About 1,700 miles farther north, with no land at all: just floating ice on an ocean over two miles deep.",
+   "camera": {
+    "center": [
+     -150.0,
+     68.5
+    ],
+    "zoom": 16,
+    "pitch": 24,
+    "bearing": 0
+   },
+   "camera_move": 1.5,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -152.0,
+      64.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -120.0,
+      64.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "RUSSIA",
+     "label_at": [
+      -172.0,
+      67.0
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "GRL"
+     ],
+     "color": "teal",
+     "fill": 0.35,
+     "label": "GREENLAND",
+     "label_at": [
+      -42.0,
+      72.0
+     ],
+     "pill": true,
+     "delay": 0.4
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -147.35,
+       64.75
+      ],
+      [
+       -148.5,
+       72
+      ],
+      [
+       -150,
+       79.5
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.2,
+     "draw": 2.2,
+     "label": "TO THE REAL NORTH POLE",
+     "scene_only": true,
+     "label_at": [
+      -163.0,
+      73.5
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -160,
+      77.5
+     ],
+     "text": "ARCTIC OCEAN",
+     "size": 40,
+     "color": "white",
+     "delay": 0.8
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🧊",
+     "at": [
+      -128,
+      78.0
+     ],
+     "size": 190,
+     "motion": "bob",
+     "label": "NO LAND",
+     "delay": 4.6
+    }
+   ],
+   "word": {
+    "text": "1,700 MILES",
+    "sub": "FARTHER NORTH",
+    "delay": 1.6,
+    "y": 1450
+   }
+  },
+  {
+   "vo": "Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -147.5,
+     63.6
+    ],
+    "zoom": 26,
+    "pitch": 26,
+    "bearing": -3
+   },
+   "camera_move": 1.5,
+   "highlight": [
+    {
+     "admin1": [
+      "US-AK"
+     ],
+     "color": "green",
+     "fill": 0.32,
+     "label": "ALASKA",
+     "label_at": [
+      -151.5,
+      63.0
+     ],
+     "pill": true,
+     "pulse": true
+    },
+    {
+     "iso": [
+      "CAN"
+     ],
+     "color": "orange",
+     "fill": 0.3,
+     "label": "CANADA",
+     "label_at": [
+      -133.0,
+      62.5
+     ],
+     "pill": true
+    },
+    {
+     "iso": [
+      "RUS"
+     ],
+     "color": "purple",
+     "fill": 0.3,
+     "label": "RUSSIA",
+     "label_at": [
+      -172.0,
+      66.5
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -147.35,
+      64.75
+     ],
+     "label": "NORTH POLE",
+     "side": "right",
+     "color": "red",
+     "delay": 0.0
+    }
+   ]
+  }
+ ]
+}
