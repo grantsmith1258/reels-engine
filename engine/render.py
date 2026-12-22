@@ -1079,6 +1079,7 @@ class SatRenderer(Renderer):
 
     def draw_routes_sat(self, ctx, t):
         for r in self.tl.routes:
+            r["_head"] = None   # never leave the previous frame's travelling head behind
             if t < r["t0"]:
                 continue
             fade = 1.0
