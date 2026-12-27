@@ -1085,6 +1085,7 @@ class SatRenderer(Renderer):
             if r["t_end"] is not None:
                 fade = 1 - ease_out((t - r["t_end"]) / 0.4) if t > r["t_end"] else 1.0
                 if fade <= 0:
+                    r["_head"] = None  # finished: no leftover dot on the map
                     continue
             p = ease_io((t - r["t0"]) / r["dur"])
             n = max(2, int(np.searchsorted(r["frac"], p)))
