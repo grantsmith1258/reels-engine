@@ -1,0 +1,2064 @@
+{
+ "title": "The last place on Earth to reach 2027 is American (Baker Island)",
+ "style": "satellite",
+ "pitch": 28,
+ "wrap_west": true,
+ "hide_borders": [
+  "UMI",
+  "KIR"
+ ],
+ "sat_patches": [
+  {
+   "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/1/N/EA/2023/12/S2A_1NEA_20231229_0_L2A/TCI.tif",
+   "box": [
+    -176.515,
+    -176.445,
+    0.16,
+    0.23
+   ],
+   "res": 18000,
+   "gamma": 0.85
+  },
+  {
+   "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/N/FH/2022/1/S2B_4NFH_20220112_0_L2A/TCI.tif",
+   "box": [
+    -157.66,
+    -157.06,
+    1.66,
+    2.13
+   ],
+   "res": 3600,
+   "gamma": 1.1
+  },
+  {
+   "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/N/FG/2022/1/S2B_4NFG_20220112_0_L2A/TCI.tif",
+   "box": [
+    -157.66,
+    -157.06,
+    1.56,
+    1.86
+   ],
+   "res": 3600,
+   "gamma": 1.1
+  }
+ ],
+ "min_pause": 0.25,
+ "outro_hold": 2.0,
+ "cuts": [
+  5.5,
+  7.8,
+  13.35,
+  16.45,
+  19.6,
+  24.27,
+  29.29,
+  38.76,
+  42.1,
+  47.69,
+  54.04,
+  64.51
+ ],
+ "cover": {
+  "lines": [
+   {
+    "text": "LAST PLACE",
+    "size": 150
+   },
+   {
+    "text": "TO REACH",
+    "size": 130
+   },
+   {
+    "text": "2027",
+    "size": 360,
+    "color": "accent"
+   },
+   {
+    "text": "IS AMERICAN",
+    "size": 150
+   }
+  ],
+  "badge": "AND NOBODY LIVES THERE",
+  "camera": {
+   "center": [
+    -176.4785,
+    0.214
+   ],
+   "zoom": 27000,
+   "pitch": 20,
+   "bearing": 0
+  },
+  "y": 700,
+  "scene": 1,
+  "at": 0.2
+ },
+ "scenes": [
+  {
+   "vo": "The last place on Earth to reach 2027 is American. And nobody lives there.",
+   "camera": {
+    "center": [
+     -134,
+     16
+    ],
+    "zoom": 7.3,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "USA",
+     "label_at": [
+      -99,
+      40
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "ball": "USA",
+     "at": [
+      -158,
+      30
+     ],
+     "size": 200,
+     "mood": "smug",
+     "look": "left",
+     "delay": 0.9,
+     "say": "MINE!",
+     "say_delay": 0.9
+    },
+    {
+     "emoji": "🏝️",
+     "at": [
+      -146,
+      -3
+     ],
+     "size": 200,
+     "motion": "bob",
+     "delay": 0.4
+    }
+   ],
+   "word": {
+    "text": "0 PEOPLE",
+    "sub": "POPULATION",
+    "size": 190,
+    "delay": 4.0,
+    "y": 1500
+   },
+   "stamp": {
+    "text": "2027",
+    "x": 800,
+    "y": 640,
+    "delay": 2.0
+   }
+  },
+  {
+   "vo": "It's Baker Island, in the Pacific.",
+   "camera": {
+    "center": [
+     -176.4785,
+     0.193
+    ],
+    "zoom": 26000,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "labels": [
+    {
+     "at": [
+      -176.4785,
+      0.2105
+     ],
+     "text": "BAKER ISLAND",
+     "size": 84,
+     "color": "accent",
+     "delay": 0.5
+    },
+    {
+     "at": [
+      -176.4785,
+      0.1755
+     ],
+     "text": "PACIFIC OCEAN",
+     "size": 56,
+     "color": "white",
+     "delay": 1.1
+    }
+   ],
+   "camera_move": 1.3
+  },
+  {
+   "vo": "When the ball dropped in New York, it still had seven hours of 2026 left.",
+   "camera": {
+    "center": [
+     -129.5,
+     17
+    ],
+    "zoom": 7.7,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.1,
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "USA",
+     "label_at": [
+      -99,
+      40
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.99,
+      40.76
+     ],
+     "label": "NEW YORK",
+     "side": "below",
+     "color": "blue",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 1.3
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🪩",
+     "at": [
+      -74,
+      63
+     ],
+     "to": [
+      -74,
+      47
+     ],
+     "size": 170,
+     "motion": "move",
+     "move_time": 0.9,
+     "delay": 0.4
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -73.99,
+       40.76
+      ],
+      [
+       -125,
+       30
+      ],
+      [
+       -176.48,
+       0.195
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.7,
+     "draw": 1.3,
+     "scene_only": true
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -84,
+      25
+     ],
+     "text": "MIDNIGHT",
+     "size": 52,
+     "color": "accent",
+     "delay": 1.1
+    },
+    {
+     "at": [
+      -170,
+      -13
+     ],
+     "text": "5 PM",
+     "size": 70,
+     "color": "white",
+     "delay": 2.4
+    }
+   ],
+   "word": {
+    "text": "7 HOURS",
+    "sub": "OF 2026 STILL LEFT",
+    "size": 190,
+    "delay": 2.5,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "But wait until the end for an even crazier fact.",
+   "camera": {
+    "center": [
+     -167,
+     -4
+    ],
+    "zoom": 24,
+    "pitch": 26,
+    "bearing": -3
+   },
+   "pins": [
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 0.05
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       -90.0
+      ],
+      [
+       -180,
+       -52
+      ],
+      [
+       -180.0,
+       -51.01
+      ],
+      [
+       -172.5,
+       -45.0
+      ],
+      [
+       -172.5,
+       -15.0
+      ],
+      [
+       -171.24,
+       -14.43
+      ],
+      [
+       -171.0,
+       -13.97
+      ],
+      [
+       -171.29,
+       -11.06
+      ],
+      [
+       -170.99,
+       -9.43
+      ],
+      [
+       -169.4,
+       -5.84
+      ],
+      [
+       -156.08,
+       -5.84
+      ],
+      [
+       -154.57,
+       -11.65
+      ],
+      [
+       -150.0,
+       -11.65
+      ],
+      [
+       -150.0,
+       -9.91
+      ],
+      [
+       -153.55,
+       -0.37
+      ],
+      [
+       -155.53,
+       4.94
+      ],
+      [
+       -160.64,
+       4.94
+      ],
+      [
+       -160.64,
+       1.5
+      ],
+      [
+       -158.49,
+       -0.23
+      ],
+      [
+       -158.49,
+       -2.51
+      ],
+      [
+       -180.0,
+       -2.51
+      ],
+      [
+       -180,
+       48
+      ],
+      [
+       -185.14,
+       50.62
+      ],
+      [
+       -189.51,
+       52.77
+      ],
+      [
+       -190.0,
+       53.0
+      ],
+      [
+       -186.25,
+       55.56
+      ],
+      [
+       -182.46,
+       58.0
+      ],
+      [
+       -179.49,
+       59.81
+      ],
+      [
+       -176.17,
+       61.73
+      ],
+      [
+       -173.18,
+       63.37
+      ],
+      [
+       -170.63,
+       64.69
+      ],
+      [
+       -169.83,
+       65.12
+      ],
+      [
+       -169,
+       65.5
+      ],
+      [
+       -169,
+       68
+      ],
+      [
+       -169.39,
+       68.25
+      ],
+      [
+       -170.44,
+       69.06
+      ],
+      [
+       -172.26,
+       70.33
+      ],
+      [
+       -174.59,
+       71.83
+      ],
+      [
+       -176.7,
+       73.11
+      ],
+      [
+       -179.13,
+       74.51
+      ],
+      [
+       -179.61,
+       74.75
+      ],
+      [
+       -180,
+       75
+      ],
+      [
+       -180,
+       90.0
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.2,
+     "draw": 1.4,
+     "label": "DATE LINE",
+     "label_at": [
+      -164,
+      -9.3
+     ]
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "👀",
+     "x": 780,
+     "y": 620,
+     "size": 200,
+     "motion": "shake",
+     "delay": 0.7
+    }
+   ],
+   "word": {
+    "text": "WAIT...",
+    "sub": "AN EVEN CRAZIER FACT",
+    "size": 170,
+    "delay": 1.1,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "New Year starts on Christmas Island, in Kiribati.",
+   "camera": {
+    "center": [
+     -157.37,
+     1.85
+    ],
+    "zoom": 1650,
+    "pitch": 32,
+    "bearing": 5
+   },
+   "camera_move": 1.2,
+   "labels": [
+    {
+     "at": [
+      -157.37,
+      2.09
+     ],
+     "text": "CHRISTMAS ISLAND",
+     "size": 78,
+     "color": "accent",
+     "delay": 0.4
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎉",
+     "x": 190,
+     "y": 1180,
+     "size": 170,
+     "motion": "pulse",
+     "delay": 0.9
+    },
+    {
+     "emoji": "🎊",
+     "x": 900,
+     "y": 930,
+     "size": 170,
+     "motion": "pulse",
+     "delay": 1.3
+    }
+   ],
+   "word": {
+    "text": "FIRST",
+    "sub": "TO THE NEW YEAR",
+    "size": 200,
+    "delay": 1.1,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "In 1995, it moved the date line so the whole country could share one day.",
+   "camera": {
+    "center": [
+     -171.5,
+     1.5
+    ],
+    "zoom": 22,
+    "pitch": 26,
+    "bearing": -3
+   },
+   "camera_move": 1.1,
+   "pins": [
+    {
+     "at": [
+      -187.0,
+      1.4
+     ],
+     "label": "KIRIBATI",
+     "side": "below",
+     "color": "green",
+     "delay": 0.1
+    },
+    {
+     "at": [
+      -171.7,
+      -2.8
+     ],
+     "label": "KIRIBATI",
+     "side": "below",
+     "color": "green",
+     "delay": 0.3
+    },
+    {
+     "at": [
+      -157.4,
+      1.87
+     ],
+     "label": "CHRISTMAS ISLAND",
+     "side": "below",
+     "color": "green",
+     "delay": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       -20
+      ],
+      [
+       -180,
+       16
+      ]
+     ],
+     "color": "white",
+     "label": "OLD LINE",
+     "label_at": [
+      -180,
+      11
+     ],
+     "delay": 0.5,
+     "draw": 0.6
+    },
+    {
+     "points": [
+      [
+       -180,
+       -90.0
+      ],
+      [
+       -180,
+       -52
+      ],
+      [
+       -180.0,
+       -51.01
+      ],
+      [
+       -172.5,
+       -45.0
+      ],
+      [
+       -172.5,
+       -15.0
+      ],
+      [
+       -171.24,
+       -14.43
+      ],
+      [
+       -171.0,
+       -13.97
+      ],
+      [
+       -171.29,
+       -11.06
+      ],
+      [
+       -170.99,
+       -9.43
+      ],
+      [
+       -169.4,
+       -5.84
+      ],
+      [
+       -156.08,
+       -5.84
+      ],
+      [
+       -154.57,
+       -11.65
+      ],
+      [
+       -150.0,
+       -11.65
+      ],
+      [
+       -150.0,
+       -9.91
+      ],
+      [
+       -153.55,
+       -0.37
+      ],
+      [
+       -155.53,
+       4.94
+      ],
+      [
+       -160.64,
+       4.94
+      ],
+      [
+       -160.64,
+       1.5
+      ],
+      [
+       -158.49,
+       -0.23
+      ],
+      [
+       -158.49,
+       -2.51
+      ],
+      [
+       -180.0,
+       -2.51
+      ],
+      [
+       -180,
+       48
+      ],
+      [
+       -185.14,
+       50.62
+      ],
+      [
+       -189.51,
+       52.77
+      ],
+      [
+       -190.0,
+       53.0
+      ],
+      [
+       -186.25,
+       55.56
+      ],
+      [
+       -182.46,
+       58.0
+      ],
+      [
+       -179.49,
+       59.81
+      ],
+      [
+       -176.17,
+       61.73
+      ],
+      [
+       -173.18,
+       63.37
+      ],
+      [
+       -170.63,
+       64.69
+      ],
+      [
+       -169.83,
+       65.12
+      ],
+      [
+       -169,
+       65.5
+      ],
+      [
+       -169,
+       68
+      ],
+      [
+       -169.39,
+       68.25
+      ],
+      [
+       -170.44,
+       69.06
+      ],
+      [
+       -172.26,
+       70.33
+      ],
+      [
+       -174.59,
+       71.83
+      ],
+      [
+       -176.7,
+       73.11
+      ],
+      [
+       -179.13,
+       74.51
+      ],
+      [
+       -179.61,
+       74.75
+      ],
+      [
+       -180,
+       75
+      ],
+      [
+       -180,
+       90.0
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.4,
+     "draw": 1.6,
+     "label": "NEW LINE",
+     "label_at": [
+      -163,
+      -9
+     ]
+    }
+   ],
+   "pictures": [
+    {
+     "ball": {
+      "h": [
+       "#ce1126",
+       "#ce1126",
+       "#ce1126",
+       "#003f87",
+       "#ffffff",
+       "#003f87"
+      ],
+      "disc": [
+       "#fcd116",
+       0.17,
+       [
+        0.5,
+        0.36
+       ]
+      ]
+     },
+     "at": [
+      -166,
+      12
+     ],
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "delay": 2.5,
+     "say": "SAME DAY!",
+     "say_delay": 0.5
+    }
+   ],
+   "stamp": {
+    "text": "1995",
+    "x": 250,
+    "y": 660,
+    "delay": 0.3
+   },
+   "word": {
+    "text": "ONE DAY",
+    "sub": "FOR THE WHOLE COUNTRY",
+    "size": 180,
+    "delay": 3.0,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Then midnight heads west: Tokyo, London, New York, Honolulu.",
+   "camera": {
+    "center": [
+     -8,
+     30
+    ],
+    "zoom": 3.35,
+    "pitch": 20,
+    "bearing": 0
+   },
+   "camera_move": 1.2,
+   "highlight": [
+    {
+     "iso": [
+      "JPN"
+     ],
+     "color": "red",
+     "fill": 0.65,
+     "draw": 0.4,
+     "delay": 1.9
+    },
+    {
+     "iso": [
+      "GBR"
+     ],
+     "color": "purple",
+     "fill": 0.65,
+     "draw": 0.4,
+     "delay": 2.7
+    },
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.5,
+     "delay": 3.1
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      139.69,
+      35.68
+     ],
+     "label": "TOKYO",
+     "side": "left",
+     "color": "red",
+     "delay": 1.9
+    },
+    {
+     "at": [
+      -0.13,
+      51.5
+     ],
+     "label": "LONDON",
+     "side": "above",
+     "color": "purple",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -73.99,
+      40.76
+     ],
+     "label": "NEW YORK",
+     "side": "right",
+     "color": "blue",
+     "delay": 3.1
+    },
+    {
+     "at": [
+      -157.86,
+      21.31
+     ],
+     "label": "HONOLULU",
+     "side": "right",
+     "color": "teal",
+     "delay": 3.8
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       139.69,
+       35.68
+      ],
+      [
+       70,
+       58
+      ],
+      [
+       -0.13,
+       51.5
+      ],
+      [
+       -38,
+       52
+      ],
+      [
+       -73.99,
+       40.76
+      ],
+      [
+       -118,
+       38
+      ],
+      [
+       -157.86,
+       21.31
+      ]
+     ],
+     "color": "accent",
+     "delay": 1.9,
+     "draw": 2.2,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🌙",
+     "at": [
+      130,
+      68
+     ],
+     "to": [
+      -140,
+      66
+     ],
+     "size": 150,
+     "motion": "move",
+     "move_time": 2.6,
+     "delay": 1.4
+    }
+   ],
+   "word": {
+    "text": "MIDNIGHT",
+    "sub": "HEADS WEST",
+    "size": 170,
+    "delay": 0.7,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "The last people to get it are in American Samoa. Samoa, 80 miles away, got it a day earlier. In 2011, it skipped a Friday to switch sides.",
+   "camera": {
+    "center": [
+     -171.35,
+     -14.0
+    ],
+    "zoom": 285,
+    "pitch": 30,
+    "bearing": -3
+   },
+   "camera_move": 1.4,
+   "highlight": [
+    {
+     "iso": [
+      "ASM"
+     ],
+     "color": "blue",
+     "fill": 0.5,
+     "draw": 0.6,
+     "label": "AMERICAN SAMOA",
+     "label_at": [
+      -170.45,
+      -14.62
+     ],
+     "pill": true,
+     "delay": 0.1
+    },
+    {
+     "iso": [
+      "WSM"
+     ],
+     "color": "orange",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "SAMOA",
+     "label_at": [
+      -172.1,
+      -13.28
+     ],
+     "pill": true,
+     "delay": 2.9
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -170.7,
+      -14.28
+     ],
+     "label": "PAGO PAGO",
+     "side": "right",
+     "color": "blue",
+     "delay": 0.9
+    },
+    {
+     "at": [
+      -171.77,
+      -13.83
+     ],
+     "label": "APIA",
+     "side": "above",
+     "color": "orange",
+     "delay": 3.1
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -170.7,
+       -14.28
+      ],
+      [
+       -171.77,
+       -13.83
+      ]
+     ],
+     "color": "white",
+     "label": "80 MILES",
+     "label_at": [
+      -171.3,
+      -14.2
+     ],
+     "delay": 3.5,
+     "draw": 0.7
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -172.1,
+      -14.3
+     ],
+     "text": "1 DAY AHEAD",
+     "size": 54,
+     "color": "orange",
+     "delay": 4.9
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🥳",
+     "at": [
+      -170.5,
+      -13.65
+     ],
+     "size": 150,
+     "motion": "bob",
+     "delay": 1.6
+    },
+    {
+     "emoji": "❌",
+     "x": 270,
+     "y": 1180,
+     "size": 130,
+     "motion": "pulse",
+     "delay": 7.2,
+     "label": "FRIDAY"
+    }
+   ],
+   "stamp": {
+    "text": "2011",
+    "x": 800,
+    "y": 640,
+    "delay": 6.8
+   },
+   "word": {
+    "text": "NO FRIDAY",
+    "sub": "SAMOA SKIPPED IT",
+    "size": 180,
+    "delay": 7.5,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "An hour later, 2027 hits Baker Island.",
+   "camera": {
+    "center": [
+     -176.4785,
+     0.191
+    ],
+    "zoom": 20000,
+    "pitch": 38,
+    "bearing": 10
+   },
+   "camera_move": 1.4,
+   "labels": [
+    {
+     "at": [
+      -176.4785,
+      0.2125
+     ],
+     "text": "BAKER ISLAND",
+     "size": 78,
+     "color": "white",
+     "delay": 0.5
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🎉",
+     "x": 180,
+     "y": 1190,
+     "size": 180,
+     "motion": "pulse",
+     "delay": 1.3
+    },
+    {
+     "emoji": "🎊",
+     "x": 900,
+     "y": 1190,
+     "size": 180,
+     "motion": "pulse",
+     "delay": 1.6
+    }
+   ],
+   "word": {
+    "text": "2027",
+    "sub": "FINALLY",
+    "size": 230,
+    "delay": 1.4,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Why is it American? Bird poop. The US claimed it in 1857 for guano.",
+   "camera": {
+    "center": [
+     -136,
+     14
+    ],
+    "zoom": 7.6,
+    "pitch": 24,
+    "bearing": 3
+   },
+   "tint": "parchment",
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "USA",
+     "label_at": [
+      -99,
+      40
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 0.1
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "❓",
+     "at": [
+      -176,
+      17
+     ],
+     "size": 150,
+     "motion": "shake",
+     "delay": 0.3
+    },
+    {
+     "emoji": "💩",
+     "at": [
+      -146,
+      -8
+     ],
+     "size": 200,
+     "motion": "bob",
+     "delay": 1.5
+    },
+    {
+     "ball": "USA",
+     "at": [
+      -150,
+      27
+     ],
+     "size": 190,
+     "mood": "happy",
+     "look": "left",
+     "delay": 2.5,
+     "say": "MINE!",
+     "say_delay": 0.5
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -122.4,
+       37.7
+      ],
+      [
+       -150,
+       13
+      ],
+      [
+       -176.48,
+       0.195
+      ]
+     ],
+     "color": "blue",
+     "delay": 2.3,
+     "draw": 1.2,
+     "scene_only": true
+    }
+   ],
+   "stamp": {
+    "text": "1857",
+    "x": 800,
+    "y": 640,
+    "delay": 3.5
+   },
+   "word": {
+    "text": "GUANO",
+    "sub": "BIRD POOP",
+    "size": 200,
+    "delay": 4.3,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "In 1935, young Hawaiian men were sent to live there and hold the claim. Japanese attacks ended that.",
+   "camera": {
+    "center": [
+     -169.5,
+     9.5
+    ],
+    "zoom": 31,
+    "pitch": 30,
+    "bearing": -4
+   },
+   "tint": "parchment",
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "admin1": [
+      "US-HI"
+     ],
+     "color": "teal",
+     "fill": 0.55,
+     "draw": 0.5,
+     "label": "HAWAII",
+     "label_at": [
+      -157.2,
+      23.5
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 0.1
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -157.86,
+       21.31
+      ],
+      [
+       -166,
+       13
+      ],
+      [
+       -176.48,
+       0.195
+      ]
+     ],
+     "color": "teal",
+     "delay": 1.0,
+     "draw": 1.5,
+     "scene_only": true
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "⛵",
+     "at": [
+      -159.5,
+      18.5
+     ],
+     "to": [
+      -175,
+      6.3
+     ],
+     "size": 140,
+     "motion": "move",
+     "move_time": 1.6,
+     "delay": 1.0
+    },
+    {
+     "emoji": "⛺",
+     "at": [
+      -170.3,
+      0.9
+     ],
+     "size": 140,
+     "motion": "bob",
+     "delay": 2.5
+    },
+    {
+     "ball": "USA",
+     "at": [
+      -164,
+      0.9
+     ],
+     "size": 160,
+     "mood": "smug",
+     "look": "left",
+     "delay": 3.0
+    },
+    {
+     "emoji": "✈️",
+     "at": [
+      -183,
+      12
+     ],
+     "to": [
+      -178.5,
+      4.2
+     ],
+     "size": 140,
+     "motion": "move",
+     "move_time": 0.9,
+     "delay": 4.6
+    },
+    {
+     "emoji": "💥",
+     "at": [
+      -176.5,
+      1.2
+     ],
+     "size": 200,
+     "motion": "shake",
+     "delay": 5.2
+    }
+   ],
+   "stamp": {
+    "text": "1935",
+    "x": 270,
+    "y": 640,
+    "delay": 0.3
+   },
+   "word": {
+    "text": "HOLD THE CLAIM",
+    "sub": "YOUNG HAWAIIAN MEN",
+    "size": 150,
+    "delay": 2.9,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Now the crazy part. At 6 a.m. on January 1st in New York, it was still December 31st on Baker Island. And already January 2nd on Christmas Island.",
+   "camera": {
+    "center": [
+     -128,
+     14
+    ],
+    "zoom": 7.7,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "camera_move": 1.3,
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "USA",
+     "label_at": [
+      -99,
+      40
+     ],
+     "pill": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.99,
+      40.76
+     ],
+     "label": "NEW YORK",
+     "side": "below",
+     "color": "blue",
+     "delay": 1.5
+    },
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 3.9
+    },
+    {
+     "at": [
+      -157.4,
+      1.87
+     ],
+     "label": "CHRISTMAS ISLAND",
+     "side": "right",
+     "color": "green",
+     "delay": 6.9
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -84,
+      23
+     ],
+     "text": "JAN 1",
+     "size": 84,
+     "color": "#8fd3ff",
+     "delay": 2.6
+    },
+    {
+     "at": [
+      -168,
+      -17
+     ],
+     "text": "DEC 31",
+     "size": 84,
+     "color": "#ff8a7a",
+     "delay": 4.5
+    },
+    {
+     "at": [
+      -140,
+      13
+     ],
+     "text": "JAN 2",
+     "size": 84,
+     "color": "#8dffa8",
+     "delay": 7.3
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       -90.0
+      ],
+      [
+       -180,
+       -52
+      ],
+      [
+       -180.0,
+       -51.01
+      ],
+      [
+       -172.5,
+       -45.0
+      ],
+      [
+       -172.5,
+       -15.0
+      ],
+      [
+       -171.24,
+       -14.43
+      ],
+      [
+       -171.0,
+       -13.97
+      ],
+      [
+       -171.29,
+       -11.06
+      ],
+      [
+       -170.99,
+       -9.43
+      ],
+      [
+       -169.4,
+       -5.84
+      ],
+      [
+       -156.08,
+       -5.84
+      ],
+      [
+       -154.57,
+       -11.65
+      ],
+      [
+       -150.0,
+       -11.65
+      ],
+      [
+       -150.0,
+       -9.91
+      ],
+      [
+       -153.55,
+       -0.37
+      ],
+      [
+       -155.53,
+       4.94
+      ],
+      [
+       -160.64,
+       4.94
+      ],
+      [
+       -160.64,
+       1.5
+      ],
+      [
+       -158.49,
+       -0.23
+      ],
+      [
+       -158.49,
+       -2.51
+      ],
+      [
+       -180.0,
+       -2.51
+      ],
+      [
+       -180,
+       48
+      ],
+      [
+       -185.14,
+       50.62
+      ],
+      [
+       -189.51,
+       52.77
+      ],
+      [
+       -190.0,
+       53.0
+      ],
+      [
+       -186.25,
+       55.56
+      ],
+      [
+       -182.46,
+       58.0
+      ],
+      [
+       -179.49,
+       59.81
+      ],
+      [
+       -176.17,
+       61.73
+      ],
+      [
+       -173.18,
+       63.37
+      ],
+      [
+       -170.63,
+       64.69
+      ],
+      [
+       -169.83,
+       65.12
+      ],
+      [
+       -169,
+       65.5
+      ],
+      [
+       -169,
+       68
+      ],
+      [
+       -169.39,
+       68.25
+      ],
+      [
+       -170.44,
+       69.06
+      ],
+      [
+       -172.26,
+       70.33
+      ],
+      [
+       -174.59,
+       71.83
+      ],
+      [
+       -176.7,
+       73.11
+      ],
+      [
+       -179.13,
+       74.51
+      ],
+      [
+       -179.61,
+       74.75
+      ],
+      [
+       -180,
+       75
+      ],
+      [
+       -180,
+       90.0
+      ]
+     ],
+     "color": "accent",
+     "delay": 5.6,
+     "draw": 1.2
+    }
+   ],
+   "pictures": [
+    {
+     "emoji": "🤯",
+     "x": 780,
+     "y": 1130,
+     "size": 210,
+     "motion": "shake",
+     "delay": 0.3,
+     "hold": 1.6
+    }
+   ],
+   "stamp": {
+    "text": "6 AM",
+    "x": 840,
+    "y": 640,
+    "delay": 2.1
+   },
+   "word": {
+    "text": "ALREADY JAN 2",
+    "sub": "ON CHRISTMAS ISLAND",
+    "size": 150,
+    "delay": 7.6,
+    "y": 1500
+   }
+  },
+  {
+   "vo": "Three dates at once. Follow for more places where the map got weird.",
+   "camera": {
+    "center": [
+     -128,
+     17
+    ],
+    "zoom": 7.1,
+    "pitch": 22,
+    "bearing": 0
+   },
+   "highlight": [
+    {
+     "iso": [
+      "USA"
+     ],
+     "color": "blue",
+     "fill": 0.45,
+     "draw": 0.6,
+     "label": "USA",
+     "label_at": [
+      -99,
+      40
+     ],
+     "pill": true,
+     "pulse": true
+    }
+   ],
+   "pins": [
+    {
+     "at": [
+      -73.99,
+      40.76
+     ],
+     "label": "NEW YORK",
+     "side": "below",
+     "color": "blue",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -176.48,
+      0.195
+     ],
+     "label": "BAKER ISLAND",
+     "side": "below",
+     "color": "red",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -157.4,
+      1.87
+     ],
+     "label": "CHRISTMAS ISLAND",
+     "side": "right",
+     "color": "green",
+     "delay": 0.0
+    }
+   ],
+   "labels": [
+    {
+     "at": [
+      -84,
+      23
+     ],
+     "text": "JAN 1",
+     "size": 84,
+     "color": "#8fd3ff",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -168,
+      -17
+     ],
+     "text": "DEC 31",
+     "size": 84,
+     "color": "#ff8a7a",
+     "delay": 0.0
+    },
+    {
+     "at": [
+      -140,
+      13
+     ],
+     "text": "JAN 2",
+     "size": 84,
+     "color": "#8dffa8",
+     "delay": 0.0
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       -180,
+       -90.0
+      ],
+      [
+       -180,
+       -52
+      ],
+      [
+       -180.0,
+       -51.01
+      ],
+      [
+       -172.5,
+       -45.0
+      ],
+      [
+       -172.5,
+       -15.0
+      ],
+      [
+       -171.24,
+       -14.43
+      ],
+      [
+       -171.0,
+       -13.97
+      ],
+      [
+       -171.29,
+       -11.06
+      ],
+      [
+       -170.99,
+       -9.43
+      ],
+      [
+       -169.4,
+       -5.84
+      ],
+      [
+       -156.08,
+       -5.84
+      ],
+      [
+       -154.57,
+       -11.65
+      ],
+      [
+       -150.0,
+       -11.65
+      ],
+      [
+       -150.0,
+       -9.91
+      ],
+      [
+       -153.55,
+       -0.37
+      ],
+      [
+       -155.53,
+       4.94
+      ],
+      [
+       -160.64,
+       4.94
+      ],
+      [
+       -160.64,
+       1.5
+      ],
+      [
+       -158.49,
+       -0.23
+      ],
+      [
+       -158.49,
+       -2.51
+      ],
+      [
+       -180.0,
+       -2.51
+      ],
+      [
+       -180,
+       48
+      ],
+      [
+       -185.14,
+       50.62
+      ],
+      [
+       -189.51,
+       52.77
+      ],
+      [
+       -190.0,
+       53.0
+      ],
+      [
+       -186.25,
+       55.56
+      ],
+      [
+       -182.46,
+       58.0
+      ],
+      [
+       -179.49,
+       59.81
+      ],
+      [
+       -176.17,
+       61.73
+      ],
+      [
+       -173.18,
+       63.37
+      ],
+      [
+       -170.63,
+       64.69
+      ],
+      [
+       -169.83,
+       65.12
+      ],
+      [
+       -169,
+       65.5
+      ],
+      [
+       -169,
+       68
+      ],
+      [
+       -169.39,
+       68.25
+      ],
+      [
+       -170.44,
+       69.06
+      ],
+      [
+       -172.26,
+       70.33
+      ],
+      [
+       -174.59,
+       71.83
+      ],
+      [
+       -176.7,
+       73.11
+      ],
+      [
+       -179.13,
+       74.51
+      ],
+      [
+       -179.61,
+       74.75
+      ],
+      [
+       -180,
+       75
+      ],
+      [
+       -180,
+       90.0
+      ]
+     ],
+     "color": "accent",
+     "delay": 0.0,
+     "draw": 0.1
+    }
+   ],
+   "word": {
+    "text": "3 DATES",
+    "sub": "AT THE SAME MOMENT",
+    "size": 200,
+    "delay": 0.1,
+    "y": 1500
+   }
+  }
+ ]
+}
