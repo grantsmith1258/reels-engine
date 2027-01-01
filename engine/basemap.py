@@ -254,3 +254,40 @@ def plan_levels(views, margin=1.25, max_px=36e6):
             b = [cx - (cx - b[0]) * s, cx + (b[1] - cx) * s, cy - (cy - b[2]) * s, cy + (b[3] - cy) * s]
         res.append((r, b))
     return res
+
+
+def build_patch(url, box, res, path, gamma=1.0):
+    """One Sentinel-2 true-colour scene (L2A TCI.tif, sentinel-cogs on AWS Open Data) for a small island the
+    mosaics miss. box = [lon0, lon1, lat0, lat1]. Returns (rgb uint8, alpha uint8, (x0, x1, y0, y1, res)):
+    open sea is transparent so the engine's own ocean shows around the island and its reef."""
+    import cv2, rasterio
+    from rasterio.warp import reproject, Resampling
+    from rasterio.transform import from_origin
+    x0, x1, y0, y1 = box[0], box[1], merc_y(box[2]), merc_y(box[3])
+    if os.path.exists(path):
+        z = np.load(path)
+        return z["img"], z["alpha"], (x0, x1, y0, y1, res)
+    w, h = int(round((x1 - x0) * res)), int(round((y1 - y0) * res))
+    img = np.zeros((3, h, w), np.uint8)
+    k = K / 1.0
+    with rasterio.open(url) as d:
+        for i in range(3):
+            reproject(rasterio.band(d, i + 1), img[i], dst_crs="EPSG:3857",
+                      dst_transform=from_origin(x0 * k, y1 * k, k / res, k / res), resampling=Resampling.cubic)
+    rgb = np.moveaxis(img, 0, -1).astype(np.float32)
+    have = rgb.sum(-1) > 0
+    m = max(4, min(h, w) // 12)
+    edge = np.ones((h, w), bool); edge[m:-m, m:-m] = False
+    sea = np.median(rgb[edge & have], axis=0)
+    d = np.abs(rgb - sea).max(-1) * have
+    d = cv2.GaussianBlur(d, (0, 0), max(1.5, min(h, w) / 260))
+    a = np.clip((d - 14) / 34, 0, 1)
+    ramp = np.minimum(np.minimum(np.arange(w)[None, :], np.arange(w)[::-1][None, :]),
+                      np.minimum(np.arange(h)[:, None], np.arange(h)[::-1][:, None]))
+    a = a * np.clip(ramp / m, 0, 1)
+    valid = cv2.GaussianBlur(cv2.erode(have.astype(np.float32), np.ones((9, 9))), (0, 0), 4)
+    a = (a * valid * 255).astype(np.uint8)
+    rgb = (np.power(rgb / 255, gamma) * 255).astype(np.uint8)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    np.savez(path, img=rgb, alpha=a)
+    return rgb, a, (x0, x1, y0, y1, res)

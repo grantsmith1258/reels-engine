@@ -871,8 +871,17 @@ class SatRenderer(Renderer):
             print(f"  satellite level {res} px/deg: lon {b[0]:.2f}..{b[1]:.2f}", flush=True)
             img, box = bm.build_level(b[0], b[1], b[2], b[3], res, path)
             self.levels.append(self._prep(img, box))
+        # "sat_patches": real Sentinel-2 scenes for tiny islands the mosaics miss (see basemap.build_patch)
+        for pt in tl.sb.get("sat_patches", []):
+            key = hashlib.md5(json.dumps(pt, sort_keys=True).encode()).hexdigest()[:12]
+            img, al, box = bm.build_patch(pt["url"], pt["box"], pt["res"], os.path.join(work, "levels", f"patch_{key}.npz"),
+                                          pt.get("gamma", 1.0))
+            L = self._prep(img, box, alpha=al)
+            self.levels.append(L)
+        for iso in tl.sb.get("hide_borders", []):   # coarse outlines that don't match the real imagery
+            self.lo.pop(iso, None); self.hi.pop(iso, None)
 
-    def _prep(self, img, box, feather=True):
+    def _prep(self, img, box, feather=True, alpha=None):
         cv2 = self.cv2
         h, w = img.shape[:2]
         a = np.full((h, w), 255, np.uint8)
@@ -881,6 +890,8 @@ class SatRenderer(Renderer):
             ramp = np.minimum(np.arange(w)[None, :], np.arange(w)[::-1][None, :])
             ramp = np.minimum(ramp, np.minimum(np.arange(h)[:, None], np.arange(h)[::-1][:, None]))
             a = (np.clip(ramp / f, 0, 1) * 255).astype(np.uint8)
+        if alpha is not None:
+            a = alpha
         bgra = np.dstack([img[..., 2], img[..., 1], img[..., 0], a])
         mips = [bgra]
         while min(mips[-1].shape[:2]) > 64:
